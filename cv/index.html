@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const s = localStorage.getItem("color-scheme");
+      if (s === "light" || s === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = s;
+      }
+    } catch {}
+  </script>
+  <title>CV Público — Andrés Humberto Chirinos Lizondo</title>
+  <meta name="description" content="Currículum Vitae público de Andrés Humberto Chirinos Lizondo, generado desde los datos estructurados del portafolio y proyectos de GitHub.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <div class="cv-toolbar no-print">
+    <div class="container cv-toolbar-inner">
+      <a class="btn btn-ghost" href="../">← Volver al portafolio</a>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
+        <a class="btn btn-ghost" href="https://github.com/andres-chirinos/andres-chirinos.github.io/tree/main/cv" target="_blank" rel="noopener noreferrer">Fuente Quarto CV</a>
+        <button id="cv-print-btn" class="btn btn-primary" type="button">Imprimir / Guardar PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="cv-sheet">
+    <header class="cv-header">
+      <div>
+        <h1>Andrés Humberto Chirinos Lizondo</h1>
+        <p style="color: var(--ink-secondary); margin-block-start: 0.25rem;">Ingeniería de Sistemas · Estadística · Datos Abiertos en Bolivia</p>
+        <div class="cv-contact-row">
+          <span>La Paz, Bolivia</span>
+          <a href="mailto:contacto@andreschirinos.com">contacto@andreschirinos.com</a>
+          <a href="https://www.andreschirinos.com/">www.andreschirinos.com</a>
+          <a href="https://github.com/andres-chirinos" target="_blank" rel="noopener noreferrer">github.com/andres-chirinos</a>
+          <a href="https://www.linkedin.com/in/andres-chirinos" target="_blank" rel="noopener noreferrer">linkedin.com/in/andres-chirinos</a>
+          <a href="https://orcid.org/0009-0004-1628-6135" target="_blank" rel="noopener noreferrer">ORCID 0009-0004-1628-6135</a>
+        </div>
+      </div>
+      <img
+        class="cv-avatar"
+        src="../assets/img/portrait.webp"
+        alt="Retrato de Andrés Humberto Chirinos Lizondo"
+        width="84"
+        height="84"
+        fetchpriority="high"
+      >
+    </header>
+
+    <section class="cv-section">
+      <h2>Resumen</h2>
+      <p style="color: var(--ink-secondary);">Estudiante de Ingeniería de Sistemas y Estadística con sólida base en lógica matemática, arquitectura de software y análisis de datos. Ingresé a la universidad por mérito académico gracias a mi desempeño en Olimpiadas Científicas. Actualmente lidero e integro proyectos de ingeniería de datos, observatorios abiertos y sistemas de información orientados a la toma de decisiones basada en evidencia.</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experiencia</h2>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Lotería Nacional de Beneficencia y Salubridad (LONABOL)</span>
+          <span class="cv-entry-date">Mayo 2026 · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Auxiliar de Sistemas</p>
+        <ul>
+          <li>Seleccionado por recomendación docente para fortalecer operaciones tecnológicas internas.</li>
+          <li>Soporte informático integral en diagnóstico de hardware y software, seguridad operativa y propuesta de adopción de plataformas de interoperabilidad del Estado Boliviano.</li>
+        </ul>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Universidad Mayor de San Andrés (UMSA)</span>
+          <span class="cv-entry-date">Mayo – Octubre 2025 · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Diseño y Evaluación de Boletas · Proyecto Censo Universitario UMSA 2025</p>
+        <ul>
+          <li>Coordinación de recolección de datos para ~80.000 estudiantes y ~2.000 docentes, gestionando 5 equipos de 4 personas mediante un sistema informático propio de seguimiento e integración con sistemas universitarios.</li>
+          <li>Administración de servidores GNU/Linux (Debian), establecimiento de túneles seguros y control de acceso perimetral con Cloudflare.</li>
+        </ul>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Instituto Nacional de Estadística (INE)</span>
+          <span class="cv-entry-date">Marzo 2024 · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Agente Censal y Supervisor de Sector · Censo de Población y Vivienda 2024</p>
+        <ul>
+          <li>Designado Supervisor de Sector en la etapa de preparación por desempeño y compromiso técnico.</li>
+          <li>Coordinación logística de boletas censales en un complejo habitacional de ~80 viviendas y soporte metodológico en campo a agentes censales.</li>
+        </ul>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Universidad Mayor de San Andrés (UMSA)</span>
+          <span class="cv-entry-date">Septiembre – Octubre 2023 · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Agente Censal · Encuesta Institucional preparatoria para el 2.º Congreso</p>
+        <ul>
+          <li>Recolección de datos a ~70 estudiantes y docentes en el campus de Cota Cota (Ciencias Puras y Naturales, Geografía y Ciencias de la Educación), optimizando el flujo de campo para completar la meta en la mitad del tiempo previsto.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-section">
+      <h2>Formación Académica</h2>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Universidad de Aquino Bolivia (UDABOL)</span>
+          <span class="cv-entry-date">Marzo 2023 – En curso · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Ingeniería de Sistemas (7.º Semestre)</p>
+        <ul>
+          <li>Líder del equipo representante en Programación Competitiva (ICPC) a nivel nacional (2023 – Presente).</li>
+          <li>1.er puesto en la Feria de Sistemas de Información Geográfica 2025 con un sistema de búsqueda y planificación turística basado en datos abiertos (Turisbol Engine), además de un prototipo de blockchain interna para trazabilidad académica.</li>
+        </ul>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Universidad Mayor de San Andrés (UMSA)</span>
+          <span class="cv-entry-date">Marzo 2023 – En curso · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Licenciatura en Estadística (4.º Semestre)</p>
+        <ul>
+          <li>Ingreso libre por mérito académico gracias a desempeño destacado en la Olimpiada Científica Escolar de Informática.</li>
+          <li>Miembro fundador y presidente de la Sociedad Científica de Estudiantes de Estadística (SOCIEST).</li>
+        </ul>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Unidad Educativa Adventista Miraflores (UEAM)</span>
+          <span class="cv-entry-date">2022 · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Diploma de Bachiller en Humanidades</p>
+        <ul>
+          <li>Representante en Olimpiadas de Matemática, Química, Física, Informática y Geografía.</li>
+          <li>Presidente de promoción (2021–2022) y percusionista de la Banda Sinfónica ganadora del 1.er puesto nacional (2022).</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-section">
+      <h2>Habilidades Técnicas</h2>
+      <dl style="display: grid; gap: 0.45rem; font-size: 0.9rem;">
+        <div>
+          <dt style="display: inline; font-weight: 700; color: var(--ink);">Lenguajes:</dt>
+          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">Python (pandas, numpy, xarray, dask, DuckDB, matplotlib), TypeScript / JavaScript, SQL, R (básico).</dd>
+        </div>
+        <div>
+          <dt style="display: inline; font-weight: 700; color: var(--ink);">Ingeniería de Datos y ODKN:</dt>
+          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">Pipelines ETL reproducibles, Estándar ODKN / Frictionless / DataMesh, Web Scraping (BeautifulSoup, Playwright, Selenium), APIs REST, Parquet y CKAN 2.11, Automatización con GitHub Actions y Google Apps Script.</dd>
+        </div>
+        <div>
+          <dt style="display: inline; font-weight: 700; color: var(--ink);">Datos Geoespaciales:</dt>
+          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">QGIS (intermedio) y ArcGIS (básico), Shapefiles, GeoJSON y Wikidata geoespacial, APIs de mapas y visualización cartográfica interactiva.</dd>
+        </div>
+        <div>
+          <dt style="display: inline; font-weight: 700; color: var(--ink);">Desarrollo Web y Visualización:</dt>
+          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">HTML5, CSS moderno y JavaScript, Astro, Vite / React, Flask, Observable JS, Quarto y Streamlit, PostgreSQL, MongoDB, SQLite y DuckDB.</dd>
+        </div>
+        <div>
+          <dt style="display: inline; font-weight: 700; color: var(--ink);">Infraestructura:</dt>
+          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">GNU/Linux on-premise (Debian), Cloudflare Tunnels &amp; Access, AWS (S3, EC2, RDS – nivel base), Docker, Git y GitHub.</dd>
+        </div>
+        <div>
+          <dt style="display: inline; font-weight: 700; color: var(--ink);">Idiomas:</dt>
+          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">Español (nativo), Inglés (B2 intermedio – lectura y comunicación técnica).</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="cv-section">
+      <h2>Liderazgo y Actividades</h2>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Sociedad Científica de Estudiantes de Estadística (SOCIEST)</span>
+          <span class="cv-entry-date">Octubre 2024 – En curso · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Presidente y Fundador</p>
+        <ul>
+          <li>Organización de talleres técnicos para estudiantes de estadística y ciencia de datos.</li>
+          <li>Impulso a la investigación estudiantil, análisis de datos públicos y plataformas colaborativas compartidas con ASOCIES-UMSA.</li>
+          <li>Articulación de convenios y alianzas con autoridades universitarias, sector privado y organizaciones civiles.</li>
+        </ul>
+      </article>
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">Club de Conquistadores</span>
+          <span class="cv-entry-date">Agosto 2021 – En curso · La Paz, Bolivia</span>
+        </div>
+        <p class="cv-entry-sub">Instructor y Consejero</p>
+        <ul>
+          <li>Formación práctica, liderazgo juvenil y valores éticos en actividades al aire libre.</li>
+          <li>Planificación y ejecución de campamentos, jornadas de integración y servicio comunitario.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-section">
+      <h2>Proyectos Destacados (Sincronizados con GitHub)</h2>
+      <ul class="cv-projects-list">
+        <li>
+          <strong><a href="https://www.andreschirinos.com/inmobiliaria-bo/" target="_blank" rel="noopener noreferrer">Mercado Inmobiliario Bolivia</a></strong>:
+          <span style="color: var(--ink-secondary);">Base de datos abierta y extractores automatizados de oferta inmobiliaria en Bolivia (alquiler, anticrético y venta) bajo estándar ODKN v0.4.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/portales.mp.gob.bo/" target="_blank" rel="noopener noreferrer">Observatorio · Ministerio Público</a></strong>:
+          <span style="color: var(--ink-secondary);">Explorador analítico e interactivo basado en reportes públicos del Ministerio Público de Bolivia sobre incidencia delictiva y seguridad.</span>
+        </li>
+        <li>
+          <strong><a href="https://sociest.org/" target="_blank" rel="noopener noreferrer">Plataformas SOCIEST &amp; ASOCIES</a></strong>:
+          <span style="color: var(--ink-secondary);">Plataformas digitales de la Sociedad Científica de Estudiantes de Estadística (UMSA), compartidas con ASOCIES para gestión académica y acceso abierto a recursos.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/sismos/" target="_blank" rel="noopener noreferrer">Sismología de Bolivia y Cuadrante Andino</a></strong>:
+          <span style="color: var(--ink-secondary);">Catálogo multi-bundle ODKN v0.4 que integra fuentes sismológicas públicas de Bolivia y la región andino-amazónica con contratos Frictionless.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/ciencia/" target="_blank" rel="noopener noreferrer">Ciencia Abierta Bolivia</a></strong>:
+          <span style="color: var(--ink-secondary);">Observatorio ciudadano de producción científica boliviana con explorador estático offline-first (Astro + Observable) y paquete de conocimiento ODKN v0.4.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/datos-bo/" target="_blank" rel="noopener noreferrer">Datos Bolivia · Catálogo DataMesh</a></strong>:
+          <span style="color: var(--ink-secondary);">Catálogo abierto federado de Datos Bolivia sobre ODKN con 25 bundles nativos, portal web estático y librería Python para proveedores bolivianos.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/obs-organo-judicial/" target="_blank" rel="noopener noreferrer">Observatorio de Justicia y Género</a></strong>:
+          <span style="color: var(--ink-secondary);">Extractor reproducible, datos normalizados y paquete ODKN del Observatorio de Justicia y Género del Órgano Judicial de Bolivia.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/bolivia-web-observatory/" target="_blank" rel="noopener noreferrer">Observatorio de la Web Boliviana</a></strong>:
+          <span style="color: var(--ink-secondary);">Consumidor ODKN v0.4 de dominios .bo con DuckDB/Parquet, bóveda WARC/PNG y exportadores reproducibles hacia Kaggle y Hugging Face.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/archivo-asamblea/" target="_blank" rel="noopener noreferrer">Avisario Hemerográfico · Archivo Asamblea</a></strong>:
+          <span style="color: var(--ink-secondary);">Índice hemerográfico abierto y visor web para explorar la prensa histórica boliviana (1873–1942) sobre paquete semántico ODKN v0.4.</span>
+        </li>
+        <li>
+          <strong><a href="https://datosbolivia.github.io/" target="_blank" rel="noopener noreferrer">Portal DataMesh · Datos Bolivia</a></strong>:
+          <span style="color: var(--ink-secondary);">Registro central y portal comunitario de datos abiertos de la red DataMesh Bolivia.</span>
+        </li>
+        <li>
+          <strong><a href="https://datosbolivia.github.io/elecciones2025/" target="_blank" rel="noopener noreferrer">Elecciones Generales Bolivia 2025</a></strong>:
+          <span style="color: var(--ink-secondary);">Recopilación abierta, seguimiento y recursos de datos ciudadanos para las Elecciones Generales de Bolivia 2025.</span>
+        </li>
+        <li>
+          <strong><a href="https://www.andreschirinos.com/turisbol-engine/" target="_blank" rel="noopener noreferrer">Turisbol Engine · GIS Turístico La Paz</a></strong>:
+          <span style="color: var(--ink-secondary);">Sistema de información geográfica, búsqueda y planificación turística para La Paz basado en Wikidata. 1.er puesto en la Feria de SIG 2025 (UDABOL).</span>
+        </li>
+        <li>
+          <strong><a href="https://clubalgoritmos.github.io/CompetitiveProgramming/" target="_blank" rel="noopener noreferrer">Competitive Programming (~400 soluciones)</a></strong>:
+          <span style="color: var(--ink-secondary);">Colección curada de alrededor de 400 soluciones documentadas a problemas algorítmicos y de competencias ICPC.</span>
+        </li>
+        <li>
+          <strong><a href="https://cuaderno.andreschirinos.com/" target="_blank" rel="noopener noreferrer">El Cuaderno de Andrés</a></strong>:
+          <span style="color: var(--ink-secondary);">Bóveda digital y jardín de conocimiento con apuntes de estadística, ingeniería de sistemas, sistemas distribuidos y notas de investigación.</span>
+        </li>
+        <li>
+          <strong><a href="http://conocimiento.sociest.org/" target="_blank" rel="noopener noreferrer">Wiki de Conocimiento · SOCIEST</a></strong>:
+          <span style="color: var(--ink-secondary);">Repositorio colaborativo basado en Obsidian y Quartz con guías y apuntes abiertos de Estadística y Ciencia de Datos.</span>
+        </li>
+        <li>
+          <strong><a href="https://github.com/andres-chirinos/ckanext-duckdb-datastore" target="_blank" rel="noopener noreferrer">ckanext-duckdb-datastore</a></strong>:
+          <span style="color: var(--ink-secondary);">Motor analítico DuckDB independiente para CKAN 2.11+ sobre Parquet/CSV en S3 con políticas de seguridad RLS/CLS mediante Open Policy Agent.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Logros y Reconocimientos</h2>
+      <ul style="padding-inline-start: 1.15rem; font-size: 0.89rem; color: var(--ink-secondary); display: grid; gap: 0.28rem;">
+        <li><strong style="color: var(--ink);">1.er Puesto · Feria de Sistemas de Información Geográfica (Turisbol Engine)</strong> — Universidad de Aquino Bolivia (UDABOL) (2025)</li>
+        <li><strong style="color: var(--ink);">Mención de Honor · ICPC South America / South Finals 2025</strong> — International Collegiate Programming Contest (Noviembre 2025)</li>
+        <li><strong style="color: var(--ink);">Panelista · Segundo Panel de Alfabetización Estadística</strong> — Fundación ARU (Noviembre 2025)</li>
+        <li><strong style="color: var(--ink);">Participación · ICPC Bolivia (Competencia Boliviana de Programación 2025)</strong> — ICPC Bolivia (Septiembre 2025)</li>
+        <li><strong style="color: var(--ink);">Mención de Honor · ICPC South America / South Finals 2024</strong> — International Collegiate Programming Contest (Noviembre 2024)</li>
+        <li><strong style="color: var(--ink);">Participación · ICPC Bolivia (Competencia Boliviana de Programación 2024)</strong> — ICPC Bolivia (Agosto 2024)</li>
+        <li><strong style="color: var(--ink);">Medalla de Bronce (Finalista) · Sansi Cup 2023</strong> — Universidad Mayor de San Simón · Depto. de Informática y Sistemas (Diciembre 2023)</li>
+        <li><strong style="color: var(--ink);">3.er Lugar (Finalista) · Chukuta Grand Developer – Coding</strong> — Gobierno Autónomo Municipal de La Paz (Noviembre 2023)</li>
+        <li><strong style="color: var(--ink);">Mención de Honor (51.º Lugar) · ICPC South America / South Finals 2023</strong> — International Collegiate Programming Contest (Octubre 2023)</li>
+        <li><strong style="color: var(--ink);">Mención de Honor (41.º Lugar) · ICPC Bolivia Preliminary 2023</strong> — International Collegiate Programming Contest (Septiembre 2023)</li>
+        <li><strong style="color: var(--ink);">Mención de Honor · Olimpiadas de Ciencias San Andrés 2022 (Informática y Geografía)</strong> — Universidad Mayor de San Andrés (Diciembre 2022)</li>
+        <li><strong style="color: var(--ink);">Participación · XVIII Concurso Canguro Matemático Bolivia 2021</strong> — Association Kangourou sans Frontières (Junio 2021)</li>
+        <li><strong style="color: var(--ink);">Diploma Mención de Honor · 14.ª Olimpiada Paceña de Matemática</strong> — Universidad Mayor de San Andrés (Diciembre 2018)</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Formación Adicional</h2>
+      <ul style="padding-inline-start: 1.15rem; font-size: 0.87rem; color: var(--ink-secondary); display: grid; gap: 0.22rem;">
+        <li><strong style="color: var(--ink);">Congreso Internacional de Ciencias Puras y Naturales (CI-FCPN)</strong> — Facultad de Ciencias Puras y Naturales · UMSA (Mayo 2026)</li>
+        <li><strong style="color: var(--ink);">Taller «Palabras que Venden Ideas: Redacción de Artículos Científicos»</strong> — IEEE – Sección Bolivia (Diciembre 2025)</li>
+        <li><strong style="color: var(--ink);">AbreLatam · conDatos 2025</strong> — Iniciativa Latinoamericana por los Datos Abiertos (ILDA) (Julio 2025)</li>
+        <li><strong style="color: var(--ink);">XXIX Congreso Internacional de Ciencias de la Computación (CICC 2025)</strong> — Universidad de Aquino Bolivia (Junio 2025)</li>
+        <li><strong style="color: var(--ink);">Aspire Leaders Program</strong> — Aspire Institute (Mayo 2025)</li>
+        <li><strong style="color: var(--ink);">Tecnologías de Internet, DNS y funcionamiento de la red</strong> — ICANN (Abril 2025)</li>
+        <li><strong style="color: var(--ink);">Programa Incuba Unión Huawei (Etapa 1)</strong> — Fundación Emprender Futuro (Enero 2025)</li>
+        <li><strong style="color: var(--ink);">Base de Datos PostgreSQL Server</strong> — Udemy (Enero 2025)</li>
+        <li><strong style="color: var(--ink);">Google: Inteligencia Artificial y Productividad</strong> — Santander Open Academy (Enero 2025)</li>
+        <li><strong style="color: var(--ink);">Conferencia PyDay La Paz 2024</strong> — Python La Paz (Noviembre 2024)</li>
+        <li><strong style="color: var(--ink);">XXVIII Congreso Internacional de Ciencias de la Computación (CICC 2024)</strong> — Universidad de Aquino Bolivia (Junio 2024)</li>
+        <li><strong style="color: var(--ink);">Capacitación de Agente Censal · Censo de Población y Vivienda 2024</strong> — Instituto Nacional de Estadística (INE) (Marzo 2024)</li>
+        <li><strong style="color: var(--ink);">Python Essentials 1 &amp; 2</strong> — Cisco Networking Academy (Octubre 2023)</li>
+        <li><strong style="color: var(--ink);">XXVII Congreso Internacional de Ciencias de la Computación (CICC 2023)</strong> — Universidad de Aquino Bolivia (Junio 2023)</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Referencias</h2>
+      <ul style="padding-inline-start: 1.15rem; font-size: 0.88rem; color: var(--ink-secondary); display: grid; gap: 0.3rem;">
+        <li><strong style="color: var(--ink);">Ph.D. Juan Carlos Flores López</strong> — Docente de Probabilidad y Jefe Inmediato Superior · Censo Universitario UMSA 2025 (Universidad Mayor de San Andrés)</li>
+        <li><strong style="color: var(--ink);">Lic. María Isabel Conde Altamirano</strong> — Docente de Programación Estadística (Universidad Mayor de San Andrés)</li>
+        <li><strong style="color: var(--ink);">Ing. Adhemar Hugo Ramírez Castellón</strong> — Docente de Programación y Bases de Datos · Coach de Programación Competitiva (ICPC) (Universidad de Aquino Bolivia)</li>
+        <li><strong style="color: var(--ink);">Lic. Richard Conde Cussi</strong> — Docente de Geografía, Cívica e Historia (Unidad Educativa Adventista Miraflores)</li>
+      </ul>
+      <p style="font-size: 0.83rem; color: var(--ink-muted); margin-block-start: 0.5rem;">
+        Datos de contacto directo de referencias y teléfono personal disponibles a solicitud.
+      </p>
+    </section>
+
+    <p class="cv-privacy-note no-print">
+      Versión pública sin datos confidenciales · Sincronizada automáticamente desde <code>data/profile.yaml</code> y <code>data/projects.json</code> (2026-12-26).
+      Para compilar la versión completa en PDF con LaTeX/Quarto localmente, consulta <code>cv/README.md</code>.
+    </p>
+  </main>
+
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>
