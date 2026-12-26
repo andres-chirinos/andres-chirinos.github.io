@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const s = localStorage.getItem("color-scheme");
+      if (s === "light" || s === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = s;
+      }
+    } catch {}
+  </script>
+  <title>CV Público — {{ profile.person.full_name }}</title>
+  <meta name="description" content="Currículum Vitae público de {{ profile.person.full_name }}, generado desde los datos estructurados del portafolio y proyectos de GitHub.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <div class="cv-toolbar no-print">
+    <div class="container cv-toolbar-inner">
+      <a class="btn btn-ghost" href="../">← Volver al portafolio</a>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
+        <a class="btn btn-ghost" href="https://github.com/andres-chirinos/andres-chirinos.github.io/tree/main/cv" target="_blank" rel="noopener noreferrer">Fuente Quarto CV</a>
+        <button id="cv-print-btn" class="btn btn-primary" type="button">Imprimir / Guardar PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="cv-sheet">
+    <header class="cv-header">
+      <div>
+        <h1>{{ profile.person.full_name }}</h1>
+        <p style="color: var(--ink-secondary); margin-block-start: 0.25rem;">{{ profile.person.tagline_es }}</p>
+        <div class="cv-contact-row">
+          <span>{{ profile.person.location }}</span>
+          <a href="mailto:{{ profile.person.email_public }}">{{ profile.person.email_public }}</a>
+          <a href="{{ profile.person.website }}">{{ profile.person.domain }}</a>
+          <a href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">github.com/{{ profile.person.handle }}</a>
+          <a href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin.com/in/{{ profile.person.handle }}</a>
+          <a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID {{ profile.links.orcid }}</a>
+        </div>
+      </div>
+      <img
+        class="cv-avatar"
+        src="../{{ profile.person.portrait_web }}"
+        alt="Retrato de {{ profile.person.full_name }}"
+        width="84"
+        height="84"
+        fetchpriority="high"
+      >
+    </header>
+
+    <section class="cv-section">
+      <h2>Resumen</h2>
+      <p style="color: var(--ink-secondary);">{{ profile.person.summary_cv_es }}</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experiencia</h2>
+      {% for exp in profile.experience %}
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">{{ exp.organization }}</span>
+          <span class="cv-entry-date">{{ exp.period_es }} · {{ exp.location }}</span>
+        </div>
+        <p class="cv-entry-sub">{{ exp.role_es }}</p>
+        <ul>
+          {% for h in exp.highlights_es %}
+          <li>{{ h }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="cv-section">
+      <h2>Formación Académica</h2>
+      {% for edu in profile.education %}
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">{{ edu.institution }}</span>
+          <span class="cv-entry-date">{{ edu.period_es }} · {{ edu.location }}</span>
+        </div>
+        <p class="cv-entry-sub">{{ edu.degree_es }}</p>
+        <ul>
+          {% for h in edu.highlights_es %}
+          <li>{{ h }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="cv-section">
+      <h2>Habilidades Técnicas</h2>
+      <dl style="display: grid; gap: 0.45rem; font-size: 0.9rem;">
+        {% for sk in profile.skills %}
+        <div>
+          <dt style="display: inline; font-weight: 700; color: var(--ink);">{{ sk.category_es }}:</dt>
+          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">{{ sk['items'] | join(', ') }}.</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </section>
+
+    <section class="cv-section">
+      <h2>Liderazgo y Actividades</h2>
+      {% for lead in profile.leadership %}
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <span class="cv-entry-title">{{ lead.organization }}</span>
+          <span class="cv-entry-date">{{ lead.period_es }} · {{ lead.location }}</span>
+        </div>
+        <p class="cv-entry-sub">{{ lead.role_es }}</p>
+        <ul>
+          {% for h in lead.highlights_es %}
+          <li>{{ h }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="cv-section">
+      <h2>Proyectos Destacados (Sincronizados con GitHub)</h2>
+      <ul class="cv-projects-list">
+        {% for p in cv_projects %}
+        <li>
+          <strong><a href="{{ p.live_url or p.repo_url }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a></strong>:
+          <span style="color: var(--ink-secondary);">{{ p.description_es }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Logros y Reconocimientos</h2>
+      <ul style="padding-inline-start: 1.15rem; font-size: 0.89rem; color: var(--ink-secondary); display: grid; gap: 0.28rem;">
+        {% for aw in profile.awards %}
+        <li><strong style="color: var(--ink);">{{ aw.title_es }}</strong> — {{ aw.issuer }} ({{ aw.date_es }})</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Formación Adicional</h2>
+      <ul style="padding-inline-start: 1.15rem; font-size: 0.87rem; color: var(--ink-secondary); display: grid; gap: 0.22rem;">
+        {% for tr in profile.training %}
+        <li><strong style="color: var(--ink);">{{ tr.title }}</strong> — {{ tr.issuer }} ({{ tr.date }})</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Referencias</h2>
+      <ul style="padding-inline-start: 1.15rem; font-size: 0.88rem; color: var(--ink-secondary); display: grid; gap: 0.3rem;">
+        {% for ref in profile.references %}
+        <li><strong style="color: var(--ink);">{{ ref.name }}</strong> — {{ ref.role_es }} ({{ ref.institution }})</li>
+        {% endfor %}
+      </ul>
+      <p style="font-size: 0.83rem; color: var(--ink-muted); margin-block-start: 0.5rem;">
+        Datos de contacto directo de referencias y teléfono personal disponibles a solicitud.
+      </p>
+    </section>
+
+    <p class="cv-privacy-note no-print">
+      Versión pública sin datos confidenciales · Sincronizada automáticamente desde <code>data/profile.yaml</code> y <code>data/projects.json</code> ({{ projects_meta.synced_date }}).
+      Para compilar la versión completa en PDF con LaTeX/Quarto localmente, consulta <code>cv/README.md</code>.
+    </p>
+  </main>
+
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

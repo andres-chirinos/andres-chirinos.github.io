@@ -1,0 +1,83 @@
+name: Monthly GitHub Projects Sync & Screenshots
+
+on:
+  schedule:
+    # Día 1 de cada mes a las 06:00 UTC
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "monthly-sync"
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install Playwright Chromium
+        run: playwright install --with-deps chromium
+
+      - name: Sync GitHub projects & capture live screenshots
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_projects.py
+
+      - name: Regenerate public Quarto CV & Profile README
+        run: |
+          python3 scripts/build_cv.py
+          python3 scripts/build_readme.py
+
+      - name: Build static website
+        run: python3 scripts/build_site.py
+
+      - name: Commit updated catalog, screenshots, CV sources, and profile README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/projects.json assets/screenshots cv/CV.qmd cv/CV_en.qmd cv/projects.bib profile-readme/README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(sync): actualización mensual de proyectos y capturas ($(date -u +'%Y-%m'))"
+            git push
+          else
+            echo "Sin cambios nuevos en el catálogo."
+          fi
+
+      - name: Deploy refreshed site to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          cname: www.andreschirinos.com
+          commit_message: "chore(sync): deploy monthly portfolio refresh"
+
+      - name: Optional — Sync Profile README to andres-chirinos/andres-chirinos
+        if: ${{ secrets.PROFILE_REPO_TOKEN != '' }}
+        env:
+          PROFILE_REPO_TOKEN: ${{ secrets.PROFILE_REPO_TOKEN }}
+        run: |
+          git clone "https://x-access-token:${PROFILE_REPO_TOKEN}@github.com/andres-chirinos/andres-chirinos.git" /tmp/profile-repo
+          cp profile-readme/README.md /tmp/profile-repo/README.md
+          cd /tmp/profile-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore(profile): sincronización mensual desde andres-chirinos.github.io"
+            git push
+          fi

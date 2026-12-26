@@ -1,38 +1,44 @@
-# 👋 ¡Hola! Soy Andrés Chirinos
+# andreschirinos.com — Sitio Personal, Catálogo Vivo y Generador de CV
 
-Soy estudiante de **Estadística** y **Ingeniería en Sistemas**, apasionado por la **inteligencia artificial**, la **programación competitiva** y la **gestión de proyectos tecnológicos**. Me encanta trabajar en proyectos innovadores que combinen análisis de datos, blockchain y desarrollo web.
+Repositorio fuente de [**www.andreschirinos.com**](https://www.andreschirinos.com/), diseñado con una arquitectura de **fuente única de verdad** sin información confidencial expuesta:
 
----
+- **`data/profile.yaml`**: información pública estructurada (trayectoria, formación, habilidades, liderazgo, logros y referencias públicas sin teléfonos).
+- **`data/projects_config.yaml`**: reglas de descubrimiento y curación de proyectos de GitHub (`andres-chirinos`, `datosbolivia`, `sociest`, `clubalgoritmos`).
+- **`data/projects.json`** + **`assets/screenshots/*.webp`**: catálogo y capturas de pantalla reales en vivo, sincronizados automáticamente cada mes mediante GitHub Actions + Playwright.
+- **`site/`** + **`scripts/build_site.py`**: generador del sitio estático (`dist/` → `gh-pages`), incluyendo portafolio interactivo y versión web imprimible del CV en `/cv/`.
+- **`cv/`** + **`scripts/build_cv.py`**: generador modular de `cv/CV.qmd` (ES), `cv/CV_en.qmd` (EN) y `cv/projects.bib` compatible con `quarto-cv`.
+- **`profile-readme/README.md`** + **`scripts/build_readme.py`**: generador del README de perfil para [`andres-chirinos/andres-chirinos`](https://github.com/andres-chirinos/andres-chirinos).
 
-## 🚀 Tecnologías y Herramientas
+## Uso local
 
-- **Lenguajes:** Python, JavaScript, SQL, R
-- **Desarrollo Web:** Flask, Quarto, HTML5, CSS, Bootstrap
-- **Bases de Datos:** MongoDB, PostgreSQL, SQLite
-- **Visualización de Datos:** Grafana, Matplotlib, Plotly
-- **DevOps & Cloud:** Cloudflare, Docker, GitHub Actions
-- **Gestión y Organización:** Google Workspace, Odoo ERP
-- **Otros:** APIs, Web Scraping, Bots de Discord
+```bash
+pip install -r requirements.txt
+playwright install chromium
 
----
+# 1. Sincronizar proyectos desde GitHub y capturar vistas previas en WebP
+python3 scripts/sync_projects.py
 
-## 🏆 Proyectos Destacados
+# 2. Regenerar CV público (Quarto), README de perfil y sitio web estático
+python3 scripts/build_cv.py
+python3 scripts/build_readme.py
+python3 scripts/build_site.py
+```
 
-🔹 [**Sociedad Científica de Estudiantes de Estadística**](https://sociest.org/) - Sitio web de Odoo.
+## Compilar CV privado localmente (sin exponer datos sensibles)
 
-🔹 [**p2p-bob-exchange**](https://github.com/andres-chirinos/p2p-bob-exchange) - Datos y [dashboard](https://p2p-bob-exchange.streamlit.app/) del dolar en binance bolivia 
+El repositorio público excluye teléfonos, dirección exacta, promedios académicos y contactos directos de referencias. Para generar tu PDF privado localmente:
 
-🔹 [**Competitive Programming Solved Problems**](https://github.com/clubalgoritmos/CompetitiveProgramming) - Repositorio con soluciones optimizadas.
+```bash
+cp cv/private.example.yaml cv/private.local.yaml
+# Edita cv/private.local.yaml (ignorado automáticamente por .gitignore)
+python3 scripts/build_cv.py --private --render
+```
 
-🔹 [**Discord Python Bot**](https://github.com/andres-chirinos/DiscordBotWebsite) - Bot con Flask y MongoDB.
+## Automatización mensual
 
-Ver más en mi [GitHub](https://github.com/andres-chirinos?tab=repositories) debe haber más xd
+El flujo [`.github/workflows/monthly-sync.yml`](.github/workflows/monthly-sync.yml) se ejecuta el día 1 de cada mes (o manualmente desde *Actions*):
 
-## 📫 Contáctame
-
-📧 Email: *andreschirinos590@gmail.com*  
-🌐 LinkedIn: [Andrés Chirinos](https://www.linkedin.com/in/andres-chirinos)  
-🌍 GitHub: [@andres-chirinos](https://github.com/andres-chirinos)
-
-Siempre abierto a nuevas oportunidades y colaboraciones. 🚀
-_Contenido probablemente hecho con IA xd_
+1. Consulta los repositorios públicos con URL o GitHub Pages y captura nuevas vistas previas WebP con Playwright.
+2. Actualiza `data/projects.json`, `cv/CV.qmd`, `cv/CV_en.qmd`, `cv/projects.bib` y `profile-readme/README.md`.
+3. Compila y despliega `dist/` en `gh-pages` conservando el dominio personalizado `www.andreschirinos.com`.
+4. *(Opcional)* Si defines el secreto `PROFILE_REPO_TOKEN` en el repositorio, sincroniza automáticamente `profile-readme/README.md` hacia `andres-chirinos/andres-chirinos`.
