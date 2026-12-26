@@ -1,0 +1,32 @@
+# Plantilla de datos confidenciales SOLO PARA USO LOCAL.
+# 1. Copia este archivo a `cv/private.local.yaml` (ignorado por .gitignore).
+# 2. Completa tus datos privados si deseas incluirlos al compilar tu CV en PDF localmente.
+# 3. Ejecuta: `python3 scripts/build_cv.py --private --render`
+#
+# IMPORTANTE: Nunca elimines `cv/private.local.yaml` de `.gitignore`.
+
+person:
+  phone: "(591) 000-00000"
+  address: "Zona · La Paz, Bolivia"
+  email: "contacto@andreschirinos.com"
+
+# Promedios académicos opcionales por ID de institución (según data/profile.yaml)
+education_gpa:
+  umsa: "Promedio aprobadas: XX.XX"
+  udabol: "Promedio: XX.XX"
+  ueam: "Promedio: XX"
+
+# Teléfonos o correos directos de referencias personales (por ID de data/profile.yaml)
+reference_contacts:
+  jcflores:
+    phone_display: "+591 00000000"
+    phone_href: "+59100000000"
+  miconde:
+    phone_display: "+591 00000000"
+    phone_href: "+59100000000"
+  ahramirez:
+    phone_display: "+591 00000000"
+    phone_href: "+59100000000"
+  rconde:
+    phone_display: "+591 00000000"
+    phone_href: "+59100000000"

@@ -1,0 +1,395 @@
+# Fuente pública única de verdad para el sitio web personal, el README de perfil y el generador de CV.
+# REGLA DE PRIVACIDAD: Nunca incluyas teléfonos, dirección exacta, promedios privados ni teléfonos de terceros aquí.
+# Los datos confidenciales solo se añaden localmente en `cv/private.local.yaml` (ignorado por Git).
+
+person:
+  display_name: "Andrés Chirinos"
+  full_name: "Andrés Humberto Chirinos Lizondo"
+  handle: "andres-chirinos"
+  location: "La Paz, Bolivia"
+  email_public: "contacto@andreschirinos.com"
+  website: "https://www.andreschirinos.com/"
+  domain: "www.andreschirinos.com"
+  notebook_url: "https://cuaderno.andreschirinos.com/"
+  portrait_web: "assets/img/portrait.webp"
+  portrait_cv: "../assets/img/portrait.png"
+  tagline_es: "Ingeniería de Sistemas · Estadística · Datos Abiertos en Bolivia"
+  tagline_en: "Systems Engineering · Statistics · Open Civic Data in Bolivia"
+  headline_es: "Construyo infraestructura de datos abiertos, observatorios ciudadanos y sistemas reproducibles."
+  summary_es: >-
+    Estudiante de Ingeniería de Sistemas (UDABOL) y Licenciatura en Estadística (UMSA) en La Paz, Bolivia,
+    con ingreso por mérito académico tras destacarme en Olimpiadas Científicas. Fundador y presidente de
+    SOCIEST, líder del equipo universitario de programación competitiva (ICPC) e impulsor de ecosistemas
+    de datos abiertos en Bolivia bajo el estándar ODKN y DataMesh.
+  summary_cv_es: >-
+    Estudiante de Ingeniería de Sistemas y Estadística con sólida base en lógica matemática,
+    arquitectura de software y análisis de datos. Ingresé a la universidad por mérito académico
+    gracias a mi desempeño en Olimpiadas Científicas. Actualmente lidero e integro proyectos
+    de ingeniería de datos, observatorios abiertos y sistemas de información orientados a la
+    toma de decisiones basada en evidencia.
+  summary_cv_en: >-
+    Dual-degree student in Systems Engineering and Statistics with a strong foundation in
+    mathematical logic, software architecture, and data engineering. Earned direct merit-based
+    university admission through national Science Olympiads. Currently building open civic data
+    ecosystems, reproducible ETL pipelines, and analytical web platforms in Bolivia.
+
+links:
+  github: "https://github.com/andres-chirinos"
+  linkedin: "https://www.linkedin.com/in/andres-chirinos"
+  kaggle: "https://www.kaggle.com/andreschirinos"
+  orcid: "0009-0004-1628-6135"
+  orcid_url: "https://orcid.org/0009-0004-1628-6135"
+  twitter: "https://x.com/andreschirinos_"
+  notebook: "https://cuaderno.andreschirinos.com/"
+  sociest: "https://sociest.org/"
+
+organizations:
+  - name: "SOCIEST"
+    role_es: "Presidente y Fundador"
+    url: "https://sociest.org/"
+    github: "https://github.com/sociest"
+  - name: "Datos Bolivia"
+    role_es: "Impulsor · Red DataMesh / ODKN"
+    url: "https://datosbolivia.github.io/"
+    github: "https://github.com/datosbolivia"
+  - name: "Club de Algoritmos"
+    role_es: "Líder de Programación Competitiva"
+    url: "https://clubalgoritmos.github.io/CompetitiveProgramming/"
+    github: "https://github.com/clubalgoritmos"
+
+experience:
+  - id: "lonabol-2026"
+    organization: "Lotería Nacional de Beneficencia y Salubridad (LONABOL)"
+    location: "La Paz, Bolivia"
+    role_es: "Auxiliar de Sistemas"
+    role_en: "Systems Assistant"
+    period_es: "Mayo 2026"
+    period_en: "May 2026"
+    highlights_es:
+      - "Seleccionado por recomendación docente para fortalecer operaciones tecnológicas internas."
+      - "Soporte informático integral en diagnóstico de hardware y software, seguridad operativa y propuesta de adopción de plataformas de interoperabilidad del Estado Boliviano."
+    highlights_en:
+      - "Recommended by university faculty to support internal IT systems and administrative modernization."
+      - "Provided hardware/software diagnostics and proposed security and efficiency improvements leveraging Bolivian State interoperability platforms."
+
+  - id: "umsa-censo-2025"
+    organization: "Universidad Mayor de San Andrés (UMSA)"
+    location: "La Paz, Bolivia"
+    role_es: "Diseño y Evaluación de Boletas · Proyecto Censo Universitario UMSA 2025"
+    role_en: "Lead Developer & Data Coordinator · 2025 University Census Project"
+    period_es: "Mayo – Octubre 2025"
+    period_en: "May – October 2025"
+    highlights_es:
+      - "Coordinación de recolección de datos para ~80.000 estudiantes y ~2.000 docentes, gestionando 5 equipos de 4 personas mediante un sistema informático propio de seguimiento e integración con sistemas universitarios."
+      - "Administración de servidores GNU/Linux (Debian), establecimiento de túneles seguros y control de acceso perimetral con Cloudflare."
+    highlights_en:
+      - "Orchestrated data collection for approximately 80,000 students and 2,000 faculty members across 5 technical teams using a custom monitoring and case-tracking system integrated with university databases."
+      - "Managed on-premise Debian GNU/Linux servers, secure tunnels, and Cloudflare access controls during high-concurrency collection periods."
+
+  - id: "ine-censo-2024"
+    organization: "Instituto Nacional de Estadística (INE)"
+    location: "La Paz, Bolivia"
+    role_es: "Agente Censal y Supervisor de Sector · Censo de Población y Vivienda 2024"
+    role_en: "Sector Supervisor · 2024 Population and Housing Census"
+    period_es: "Marzo 2024"
+    period_en: "March 2024"
+    highlights_es:
+      - "Designado Supervisor de Sector en la etapa de preparación por desempeño y compromiso técnico."
+      - "Coordinación logística de boletas censales en un complejo habitacional de ~80 viviendas y soporte metodológico en campo a agentes censales."
+    highlights_en:
+      - "Promoted to Sector Supervisor during preparation based on technical rigor and commitment."
+      - "Coordinated field logistics and quality assurance for a residential complex of approximately 80 households."
+
+  - id: "umsa-encuesta-2023"
+    organization: "Universidad Mayor de San Andrés (UMSA)"
+    location: "La Paz, Bolivia"
+    role_es: "Agente Censal · Encuesta Institucional preparatoria para el 2.º Congreso"
+    role_en: "Census Enumerator · Pre-Congress Institutional Survey"
+    period_es: "Septiembre – Octubre 2023"
+    period_en: "September – October 2023"
+    highlights_es:
+      - "Recolección de datos a ~70 estudiantes y docentes en el campus de Cota Cota (Ciencias Puras y Naturales, Geografía y Ciencias de la Educación), optimizando el flujo de campo para completar la meta en la mitad del tiempo previsto."
+    highlights_en:
+      - "Collected survey data across three faculties at Cota Cota campus, streamlining field workflows to finish in half the scheduled time."
+
+education:
+  - id: "udabol"
+    institution: "Universidad de Aquino Bolivia (UDABOL)"
+    location: "La Paz, Bolivia"
+    degree_es: "Ingeniería de Sistemas (7.º Semestre)"
+    degree_en: "B.S. in Systems Engineering (7th Semester)"
+    period_es: "Marzo 2023 – En curso"
+    period_en: "March 2023 – Present"
+    highlights_es:
+      - "Líder del equipo representante en Programación Competitiva (ICPC) a nivel nacional (2023 – Presente)."
+      - "1.er puesto en la Feria de Sistemas de Información Geográfica 2025 con un sistema de búsqueda y planificación turística basado en datos abiertos (Turisbol Engine), además de un prototipo de blockchain interna para trazabilidad académica."
+    highlights_en:
+      - "Lead of the university's national ICPC Competitive Programming team (2023 – Present)."
+      - "1st Place at the 2025 GIS Fair for an open-data tourism planning engine (Turisbol Engine) and creator of a private blockchain prototype for academic record tracking."
+
+  - id: "umsa"
+    institution: "Universidad Mayor de San Andrés (UMSA)"
+    location: "La Paz, Bolivia"
+    degree_es: "Licenciatura en Estadística (4.º Semestre)"
+    degree_en: "B.S. in Statistics (4th Semester)"
+    period_es: "Marzo 2023 – En curso"
+    period_en: "March 2023 – Present"
+    highlights_es:
+      - "Ingreso libre por mérito académico gracias a desempeño destacado en la Olimpiada Científica Escolar de Informática."
+      - "Miembro fundador y presidente de la Sociedad Científica de Estudiantes de Estadística (SOCIEST)."
+    highlights_en:
+      - "Direct merit-based admission earned via national Informatics Science Olympiads."
+      - "Founding Member and President of the Statistics Students' Scientific Society (SOCIEST)."
+
+  - id: "ueam"
+    institution: "Unidad Educativa Adventista Miraflores (UEAM)"
+    location: "La Paz, Bolivia"
+    degree_es: "Diploma de Bachiller en Humanidades"
+    degree_en: "High School Diploma in Humanities"
+    period_es: "2022"
+    period_en: "2022"
+    highlights_es:
+      - "Representante en Olimpiadas de Matemática, Química, Física, Informática y Geografía."
+      - "Presidente de promoción (2021–2022) y percusionista de la Banda Sinfónica ganadora del 1.er puesto nacional (2022)."
+    highlights_en:
+      - "School representative in Mathematics, Chemistry, Physics, Informatics, and Geography Olympiads."
+      - "Class President (2021–2022) and percussionist in the 1st-place national symphonic band (2022)."
+
+skills:
+  - category_es: "Lenguajes"
+    category_en: "Languages"
+    items:
+      - "Python (pandas, numpy, xarray, dask, DuckDB, matplotlib)"
+      - "TypeScript / JavaScript"
+      - "SQL"
+      - "R (básico)"
+  - category_es: "Ingeniería de Datos y ODKN"
+    category_en: "Data Engineering & ODKN"
+    items:
+      - "Pipelines ETL reproducibles"
+      - "Estándar ODKN / Frictionless / DataMesh"
+      - "Web Scraping (BeautifulSoup, Playwright, Selenium)"
+      - "APIs REST, Parquet y CKAN 2.11"
+      - "Automatización con GitHub Actions y Google Apps Script"
+  - category_es: "Datos Geoespaciales"
+    category_en: "Geospatial Data"
+    items:
+      - "QGIS (intermedio) y ArcGIS (básico)"
+      - "Shapefiles, GeoJSON y Wikidata geoespacial"
+      - "APIs de mapas y visualización cartográfica interactiva"
+  - category_es: "Desarrollo Web y Visualización"
+    category_en: "Web Development & Visualization"
+    items:
+      - "HTML5, CSS moderno y JavaScript"
+      - "Astro, Vite / React, Flask"
+      - "Observable JS, Quarto y Streamlit"
+      - "PostgreSQL, MongoDB, SQLite y DuckDB"
+  - category_es: "Infraestructura"
+    category_en: "Infrastructure"
+    items:
+      - "GNU/Linux on-premise (Debian)"
+      - "Cloudflare Tunnels & Access"
+      - "AWS (S3, EC2, RDS – nivel base)"
+      - "Docker, Git y GitHub"
+  - category_es: "Idiomas"
+    category_en: "Spoken Languages"
+    items:
+      - "Español (nativo)"
+      - "Inglés (B2 intermedio – lectura y comunicación técnica)"
+
+leadership:
+  - organization: "Sociedad Científica de Estudiantes de Estadística (SOCIEST)"
+    location: "La Paz, Bolivia"
+    role_es: "Presidente y Fundador"
+    role_en: "President & Founder"
+    period_es: "Octubre 2024 – En curso"
+    period_en: "October 2024 – Present"
+    url: "https://sociest.org/"
+    highlights_es:
+      - "Organización de talleres técnicos para estudiantes de estadística y ciencia de datos."
+      - "Impulso a la investigación estudiantil, análisis de datos públicos y plataformas colaborativas compartidas con ASOCIES-UMSA."
+      - "Articulación de convenios y alianzas con autoridades universitarias, sector privado y organizaciones civiles."
+
+  - organization: "Club de Conquistadores"
+    location: "La Paz, Bolivia"
+    role_es: "Instructor y Consejero"
+    role_en: "Instructor & Counselor"
+    period_es: "Agosto 2021 – En curso"
+    period_en: "August 2021 – Present"
+    highlights_es:
+      - "Formación práctica, liderazgo juvenil y valores éticos en actividades al aire libre."
+      - "Planificación y ejecución de campamentos, jornadas de integración y servicio comunitario."
+
+awards:
+  - title_es: "1.er Puesto · Feria de Sistemas de Información Geográfica (Turisbol Engine)"
+    title_en: "1st Place · Geographic Information Systems Fair (Turisbol Engine)"
+    issuer: "Universidad de Aquino Bolivia (UDABOL)"
+    location: "La Paz, Bolivia"
+    date_es: "2025"
+    date_en: "2025"
+    featured: true
+  - title_es: "Mención de Honor · ICPC South America / South Finals 2025"
+    title_en: "Honorable Mention · ICPC South America / South Finals 2025"
+    issuer: "International Collegiate Programming Contest"
+    location: "Santa Cruz, Bolivia"
+    date_es: "Noviembre 2025"
+    date_en: "November 2025"
+    featured: true
+  - title_es: "Panelista · Segundo Panel de Alfabetización Estadística"
+    title_en: "Panelist · Second Statistical Literacy Panel"
+    issuer: "Fundación ARU"
+    location: "La Paz, Bolivia"
+    date_es: "Noviembre 2025"
+    date_en: "November 2025"
+    featured: true
+  - title_es: "Participación · ICPC Bolivia (Competencia Boliviana de Programación 2025)"
+    title_en: "Participant · ICPC Bolivia National Contest 2025"
+    issuer: "ICPC Bolivia"
+    location: "La Paz, Bolivia"
+    date_es: "Septiembre 2025"
+    date_en: "September 2025"
+    featured: false
+  - title_es: "Mención de Honor · ICPC South America / South Finals 2024"
+    title_en: "Honorable Mention · ICPC South America / South Finals 2024"
+    issuer: "International Collegiate Programming Contest"
+    location: "Tarija, Bolivia"
+    date_es: "Noviembre 2024"
+    date_en: "November 2024"
+    featured: true
+  - title_es: "Participación · ICPC Bolivia (Competencia Boliviana de Programación 2024)"
+    title_en: "Participant · ICPC Bolivia National Contest 2024"
+    issuer: "ICPC Bolivia"
+    location: "La Paz, Bolivia"
+    date_es: "Agosto 2024"
+    date_en: "August 2024"
+    featured: false
+  - title_es: "Medalla de Bronce (Finalista) · Sansi Cup 2023"
+    title_en: "Bronze Medal (Finalist) · Sansi Cup 2023"
+    issuer: "Universidad Mayor de San Simón · Depto. de Informática y Sistemas"
+    location: "Cochabamba, Bolivia"
+    date_es: "Diciembre 2023"
+    date_en: "December 2023"
+    featured: true
+  - title_es: "3.er Lugar (Finalista) · Chukuta Grand Developer – Coding"
+    title_en: "3rd Place (Finalist) · Chukuta Grand Developer – Coding"
+    issuer: "Gobierno Autónomo Municipal de La Paz"
+    location: "La Paz, Bolivia"
+    date_es: "Noviembre 2023"
+    date_en: "November 2023"
+    featured: true
+  - title_es: "Mención de Honor (51.º Lugar) · ICPC South America / South Finals 2023"
+    title_en: "Honorable Mention (51st Place) · ICPC South America / South Finals 2023"
+    issuer: "International Collegiate Programming Contest"
+    location: "La Paz, Bolivia"
+    date_es: "Octubre 2023"
+    date_en: "October 2023"
+    featured: false
+  - title_es: "Mención de Honor (41.º Lugar) · ICPC Bolivia Preliminary 2023"
+    title_en: "Honorable Mention (41st Place) · ICPC Bolivia Preliminary 2023"
+    issuer: "International Collegiate Programming Contest"
+    location: "La Paz, Bolivia"
+    date_es: "Septiembre 2023"
+    date_en: "September 2023"
+    featured: false
+  - title_es: "Mención de Honor · Olimpiadas de Ciencias San Andrés 2022 (Informática y Geografía)"
+    title_en: "Honorable Mention · San Andrés Science Olympiads 2022 (Informatics & Geography)"
+    issuer: "Universidad Mayor de San Andrés"
+    location: "La Paz, Bolivia"
+    date_es: "Diciembre 2022"
+    date_en: "December 2022"
+    featured: true
+  - title_es: "Participación · XVIII Concurso Canguro Matemático Bolivia 2021"
+    title_en: "Participant · XVIII Mathematical Kangaroo Bolivia 2021"
+    issuer: "Association Kangourou sans Frontières"
+    location: "La Paz, Bolivia"
+    date_es: "Junio 2021"
+    date_en: "June 2021"
+    featured: false
+  - title_es: "Diploma Mención de Honor · 14.ª Olimpiada Paceña de Matemática"
+    title_en: "Honorable Mention Diploma · 14th La Paz Mathematics Olympiad"
+    issuer: "Universidad Mayor de San Andrés"
+    location: "La Paz, Bolivia"
+    date_es: "Diciembre 2018"
+    date_en: "December 2018"
+    featured: false
+
+training:
+  - title: "Congreso Internacional de Ciencias Puras y Naturales (CI-FCPN)"
+    issuer: "Facultad de Ciencias Puras y Naturales · UMSA"
+    location: "La Paz, Bolivia"
+    date: "Mayo 2026"
+  - title: "Taller «Palabras que Venden Ideas: Redacción de Artículos Científicos»"
+    issuer: "IEEE – Sección Bolivia"
+    location: "La Paz, Bolivia"
+    date: "Diciembre 2025"
+  - title: "AbreLatam · conDatos 2025"
+    issuer: "Iniciativa Latinoamericana por los Datos Abiertos (ILDA)"
+    location: "Latinoamérica"
+    date: "Julio 2025"
+  - title: "XXIX Congreso Internacional de Ciencias de la Computación (CICC 2025)"
+    issuer: "Universidad de Aquino Bolivia"
+    location: "La Paz, Bolivia"
+    date: "Junio 2025"
+  - title: "Aspire Leaders Program"
+    issuer: "Aspire Institute"
+    location: "Virtual"
+    date: "Mayo 2025"
+  - title: "Tecnologías de Internet, DNS y funcionamiento de la red"
+    issuer: "ICANN"
+    location: "Virtual"
+    date: "Abril 2025"
+  - title: "Programa Incuba Unión Huawei (Etapa 1)"
+    issuer: "Fundación Emprender Futuro"
+    location: "Virtual"
+    date: "Enero 2025"
+  - title: "Base de Datos PostgreSQL Server"
+    issuer: "Udemy"
+    location: "Virtual"
+    date: "Enero 2025"
+  - title: "Google: Inteligencia Artificial y Productividad"
+    issuer: "Santander Open Academy"
+    location: "Virtual"
+    date: "Enero 2025"
+  - title: "Conferencia PyDay La Paz 2024"
+    issuer: "Python La Paz"
+    location: "La Paz, Bolivia"
+    date: "Noviembre 2024"
+  - title: "XXVIII Congreso Internacional de Ciencias de la Computación (CICC 2024)"
+    issuer: "Universidad de Aquino Bolivia"
+    location: "La Paz, Bolivia"
+    date: "Junio 2024"
+  - title: "Capacitación de Agente Censal · Censo de Población y Vivienda 2024"
+    issuer: "Instituto Nacional de Estadística (INE)"
+    location: "La Paz, Bolivia"
+    date: "Marzo 2024"
+  - title: "Python Essentials 1 & 2"
+    issuer: "Cisco Networking Academy"
+    location: "Virtual"
+    date: "Octubre 2023"
+  - title: "XXVII Congreso Internacional de Ciencias de la Computación (CICC 2023)"
+    issuer: "Universidad de Aquino Bolivia"
+    location: "La Paz, Bolivia"
+    date: "Junio 2023"
+
+# Solo nombres y cargos institucionales públicos. Los teléfonos únicamente se inyectan desde cv/private.local.yaml.
+references:
+  - id: "jcflores"
+    name: "Ph.D. Juan Carlos Flores López"
+    role_es: "Docente de Probabilidad y Jefe Inmediato Superior · Censo Universitario UMSA 2025"
+    role_en: "Professor of Probability & Project Lead · UMSA"
+    institution: "Universidad Mayor de San Andrés"
+  - id: "miconde"
+    name: "Lic. María Isabel Conde Altamirano"
+    role_es: "Docente de Programación Estadística"
+    role_en: "Professor of Statistical Programming · UMSA"
+    institution: "Universidad Mayor de San Andrés"
+  - id: "ahramirez"
+    name: "Ing. Adhemar Hugo Ramírez Castellón"
+    role_es: "Docente de Programación y Bases de Datos · Coach de Programación Competitiva (ICPC)"
+    role_en: "ICPC Coach & Programming Professor · UDABOL"
+    institution: "Universidad de Aquino Bolivia"
+  - id: "rconde"
+    name: "Lic. Richard Conde Cussi"
+    role_es: "Docente de Geografía, Cívica e Historia"
+    role_en: "Geography, Civics & History Faculty"
+    institution: "Unidad Educativa Adventista Miraflores"

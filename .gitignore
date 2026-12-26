@@ -1,4 +1,22 @@
-*_site*
-*_extensions*
+# Build & caches
+dist/
+docs/
+_site/
 /.quarto/
-**/*.quarto_ipynb
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Confidencial / local-only CV overlays & compiled personal artifacts
+cv/private.local.yaml
+cv/*.local.yaml
+cv/CV_private*.qmd
+cv/*.pdf
+cv/*.docx
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.toc
+cv/*.tex
