@@ -72,10 +72,13 @@ jobs:
           commit_message: "chore(sync): deploy monthly portfolio refresh"
 
       - name: Optional — Sync Profile README to andres-chirinos/andres-chirinos
-        if: ${{ secrets.PROFILE_REPO_TOKEN != '' }}
         env:
           PROFILE_REPO_TOKEN: ${{ secrets.PROFILE_REPO_TOKEN }}
         run: |
+          if [ -z "$PROFILE_REPO_TOKEN" ]; then
+            echo "PROFILE_REPO_TOKEN not set; skipping profile README push."
+            exit 0
+          fi
           git clone "https://x-access-token:${PROFILE_REPO_TOKEN}@github.com/andres-chirinos/andres-chirinos.git" /tmp/profile-repo
           cp profile-readme/README.md /tmp/profile-repo/README.md
           cd /tmp/profile-repo
