@@ -42,6 +42,7 @@
           <a href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">github.com/{{ profile.person.handle }}</a>
           <a href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin.com/in/{{ profile.person.handle }}</a>
           <a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID {{ profile.links.orcid }}</a>
+          <a href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex {{ profile.links.openalex_id }}</a>
         </div>
       </div>
       <img
@@ -94,6 +95,20 @@
       </article>
       {% endfor %}
     </section>
+
+    {% if academic.works %}
+    <section class="cv-section">
+      <h2>Publicaciones y Conjuntos de Datos (ORCID · OpenAlex)</h2>
+      <ul style="padding-inline-start: 1.15rem; font-size: 0.89rem; color: var(--ink-secondary); display: grid; gap: 0.35rem;">
+        {% for w in academic.works %}
+        <li>
+          <strong style="color: var(--ink);">{{ w.title }}</strong>
+          ({{ w.type_label_es }} · {{ w.venue }} · {{ w.publication_date or w.year }}){% if w.doi_url %} — <a href="{{ w.doi_url }}" target="_blank" rel="noopener noreferrer">DOI: {{ w.doi }}</a>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
 
     <section class="cv-section">
       <h2>Habilidades Técnicas</h2>

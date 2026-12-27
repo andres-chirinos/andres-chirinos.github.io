@@ -1,0 +1,152 @@
+{
+  "synced_at": "2026-12-27T00:19:41Z",
+  "synced_date": "2026-12-27",
+  "orcid": {
+    "id": "0009-0004-1628-6135",
+    "url": "https://orcid.org/0009-0004-1628-6135",
+    "keywords": [
+      "Data Science",
+      "Data Structures & Algoritms",
+      "Statistics"
+    ],
+    "employments": [
+      {
+        "organization": "CAF – Development Bank of Latin America",
+        "role": "Ingeniero de Datos para el Proyecto Data Lake",
+        "department": "Proyecto para el Ministerio de Economia y Finanzas Públicas",
+        "start_date": "2026-11",
+        "end_date": "2026-12"
+      },
+      {
+        "organization": "Higher University of San Andrés",
+        "role": "Diseño y evaluación de boletas para el proyecto Censo Universitario UMSA 2025",
+        "department": "Carrera de Estadística",
+        "start_date": "2026-05",
+        "end_date": "2026-10"
+      },
+      {
+        "organization": "Universidad Mayor de San Andrés",
+        "role": "Presidente",
+        "department": "Sociedad Científica de Estudiantes de Estadística",
+        "start_date": "2024-10-03",
+        "end_date": "Presente"
+      }
+    ],
+    "educations": [
+      {
+        "organization": "Universidad De Aquino Bolivia",
+        "role": "Ingenieria de Sistemas",
+        "department": "Facultad de Ciencia y Tecnologia",
+        "start_date": "2023-03",
+        "end_date": "2027"
+      },
+      {
+        "organization": "Universidad Mayor de San Andrés",
+        "role": "Licenciatura en Estadistica (Mención Ciencia de Datos)",
+        "department": "Facultad de Ciencias Puras y Naturales",
+        "start_date": "2023-03",
+        "end_date": "2027"
+      }
+    ],
+    "memberships": [
+      {
+        "organization": "Sociedad Cientifica de Estudiantes de Estadística",
+        "role": "Founder",
+        "department": "",
+        "start_date": "2024-10-03",
+        "end_date": "Presente"
+      }
+    ]
+  },
+  "openalex": {
+    "id": "A5132619105",
+    "url": "https://openalex.org/authors/A5132619105",
+    "works_count": 3,
+    "cited_by_count": 0,
+    "h_index": 0,
+    "affiliations": [
+      "Universidad Mayor de San Andrés",
+      "Universidad de Aquino Bolivia"
+    ],
+    "topics": [
+      "Financial Markets and Investment Strategies",
+      "Electoral Systems and Political Participation",
+      "Semantic Web and Ontologies",
+      "Blockchain Technology Applications and Security",
+      "Politics and Society in Latin America"
+    ],
+    "display_name": "Andrés Humberto Chirinos Lizondo"
+  },
+  "works_count": 3,
+  "works": [
+    {
+      "title": "Elecciones Subnacionales Bolivia 2026",
+      "type": "data-set",
+      "type_label_es": "Dataset",
+      "publication_date": "2026-04-01",
+      "year": "2026",
+      "venue": "Kaggle",
+      "doi": "10.34740/kaggle/ds/9894748",
+      "doi_url": "https://doi.org/10.34740/kaggle/ds/9894748",
+      "url": "https://www.kaggle.com/ds/9894748",
+      "openalex_url": "https://openalex.org/W7147476624",
+      "cited_by_count": 0,
+      "authors": [
+        "Andrés Humberto Chirinos Lizondo",
+        "Daniel Franklin Cespedes",
+        "Ricardo R. Cuenca Nava",
+        "Daniela Anahi Lima Arratia",
+        "Joshua Amadeus Vargas Aguilar",
+        "Maritza Mamani",
+        "Yara Alba Aruni Flores",
+        "Leonel Francisco Paucara Huanca",
+        "Alam Benjamin Lovera Mamani",
+        "Katherin Mayte Mendoza Quispe"
+      ],
+      "sources": [
+        "ORCID",
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "DataMesh Bolivia: Hacia un Ecosistema de Datos Colaborativo y Abierto",
+      "type": "preprint",
+      "type_label_es": "Preprint",
+      "publication_date": "2025-09-08",
+      "year": "2025",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.22986310",
+      "doi_url": "https://doi.org/10.5281/zenodo.22986310",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.22986310",
+      "openalex_url": "https://openalex.org/W7214562684",
+      "cited_by_count": 0,
+      "authors": [
+        "Andrés Humberto Chirinos Lizondo"
+      ],
+      "sources": [
+        "ORCID",
+        "OpenAlex"
+      ]
+    },
+    {
+      "title": "Peer-to-Peer Boliviano (BOB) Exchange Data",
+      "type": "data-set",
+      "type_label_es": "Dataset",
+      "publication_date": "2025-05-14",
+      "year": "2025",
+      "venue": "Kaggle",
+      "doi": "10.34740/kaggle/dsv/11815200",
+      "doi_url": "https://doi.org/10.34740/kaggle/dsv/11815200",
+      "url": "https://www.kaggle.com/dsv/11815200",
+      "openalex_url": "https://openalex.org/W6908963623",
+      "cited_by_count": 0,
+      "authors": [
+        "Andrés Chirinos"
+      ],
+      "sources": [
+        "ORCID",
+        "OpenAlex"
+      ]
+    }
+  ]
+}

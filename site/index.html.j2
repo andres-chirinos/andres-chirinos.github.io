@@ -38,6 +38,7 @@
         <nav aria-label="Navegación principal">
           <ul class="nav-list">
             <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+            <li><a class="nav-link nav-hide-sm" href="#publicaciones">Publicaciones</a></li>
             <li><a class="nav-link nav-hide-sm" href="#trayectoria">Trayectoria</a></li>
             <li><a class="nav-link nav-hide-sm" href="#habilidades">Habilidades</a></li>
             <li><a class="nav-link nav-hide-sm" href="#logros">Logros</a></li>
@@ -77,7 +78,8 @@
               <a class="btn btn-secondary" href="cv/">Ver CV público</a>
               <a class="btn btn-ghost" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
               <a class="btn btn-ghost" href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a class="btn btn-ghost" href="{{ profile.links.kaggle }}" target="_blank" rel="noopener noreferrer">Kaggle</a>
+              <a class="btn btn-ghost" href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a class="btn btn-ghost" href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex</a>
             </div>
           </div>
 
@@ -123,7 +125,7 @@
             <p class="section-eyebrow">Portafolio Vivo · Sincronizado con GitHub</p>
             <h2 id="heading-proyectos">Proyectos, observatorios y herramientas</h2>
             <p class="section-desc">
-              Actualizado automáticamente cada mes a partir de mis repositorios públicos y proyectos comunitarios
+              Ordenados de más reciente a más antiguo y actualizados automáticamente cada mes desde GitHub
               con vistas previas capturadas en vivo.
             </p>
           </div>
@@ -152,7 +154,7 @@
         </search>
 
         <p id="results-status" class="results-status" aria-live="polite">
-          Mostrando {{ projects_meta.catalog_count }} proyectos
+          Mostrando {{ projects_meta.catalog_count }} proyectos (del más reciente al más antiguo)
         </p>
 
         <div class="projects-grid">
@@ -204,7 +206,7 @@
               <span class="card-tech">
                 <span>{{ p.language }}</span>
                 {% if p.pushed_at %}
-                <span>· {{ p.pushed_at[:7] }}</span>
+                <span>· {{ p.pushed_at }}</span>
                 {% endif %}
               </span>
 
@@ -226,6 +228,83 @@
         </div>
       </div>
     </section>
+
+    {% if academic.works %}
+    <!-- Academic Publications & Datasets (ORCID · OpenAlex) -->
+    <section id="publicaciones" class="section" aria-labelledby="heading-publicaciones">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Producción Académica · ORCID &amp; OpenAlex</p>
+            <h2 id="heading-publicaciones">Publicaciones y conjuntos de datos</h2>
+            <p class="section-desc">
+              Sincronizados mensualmente desde mis registros públicos en
+              <a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID</a> y
+              <a href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex</a>.
+            </p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <a class="btn btn-ghost" href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID {{ profile.links.orcid }}</a>
+            <a class="btn btn-ghost" href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex {{ profile.links.openalex_id }}</a>
+          </div>
+        </div>
+
+        <ol class="works-list">
+          {% for w in academic.works %}
+          <li class="work-item">
+            <div class="work-head">
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;">
+                <span class="work-type">{{ w.type_label_es }}</span>
+                <span>{{ w.venue }}</span>
+                {% if w.cited_by_count and w.cited_by_count > 0 %}
+                <span>· {{ w.cited_by_count }} citas</span>
+                {% endif %}
+              </div>
+              <span>{{ w.publication_date or w.year }}</span>
+            </div>
+
+            <h3>
+              <a href="{{ w.url or w.doi_url or w.openalex_url }}" target="_blank" rel="noopener noreferrer" style="color: var(--ink); text-decoration: none;">
+                {{ w.title }}
+              </a>
+            </h3>
+
+            {% if w.authors %}
+            <p class="work-authors">
+              {% if w.authors | length > 4 %}
+                {{ w.authors[:4] | join(', ') }} <em>et al.</em> ({{ w.authors | length }} autores)
+              {% else %}
+                {{ w.authors | join(', ') }}
+              {% endif %}
+            </p>
+            {% endif %}
+
+            <div class="work-links">
+              {% if w.doi_url %}
+              <a href="{{ w.doi_url }}" target="_blank" rel="noopener noreferrer">DOI: {{ w.doi }}</a>
+              {% endif %}
+              {% if w.openalex_url %}
+              <a href="{{ w.openalex_url }}" target="_blank" rel="noopener noreferrer">Registro OpenAlex</a>
+              {% endif %}
+              {% if w.url and w.url != w.doi_url %}
+              <a href="{{ w.url }}" target="_blank" rel="noopener noreferrer">Abrir fuente</a>
+              {% endif %}
+            </div>
+          </li>
+          {% endfor %}
+        </ol>
+
+        {% if academic.openalex and academic.openalex.topics %}
+        <div class="topics-strip" aria-label="Áreas temáticas en OpenAlex">
+          <span class="sync-meta">Temas en OpenAlex:</span>
+          {% for topic in academic.openalex.topics %}
+          <span class="topic-pill">{{ topic }}</span>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+    </section>
+    {% endif %}
 
     <!-- Experience & Education -->
     <section id="trayectoria" class="section" aria-labelledby="heading-trayectoria">
@@ -398,6 +477,7 @@
           <li><a href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
           <li><a href="{{ profile.links.kaggle }}" target="_blank" rel="noopener noreferrer">Kaggle</a></li>
           <li><a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID</a></li>
+          <li><a href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex</a></li>
           <li><a href="{{ profile.person.notebook_url }}" target="_blank" rel="noopener noreferrer">El Cuaderno</a></li>
           <li><a href="cv/">CV público</a></li>
         </ul>

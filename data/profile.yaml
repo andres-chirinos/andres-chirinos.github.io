@@ -39,6 +39,8 @@ links:
   kaggle: "https://www.kaggle.com/andreschirinos"
   orcid: "0009-0004-1628-6135"
   orcid_url: "https://orcid.org/0009-0004-1628-6135"
+  openalex_id: "A5132619105"
+  openalex: "https://openalex.org/authors/A5132619105"
   twitter: "https://x.com/andreschirinos_"
   notebook: "https://cuaderno.andreschirinos.com/"
   sociest: "https://sociest.org/"
@@ -58,6 +60,18 @@ organizations:
     github: "https://github.com/clubalgoritmos"
 
 experience:
+  - id: "caf-datalake-2026"
+    organization: "CAF – Banco de Desarrollo de América Latina y el Caribe"
+    location: "La Paz, Bolivia"
+    role_es: "Ingeniero de Datos · Proyecto Data Lake (Ministerio de Economía y Finanzas Públicas)"
+    role_en: "Data Engineer · Data Lake Project (Ministry of Economy and Public Finance)"
+    period_es: "Noviembre – Diciembre 2026"
+    period_en: "November – December 2026"
+    highlights_es:
+      - "Ingeniería de datos para la iniciativa Data Lake orientada al Ministerio de Economía y Finanzas Públicas de Bolivia (registro público verificado en ORCID)."
+    highlights_en:
+      - "Data engineering for the Data Lake initiative supporting Bolivia's Ministry of Economy and Public Finance (verified via ORCID)."
+
   - id: "lonabol-2026"
     organization: "Lotería Nacional de Beneficencia y Salubridad (LONABOL)"
     location: "La Paz, Bolivia"
@@ -130,8 +144,8 @@ education:
   - id: "umsa"
     institution: "Universidad Mayor de San Andrés (UMSA)"
     location: "La Paz, Bolivia"
-    degree_es: "Licenciatura en Estadística (4.º Semestre)"
-    degree_en: "B.S. in Statistics (4th Semester)"
+    degree_es: "Licenciatura en Estadística · Mención Ciencia de Datos (4.º Semestre)"
+    degree_en: "B.S. in Statistics · Data Science Track (4th Semester)"
     period_es: "Marzo 2023 – En curso"
     period_en: "March 2023 – Present"
     highlights_es:
