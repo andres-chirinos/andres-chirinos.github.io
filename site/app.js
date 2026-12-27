@@ -44,10 +44,51 @@
     }
   });
 
-  // Print button on /cv/
+  // Print & language switch on /cv/ (Harvard CV)
   const printBtn = document.getElementById("cv-print-btn");
   if (printBtn) {
     printBtn.addEventListener("click", () => window.print());
+  }
+
+  const langBtns = Array.from(document.querySelectorAll("[data-cv-lang]"));
+  if (langBtns.length) {
+    for (const btn of langBtns) {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.cvLang;
+        for (const b of langBtns) {
+          b.setAttribute("aria-pressed", String(b === btn));
+        }
+        document.querySelectorAll("[data-cv-panel]").forEach((panel) => {
+          panel.hidden = panel.dataset.cvPanel !== lang;
+        });
+        document.documentElement.lang = lang || "es";
+      });
+    }
+  }
+
+  // Interactive GitHub Heatmap readout
+  const heatmap = document.getElementById("activity-heatmap");
+  const readout = document.getElementById("heatmap-readout");
+  if (heatmap && readout) {
+    const defaultText = readout.textContent || "";
+    const updateReadout = (cell) => {
+      if (!cell || !cell.dataset.dateLabel) return;
+      const count = Number(cell.dataset.count || 0);
+      const unit = count === 1 ? "contribución" : "contribuciones";
+      readout.textContent = `${cell.dataset.dateLabel} · ${count} ${unit}`;
+    };
+
+    heatmap.addEventListener("mouseover", (e) => {
+      const cell = e.target.closest(".hm-cell");
+      if (cell) updateReadout(cell);
+    });
+    heatmap.addEventListener("focusin", (e) => {
+      const cell = e.target.closest(".hm-cell");
+      if (cell) updateReadout(cell);
+    });
+    heatmap.addEventListener("mouseleave", () => {
+      readout.textContent = defaultText;
+    });
   }
 
   // Catalog filtering & search
@@ -82,7 +123,7 @@
     if (statusEl) {
       statusEl.textContent =
         visibleCount === cards.length
-          ? `Mostrando ${visibleCount} proyectos`
+          ? `Mostrando ${visibleCount} proyectos (del más reciente al más antiguo)`
           : `Mostrando ${visibleCount} de ${cards.length} proyectos`;
     }
   }
@@ -155,7 +196,6 @@
       dialog.showModal();
     });
 
-    // Mandatory fallback for browsers without native `closedby` support (e.g. Safari)
     if (!("closedBy" in HTMLDialogElement.prototype)) {
       dialog.addEventListener("click", (event) => {
         if (event.target !== dialog) return;

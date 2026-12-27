@@ -1,280 +1,149 @@
 ---
-title: "CV"
 format:
-  quarto-cv-pdf: default
+  pdf:
+    template: harvard-cv.tex
+    pdf-engine: pdflatex
 author: "Andrés Humberto Chirinos Lizondo"
-date: last-modified
 address: "La Paz, Bolivia"
 email: "contacto@andreschirinos.com"
-fontsize: 10.5pt
-github: "andres-chirinos"
-kaggle: "andreschirinos"
-orcid: "0009-0004-1628-6135"
-linkedin: "andres-chirinos"
 web: "www.andreschirinos.com"
-fontawesome: yes
-csl: apa-cv.csl
-validate-yaml: false
+github: "andres-chirinos"
+linkedin: "andres-chirinos"
+orcid: "0009-0004-1628-6135"
+fontsize: 10.5pt
 ---
 
-<!-- Archivo generado automáticamente por scripts/build_cv.py desde data/profile.yaml, data/projects.json y data/academic.json -->
+<!-- CV en formato Harvard generado automáticamente por scripts/build_cv.py -->
 
-# Resumen
+# Educación
 
-\begin{tabular}[t]{p{0.76\textwidth} p{0.20\textwidth}}
-Estudiante de Ingeniería de Sistemas y Estadística con sólida base en lógica matemática, arquitectura de software y análisis de datos. Ingresé a la universidad por mérito académico gracias a mi desempeño en Olimpiadas Científicas. Actualmente lidero e integro proyectos de ingeniería de datos, observatorios abiertos y sistemas de información orientados a la toma de decisiones basada en evidencia. &
-\raisebox{-72pt}[0pt][0pt]{\includegraphics[width=0.82\linewidth]{../assets/img/portrait.png}} \\
-\end{tabular}
+**Universidad de Aquino Bolivia (UDABOL)** \hfill La Paz, Bolivia  
+*Ingeniería de Sistemas (7.º Semestre)* \hfill Marzo 2023 – Presente
 
-# Experiencia Laboral
+- Líder del equipo representante en programación competitiva (ICPC) a nivel nacional durante 3 gestiones consecutivas (2023–2025).
+- 1.er lugar en la Feria de Sistemas de Información Geográfica 2025 con un planificador turístico de La Paz basado en mapas abiertos.
 
-### CAF – Banco de Desarrollo de América Latina y el Caribe \hfill La Paz, Bolivia
-Ingeniero de Datos · Proyecto Data Lake (Ministerio de Economía y Finanzas Públicas) \hfill _Noviembre – Diciembre 2026_
+**Universidad Mayor de San Andrés (UMSA)** \hfill La Paz, Bolivia  
+*Licenciatura en Estadística · Mención Ciencia de Datos (4.º Semestre)* \hfill Marzo 2023 – Presente
 
-- Ingeniería de datos para la iniciativa Data Lake orientada al Ministerio de Economía y Finanzas Públicas de Bolivia (registro público verificado en ORCID).
+- Ingreso directo por mérito académico tras obtener distinción en la Olimpiada Científica Escolar de Informática.
+- Fundador y presidente de la Sociedad Científica de Estudiantes de Estadística (SOCIEST).
 
-### Lotería Nacional de Beneficencia y Salubridad (LONABOL) \hfill La Paz, Bolivia
-Auxiliar de Sistemas \hfill _Mayo 2026_
+**Unidad Educativa Adventista Miraflores (UEAM)** \hfill La Paz, Bolivia  
+*Diploma de Bachiller en Humanidades* \hfill 2022
 
-- Seleccionado por recomendación docente para fortalecer operaciones tecnológicas internas.
-- Soporte informático integral en diagnóstico de hardware y software, seguridad operativa y propuesta de adopción de plataformas de interoperabilidad del Estado Boliviano.
+- Representante en Olimpiadas de Matemática, Química, Física, Informática y Geografía; presidente de promoción (2021–2022).
+- Integrante de la Banda Sinfónica ganadora del 1.er puesto nacional (2022).
 
-### Universidad Mayor de San Andrés (UMSA) \hfill La Paz, Bolivia
-Diseño y Evaluación de Boletas · Proyecto Censo Universitario UMSA 2025 \hfill _Mayo – Octubre 2025_
+# Experiencia
 
-- Coordinación de recolección de datos para ~80.000 estudiantes y ~2.000 docentes, gestionando 5 equipos de 4 personas mediante un sistema informático propio de seguimiento e integración con sistemas universitarios.
-- Administración de servidores GNU/Linux (Debian), establecimiento de túneles seguros y control de acceso perimetral con Cloudflare.
+**CAF – Banco de Desarrollo de América Latina y el Caribe** \hfill La Paz, Bolivia  
+*Ingeniero de Datos · Proyecto Data Lake (Ministerio de Economía y Finanzas Públicas)* \hfill Noviembre 2026 – Diciembre 2026
 
-### Instituto Nacional de Estadística (INE) \hfill La Paz, Bolivia
-Agente Censal y Supervisor de Sector · Censo de Población y Vivienda 2024 \hfill _Marzo 2024_
+- Estructuré e integré fuentes de información pública para el proyecto Data Lake orientado al Ministerio de Economía y Finanzas Públicas, fortaleciendo la consolidación de datos financieros.
+- Contribuí a estandarizar la organización y calidad de los registros institucionales para habilitar consultas analíticas confiables.
 
-- Designado Supervisor de Sector en la etapa de preparación por desempeño y compromiso técnico.
-- Coordinación logística de boletas censales en un complejo habitacional de ~80 viviendas y soporte metodológico en campo a agentes censales.
+**Lotería Nacional de Beneficencia y Salubridad (LONABOL)** \hfill La Paz, Bolivia  
+*Auxiliar de Sistemas* \hfill Mayo 2026
 
-### Universidad Mayor de San Andrés (UMSA) \hfill La Paz, Bolivia
-Agente Censal · Encuesta Institucional preparatoria para el 2.º Congreso \hfill _Septiembre – Octubre 2023_
+- Seleccionado por recomendación docente para dar soporte técnico integral en hardware y software al personal administrativo, reduciendo tiempos de atención ante fallas operativas.
+- Propuse mejoras de seguridad informática y el uso de plataformas de interoperabilidad del Estado Boliviano para agilizar procesos internos.
 
-- Recolección de datos a ~70 estudiantes y docentes en el campus de Cota Cota (Ciencias Puras y Naturales, Geografía y Ciencias de la Educación), optimizando el flujo de campo para completar la meta en la mitad del tiempo previsto.
+**Universidad Mayor de San Andrés (UMSA)** \hfill La Paz, Bolivia  
+*Coordinador de Boletas y Sistemas · Censo Universitario UMSA 2025* \hfill Mayo 2025 – Octubre 2025
 
-# Formación Académica
+- Coordiné el relevamiento censal de ~80.000 estudiantes y ~2.000 docentes, dirigiendo 5 equipos de 4 personas (20 colaboradores) mediante un sistema propio de control y seguimiento.
+- Integré el registro censal con bases universitarias existentes y administré servidores Linux con accesos seguros en la nube para asegurar disponibilidad continua durante picos de uso.
 
-### Universidad de Aquino Bolivia (UDABOL) \hfill La Paz, Bolivia
-Ingeniería de Sistemas (7.º Semestre) \hfill _Marzo 2023 – En curso_
+**Instituto Nacional de Estadística (INE)** \hfill La Paz, Bolivia  
+*Supervisor de Sector · Censo de Población y Vivienda 2024* \hfill Marzo 2024
 
-- Líder del equipo representante en Programación Competitiva (ICPC) a nivel nacional (2023 – Presente).
-- 1.er puesto en la Feria de Sistemas de Información Geográfica 2025 con un sistema de búsqueda y planificación turística basado en datos abiertos (Turisbol Engine), además de un prototipo de blockchain interna para trazabilidad académica.
+- Ascendido a Supervisor de Sector durante la etapa preparatoria gracias al rigor operativo y compromiso demostrado en campo.
+- Dirigí la logística y el control de calidad de boletas censales en un complejo de ~80 viviendas, brindando soporte continuo a los agentes censales.
 
-### Universidad Mayor de San Andrés (UMSA) \hfill La Paz, Bolivia
-Licenciatura en Estadística · Mención Ciencia de Datos (4.º Semestre) \hfill _Marzo 2023 – En curso_
+**Universidad Mayor de San Andrés (UMSA)** \hfill La Paz, Bolivia  
+*Agente Censal · Encuesta Institucional (2.º Congreso Universitario)* \hfill Septiembre 2023 – Octubre 2023
 
-- Ingreso libre por mérito académico gracias a desempeño destacado en la Olimpiada Científica Escolar de Informática.
-- Miembro fundador y presidente de la Sociedad Científica de Estudiantes de Estadística (SOCIEST).
+- Relevé datos de ~70 estudiantes y 5 docentes en 3 facultades del campus de Cota Cota, optimizando el recorrido para completar la meta en el 50 % del tiempo planificado (tiempo récord).
 
-### Unidad Educativa Adventista Miraflores (UEAM) \hfill La Paz, Bolivia
-Diploma de Bachiller en Humanidades \hfill _2022_
+# Proyectos Seleccionados
 
-- Representante en Olimpiadas de Matemática, Química, Física, Informática y Geografía.
-- Presidente de promoción (2021–2022) y percusionista de la Banda Sinfónica ganadora del 1.er puesto nacional (2022).
+**[Datos Bolivia](https://www.andreschirinos.com/datos-bo/)** \hfill 2026
 
-# Publicaciones y Conjuntos de Datos (ORCID · OpenAlex)
+- Buscador abierto que reúne 25 conjuntos de datos públicos sobre Bolivia para consulta ciudadana, periodismo e investigación.
 
-### Elecciones Subnacionales Bolivia 2026 \hfill Dataset
-Kaggle (2026-04-01) \hfill [DOI:10.34740/kaggle/ds/9894748](https://doi.org/10.34740/kaggle/ds/9894748)
+**[Empresas en Bolivia](https://www.andreschirinos.com/seprec-data/)** \hfill 2026
 
-### DataMesh Bolivia: Hacia un Ecosistema de Datos Colaborativo y Abierto \hfill Preprint
-Zenodo (2025-09-08) \hfill [DOI:10.5281/zenodo.22986310](https://doi.org/10.5281/zenodo.22986310)
+- Evolución y distribución de empresas formales registradas en Bolivia a partir de reportes públicos del SEPREC.
 
-### Peer-to-Peer Boliviano (BOB) Exchange Data \hfill Dataset
-Kaggle (2025-05-14) \hfill [DOI:10.34740/kaggle/dsv/11815200](https://doi.org/10.34740/kaggle/dsv/11815200)
+**[Justicia Penal en Bolivia](https://www.andreschirinos.com/portales.mp.gob.bo/)** \hfill 2026
 
-# Habilidades
+- Explorador interactivo de denuncias, casos abiertos y tiempos de cierre publicados por el Ministerio Público.
 
-\begin{tabular}{@{} l p{0.74\textwidth} @{}}
-\hline
-\textbf{Lenguajes} & Python (pandas, numpy, xarray, dask, DuckDB, matplotlib), TypeScript / JavaScript, SQL, R (básico) \\
-\hline
-\textbf{Ingeniería de Datos y ODKN} & Pipelines ETL reproducibles, Estándar ODKN / Frictionless / DataMesh, Web Scraping (BeautifulSoup, Playwright, Selenium), APIs REST, Parquet y CKAN 2.11, Automatización con GitHub Actions y Google Apps Script \\
-\hline
-\textbf{Datos Geoespaciales} & QGIS (intermedio) y ArcGIS (básico), Shapefiles, GeoJSON y Wikidata geoespacial, APIs de mapas y visualización cartográfica interactiva \\
-\hline
-\textbf{Desarrollo Web y Visualización} & HTML5, CSS moderno y JavaScript, Astro, Vite / React, Flask, Observable JS, Quarto y Streamlit, PostgreSQL, MongoDB, SQLite y DuckDB \\
-\hline
-\textbf{Infraestructura} & GNU/Linux on-premise (Debian), Cloudflare Tunnels \& Access, AWS (S3, EC2, RDS – nivel base), Docker, Git y GitHub \\
-\hline
-\textbf{Idiomas} & Español (nativo), Inglés (B2 intermedio – lectura y comunicación técnica) \\
-\hline
-\end{tabular}
+**[Sismos en Bolivia](https://www.andreschirinos.com/sismos/)** \hfill 2026
 
-# Liderazgo y Actividades Extracurriculares
+- Registro histórico y consulta abierta de actividad sísmica en Bolivia y la región andino-amazónica.
 
-### Sociedad Científica de Estudiantes de Estadística (SOCIEST) \hfill La Paz, Bolivia
-Presidente y Fundador \hfill _Octubre 2024 – En curso_
+**[Vivienda y Alquileres en Bolivia](https://www.andreschirinos.com/inmobiliaria-bo/)** \hfill 2026
 
-- Organización de talleres técnicos para estudiantes de estadística y ciencia de datos.
-- Impulso a la investigación estudiantil, análisis de datos públicos y plataformas colaborativas compartidas con ASOCIES-UMSA.
-- Articulación de convenios y alianzas con autoridades universitarias, sector privado y organizaciones civiles.
+- Seguimiento abierto de precios de venta, alquiler y anticrético de viviendas en distintas ciudades de Bolivia.
 
-### Club de Conquistadores \hfill La Paz, Bolivia
-Instructor y Consejero \hfill _Agosto 2021 – En curso_
+**[Ciencia en Bolivia](https://www.andreschirinos.com/ciencia/)** \hfill 2026
 
-- Formación práctica, liderazgo juvenil y valores éticos en actividades al aire libre.
-- Planificación y ejecución de campamentos, jornadas de integración y servicio comunitario.
+- Observatorio ciudadano para explorar la producción científica boliviana, sus autores, instituciones y áreas de investigación.
 
-# Proyectos Destacados
+**[Seguridad Ciudadana](https://www.andreschirinos.com/obscd/)** \hfill 2026
 
-### Datos Bolivia · Catálogo DataMesh \hfill GitHub
-Catálogo abierto federado de Datos Bolivia sobre ODKN con 25 bundles nativos, portal web estático y librería Python para proveedores bolivianos. \hfill [Sitio](https://www.andreschirinos.com/datos-bo/) · [Repositorio](https://github.com/andres-chirinos/datos-bo)
+- Boletines estadísticos de seguridad ciudadana de Bolivia limpiados y organizados para facilitar análisis y comparación.
 
-### SEPREC · Empresas Formales en Bolivia \hfill GitHub
-Recopilación y estructuración abierta de registros estadísticos del SEPREC sobre la base empresarial formal en Bolivia. \hfill [Sitio](https://www.andreschirinos.com/seprec-data/) · [Repositorio](https://github.com/andres-chirinos/seprec-data)
+**[Justicia y Género](https://www.andreschirinos.com/obs-organo-judicial/)** \hfill 2026
 
-### Mercado Inmobiliario Bolivia \hfill GitHub
-Base de datos abierta y extractores automatizados de oferta inmobiliaria en Bolivia (alquiler, anticrético y venta) bajo estándar ODKN v0.4. \hfill [Sitio](https://www.andreschirinos.com/inmobiliaria-bo/) · [Repositorio](https://github.com/andres-chirinos/inmobiliaria-bo)
+- Consulta organizada de indicadores del Observatorio de Justicia y Género del Órgano Judicial de Bolivia.
 
-### Observatorio · Ministerio Público \hfill GitHub
-Explorador analítico e interactivo basado en reportes públicos del Ministerio Público de Bolivia sobre incidencia delictiva y seguridad. \hfill [Sitio](https://www.andreschirinos.com/portales.mp.gob.bo/) · [Repositorio](https://github.com/andres-chirinos/portales.mp.gob.bo)
+**[Sitios Web de Bolivia (.bo)](https://www.andreschirinos.com/bolivia-web-observatory/)** \hfill 2026
 
-### Sismología de Bolivia y Cuadrante Andino \hfill GitHub
-Catálogo multi-bundle ODKN v0.4 que integra fuentes sismológicas públicas de Bolivia y la región andino-amazónica con contratos Frictionless. \hfill [Sitio](https://www.andreschirinos.com/sismos/) · [Repositorio](https://github.com/andres-chirinos/sismos)
+- Mapa y archivo histórico de portales públicos y dominios bolivianos en internet para estudiar su evolución.
 
-### Ciencia Abierta Bolivia \hfill GitHub
-Observatorio ciudadano de producción científica boliviana con explorador estático offline-first (Astro + Observable) y paquete de conocimiento ODKN v0.4. \hfill [Sitio](https://www.andreschirinos.com/ciencia/) · [Repositorio](https://github.com/andres-chirinos/ciencia)
+**[Consultas Rápidas en Portales CKAN](https://github.com/andres-chirinos/ckanext-duckdb-datastore)** \hfill 2026
 
-### OBSCD · E-Dossier de Seguridad Ciudadana \hfill GitHub
-Pipeline ETL reproducible en Python para descargar, des-pivotar y normalizar los boletines estadísticos de seguridad ciudadana (OBSCD). \hfill [Sitio](https://www.andreschirinos.com/obscd/) · [Repositorio](https://github.com/andres-chirinos/obscd)
+- Motor de consultas rápidas para analizar archivos grandes de datos abiertos directamente desde portales públicos con control de acceso.
 
-### Observatorio de Justicia y Género \hfill GitHub
-Extractor reproducible, datos normalizados y paquete ODKN del Observatorio de Justicia y Género del Órgano Judicial de Bolivia. \hfill [Sitio](https://www.andreschirinos.com/obs-organo-judicial/) · [Repositorio](https://github.com/andres-chirinos/obs-organo-judicial)
+# Publicaciones y Conjuntos de Datos
 
-### Observatorio de la Web Boliviana \hfill GitHub
-Consumidor ODKN v0.4 de dominios .bo con DuckDB/Parquet, bóveda WARC/PNG y exportadores reproducibles hacia Kaggle y Hugging Face. \hfill [Sitio](https://www.andreschirinos.com/bolivia-web-observatory/) · [Repositorio](https://github.com/andres-chirinos/bolivia-web-observatory)
+**Elecciones Subnacionales Bolivia 2026** — Kaggle · [DOI: 10.34740/kaggle/ds/9894748](https://doi.org/10.34740/kaggle/ds/9894748) \hfill 2026
 
-### ckanext-duckdb-datastore \hfill GitHub
-Motor analítico DuckDB independiente para CKAN 2.11+ sobre Parquet/CSV en S3 con políticas de seguridad RLS/CLS mediante Open Policy Agent. \hfill [Repositorio](https://github.com/andres-chirinos/ckanext-duckdb-datastore)
+**DataMesh Bolivia: Hacia un Ecosistema de Datos Colaborativo y Abierto** — Zenodo · [DOI: 10.5281/zenodo.22986310](https://doi.org/10.5281/zenodo.22986310) \hfill 2025
 
-### ckanext-odkn (Extensión CKAN 2.11) \hfill GitHub
-Extensión de CKAN 2.11 que implementa contratos de datos ODKN, enrutamiento multi-estándar (DCAT, Scheming, Datastore) y validación integrada. \hfill [Repositorio](https://github.com/andres-chirinos/ckanext-odkn)
+**Peer-to-Peer Boliviano (BOB) Exchange Data** — Kaggle · [DOI: 10.34740/kaggle/dsv/11815200](https://doi.org/10.34740/kaggle/dsv/11815200) \hfill 2025
 
-### Normas Bolivia · Gaceta Estructurada \hfill GitHub
-Compendio estructurado de normativa legal vigente de Bolivia, preparado para consulta abierta y procesamiento de lenguaje natural (NLP). \hfill [Sitio](https://datosbolivia.github.io/normas-bolivia/) · [Repositorio](https://github.com/datosbolivia/normas-bolivia)
+# Liderazgo y Actividades
 
-### Avisario Hemerográfico · Archivo Asamblea \hfill GitHub
-Índice hemerográfico abierto y visor web para explorar la prensa histórica boliviana (1873–1942) sobre paquete semántico ODKN v0.4. \hfill [Sitio](https://www.andreschirinos.com/archivo-asamblea/) · [Repositorio](https://github.com/andres-chirinos/archivo-asamblea)
+**Sociedad Científica de Estudiantes de Estadística (SOCIEST)** \hfill La Paz, Bolivia  
+*Presidente y Fundador* \hfill Octubre 2024 – Presente
 
-### BCB · Series del Banco Central de Bolivia \hfill GitHub
-Paquete de datos abiertos ODKN v0.4 con series macroeconómicas y familias documentales del Banco Central de Bolivia. \hfill [Repositorio](https://github.com/andres-chirinos/bcb-data)
+- Lidero la organización de talleres prácticos de estadística y análisis de datos abiertos, promoviendo proyectos de investigación estudiantil en la UMSA.
+- Impulsé plataformas digitales compartidas con ASOCIES-UMSA y gestioné acuerdos de colaboración con autoridades académicas, empresas y ONG.
 
-### Datos Abiertos La Paz (ETL → Kaggle) \hfill GitHub
-Pipelines reproducibles en Python para ingesta, limpieza y publicación del Anuario Estadístico Municipal de La Paz en Kaggle. \hfill [Repositorio](https://github.com/andres-chirinos/datos-abiertos-lapaz)
+**Club de Conquistadores** \hfill La Paz, Bolivia  
+*Instructor y Consejero* \hfill Agosto 2021 – Presente
 
-### INE Bolivia · Catálogo ANDA y Series \hfill GitHub
-Bundle ODKN que indexa el catálogo ANDA del INE (121 estudios DDI y 42.000+ variables) y normaliza 15 familias estadísticas oficiales. \hfill [Repositorio](https://github.com/andres-chirinos/ine-data)
+- Guío a niños y jóvenes en campamentos, habilidades prácticas, liderazgo y actividades de servicio comunitario durante más de 5 años.
 
-### DataMesh SDK (OKF / ODKF) \hfill GitHub
-SDK descentralizado en arquitectura hexagonal para el Formato de Conocimiento Abierto Federado (OKF / ODKF). \hfill [Sitio](https://datosbolivia.github.io/datamesh/) · [Repositorio](https://github.com/datosbolivia/datamesh)
+# Habilidades e Idiomas
 
-### Portal DataMesh · Datos Bolivia \hfill GitHub
-Registro central y portal comunitario de datos abiertos de la red DataMesh Bolivia. \hfill [Sitio](https://datosbolivia.github.io/) · [Repositorio](https://github.com/datosbolivia/datosbolivia.github.io)
+**Programación:** Python (pandas, numpy, DuckDB, matplotlib), JavaScript / TypeScript, SQL, R (básico).  
+**Análisis y Gestión de Datos:** Limpieza y automatización de datos, Recolección web (Playwright, Selenium, BeautifulSoup), APIs y bases de datos (PostgreSQL, MongoDB, SQLite), Portales de datos abiertos (CKAN).  
+**Mapas y Territorio:** QGIS (intermedio) y ArcGIS (básico), Mapas interactivos y datos geográficos, Wikidata geoespacial.  
+**Web y Visualización:** HTML5, CSS moderno, Astro y React, Tableros interactivos (Observable, Quarto, Streamlit), Flask.  
+**Servidores y Nube:** Linux (Debian), Git y GitHub Actions, Cloudflare, Docker y AWS (S3, EC2, RDS).  
+**Idiomas:** Español (nativo), Inglés (B2 intermedio – lectura y comunicación técnica).  
 
-# Logros y Reconocimientos
+# Reconocimientos
 
-### 1.er Puesto · Feria de Sistemas de Información Geográfica (Turisbol Engine) \hfill La Paz, Bolivia
-Universidad de Aquino Bolivia (UDABOL) \hfill _2025_
-
-### Mención de Honor · ICPC South America / South Finals 2025 \hfill Santa Cruz, Bolivia
-International Collegiate Programming Contest \hfill _Noviembre 2025_
-
-### Panelista · Segundo Panel de Alfabetización Estadística \hfill La Paz, Bolivia
-Fundación ARU \hfill _Noviembre 2025_
-
-### Participación · ICPC Bolivia (Competencia Boliviana de Programación 2025) \hfill La Paz, Bolivia
-ICPC Bolivia \hfill _Septiembre 2025_
-
-### Mención de Honor · ICPC South America / South Finals 2024 \hfill Tarija, Bolivia
-International Collegiate Programming Contest \hfill _Noviembre 2024_
-
-### Participación · ICPC Bolivia (Competencia Boliviana de Programación 2024) \hfill La Paz, Bolivia
-ICPC Bolivia \hfill _Agosto 2024_
-
-### Medalla de Bronce (Finalista) · Sansi Cup 2023 \hfill Cochabamba, Bolivia
-Universidad Mayor de San Simón · Depto. de Informática y Sistemas \hfill _Diciembre 2023_
-
-### 3.er Lugar (Finalista) · Chukuta Grand Developer – Coding \hfill La Paz, Bolivia
-Gobierno Autónomo Municipal de La Paz \hfill _Noviembre 2023_
-
-### Mención de Honor (51.º Lugar) · ICPC South America / South Finals 2023 \hfill La Paz, Bolivia
-International Collegiate Programming Contest \hfill _Octubre 2023_
-
-### Mención de Honor (41.º Lugar) · ICPC Bolivia Preliminary 2023 \hfill La Paz, Bolivia
-International Collegiate Programming Contest \hfill _Septiembre 2023_
-
-### Mención de Honor · Olimpiadas de Ciencias San Andrés 2022 (Informática y Geografía) \hfill La Paz, Bolivia
-Universidad Mayor de San Andrés \hfill _Diciembre 2022_
-
-### Participación · XVIII Concurso Canguro Matemático Bolivia 2021 \hfill La Paz, Bolivia
-Association Kangourou sans Frontières \hfill _Junio 2021_
-
-### Diploma Mención de Honor · 14.ª Olimpiada Paceña de Matemática \hfill La Paz, Bolivia
-Universidad Mayor de San Andrés \hfill _Diciembre 2018_
-
-# Formación Adicional
-
-### Congreso Internacional de Ciencias Puras y Naturales (CI-FCPN) \hfill La Paz, Bolivia
-Facultad de Ciencias Puras y Naturales · UMSA \hfill _Mayo 2026_
-
-### Taller «Palabras que Venden Ideas: Redacción de Artículos Científicos» \hfill La Paz, Bolivia
-IEEE – Sección Bolivia \hfill _Diciembre 2025_
-
-### AbreLatam · conDatos 2025 \hfill Latinoamérica
-Iniciativa Latinoamericana por los Datos Abiertos (ILDA) \hfill _Julio 2025_
-
-### XXIX Congreso Internacional de Ciencias de la Computación (CICC 2025) \hfill La Paz, Bolivia
-Universidad de Aquino Bolivia \hfill _Junio 2025_
-
-### Aspire Leaders Program \hfill Virtual
-Aspire Institute \hfill _Mayo 2025_
-
-### Tecnologías de Internet, DNS y funcionamiento de la red \hfill Virtual
-ICANN \hfill _Abril 2025_
-
-### Programa Incuba Unión Huawei (Etapa 1) \hfill Virtual
-Fundación Emprender Futuro \hfill _Enero 2025_
-
-### Base de Datos PostgreSQL Server \hfill Virtual
-Udemy \hfill _Enero 2025_
-
-### Google: Inteligencia Artificial y Productividad \hfill Virtual
-Santander Open Academy \hfill _Enero 2025_
-
-### Conferencia PyDay La Paz 2024 \hfill La Paz, Bolivia
-Python La Paz \hfill _Noviembre 2024_
-
-### XXVIII Congreso Internacional de Ciencias de la Computación (CICC 2024) \hfill La Paz, Bolivia
-Universidad de Aquino Bolivia \hfill _Junio 2024_
-
-### Capacitación de Agente Censal · Censo de Población y Vivienda 2024 \hfill La Paz, Bolivia
-Instituto Nacional de Estadística (INE) \hfill _Marzo 2024_
-
-### Python Essentials 1 & 2 \hfill Virtual
-Cisco Networking Academy \hfill _Octubre 2023_
-
-### XXVII Congreso Internacional de Ciencias de la Computación (CICC 2023) \hfill La Paz, Bolivia
-Universidad de Aquino Bolivia \hfill _Junio 2023_
-
-# Referencias
-
-### Ph.D. Juan Carlos Flores López
-Docente de Probabilidad y Jefe Inmediato Superior · Censo Universitario UMSA 2025 — Universidad Mayor de San Andrés
-_Contacto directo disponible a solicitud._
-
-### Lic. María Isabel Conde Altamirano
-Docente de Programación Estadística — Universidad Mayor de San Andrés
-_Contacto directo disponible a solicitud._
-
-### Ing. Adhemar Hugo Ramírez Castellón
-Docente de Programación y Bases de Datos · Coach de Programación Competitiva (ICPC) — Universidad de Aquino Bolivia
-_Contacto directo disponible a solicitud._
-
-### Lic. Richard Conde Cussi
-Docente de Geografía, Cívica e Historia — Unidad Educativa Adventista Miraflores
-_Contacto directo disponible a solicitud._
+**1.er Lugar · Feria de Sistemas de Información Geográfica (Mapa Turístico de La Paz)** — Universidad de Aquino Bolivia (UDABOL) \hfill 2025  
+**Mención de Honor · ICPC South America / South Finals 2025** — International Collegiate Programming Contest \hfill Noviembre 2025  
+**Panelista · Segundo Panel de Alfabetización Estadística** — Fundación ARU \hfill Noviembre 2025  
+**Mención de Honor · ICPC South America / South Finals 2024** — International Collegiate Programming Contest \hfill Noviembre 2024  
+**Medalla de Bronce (Finalista) · Sansi Cup 2023** — Universidad Mayor de San Simón \hfill Diciembre 2023  
+**3.er Lugar (Finalista) · Chukuta Grand Developer – Programación** — Gobierno Autónomo Municipal de La Paz \hfill Noviembre 2023  
+**Mención de Honor · Olimpiadas de Ciencias San Andrés 2022 (Informática y Geografía)** — Universidad Mayor de San Andrés \hfill Diciembre 2022

@@ -3,6 +3,8 @@
 Compila el sitio web estático en `dist/` a partir de:
 - `data/profile.yaml`
 - `data/projects.json`
+- `data/academic.json`
+- `data/stats.json`
 - `site/*.j2`, `site/styles.css`, `site/app.js`
 - `assets/img/` y `assets/screenshots/`
 
@@ -22,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PROFILE_PATH = ROOT / "data" / "profile.yaml"
 PROJECTS_PATH = ROOT / "data" / "projects.json"
 ACADEMIC_PATH = ROOT / "data" / "academic.json"
+STATS_PATH = ROOT / "data" / "stats.json"
 SITE_SRC = ROOT / "site"
 ASSETS_SRC = ROOT / "assets"
 DIST_DIR = ROOT / "dist"
@@ -35,15 +38,20 @@ def main() -> int:
         if ACADEMIC_PATH.exists()
         else {"works": [], "works_count": 0, "orcid": {}, "openalex": {}}
     )
+    stats_payload = (
+        json.loads(STATS_PATH.read_text(encoding="utf-8"))
+        if STATS_PATH.exists()
+        else {"github": {}, "heatmap": {"weeks": [], "month_labels": []}, "monthly_activity": [], "languages": [], "categories": []}
+    )
+
     projects = projects_payload.get("projects", [])
-    cv_projects = [p for p in projects if p.get("include_in_cv")][:16]
+    cv_projects = [p for p in projects if p.get("include_in_cv")][:10]
 
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
     (DIST_DIR / "assets").mkdir(parents=True, exist_ok=True)
     (DIST_DIR / "cv").mkdir(parents=True, exist_ok=True)
 
-    # Copy static assets
     shutil.copy2(SITE_SRC / "styles.css", DIST_DIR / "assets" / "styles.css")
     shutil.copy2(SITE_SRC / "app.js", DIST_DIR / "assets" / "app.js")
     if (ASSETS_SRC / "img").exists():
@@ -64,6 +72,7 @@ def main() -> int:
         "cv_projects": cv_projects,
         "projects_meta": projects_payload,
         "academic": academic_payload,
+        "stats": stats_payload,
     }
 
     index_html = env.get_template("index.html.j2").render(**context)
@@ -72,18 +81,20 @@ def main() -> int:
     cv_html = env.get_template("cv.html.j2").render(**context)
     (DIST_DIR / "cv" / "index.html").write_text(cv_html, encoding="utf-8")
 
-    # Export public JSON catalogs for machine-readability / integrations
+    # Export public JSON datasets
     shutil.copy2(PROJECTS_PATH, DIST_DIR / "projects.json")
     if ACADEMIC_PATH.exists():
         shutil.copy2(ACADEMIC_PATH, DIST_DIR / "academic.json")
+    if STATS_PATH.exists():
+        shutil.copy2(STATS_PATH, DIST_DIR / "stats.json")
 
-    # GitHub Pages custom domain + disable Jekyll processing
     (DIST_DIR / "CNAME").write_text(f"{profile['person']['domain']}\n", encoding="utf-8")
     (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     print(
         f"Built static site in {DIST_DIR} "
-        f"({len(projects)} projects, {academic_payload.get('works_count', 0)} works, CNAME={profile['person']['domain']})."
+        f"({len(projects)} projects, {academic_payload.get('works_count', 0)} works, "
+        f"{stats_payload.get('github', {}).get('total_contributions', 0)} contributions)."
     )
     return 0
 

@@ -37,12 +37,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sync_projects.py
 
+      - name: Sync GitHub activity heatmap & stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_stats.py
+
       - name: Sync academic works from ORCID & OpenAlex
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python3 scripts/sync_academic.py
 
-      - name: Regenerate public Quarto CV & Profile README
+      - name: Regenerate public Harvard CV & Profile README
         run: |
           python3 scripts/build_cv.py
           python3 scripts/build_readme.py
@@ -50,13 +55,13 @@ jobs:
       - name: Build static website
         run: python3 scripts/build_site.py
 
-      - name: Commit updated catalog, academic records, screenshots, CV sources, and profile README
+      - name: Commit updated catalog, stats, academic records, screenshots, CV sources, and profile README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/projects.json data/academic.json assets/screenshots cv/CV.qmd cv/CV_en.qmd cv/projects.bib cv/publications.bib profile-readme/README.md
+          git add data/projects.json data/stats.json data/academic.json assets/screenshots cv/CV.qmd cv/CV_en.qmd cv/projects.bib cv/publications.bib profile-readme/README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(sync): actualización mensual de GitHub, ORCID/OpenAlex y capturas ($(date -u +'%Y-%m'))"
+            git commit -m "chore(sync): actualización mensual de proyectos, métricas, ORCID/OpenAlex y capturas ($(date -u +'%Y-%m'))"
             git push
           else
             echo "Sin cambios nuevos en el catálogo."

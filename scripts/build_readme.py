@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
 """
-Genera un README de perfil limpio y sin información confidencial para
+Genera un README de perfil claro, sin tecnicismos ni información confidencial para
 https://github.com/andres-chirinos/andres-chirinos a partir de
-`data/profile.yaml`, `data/projects.json` y `data/academic.json`.
-
-Uso:
-    python3 scripts/build_readme.py
-    python3 scripts/build_readme.py --output /ruta/al/README.md
+`data/profile.yaml`, `data/projects.json`, `data/academic.json` y `data/stats.json`.
 """
 
 from __future__ import annotations
@@ -22,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PROFILE_PATH = ROOT / "data" / "profile.yaml"
 PROJECTS_PATH = ROOT / "data" / "projects.json"
 ACADEMIC_PATH = ROOT / "data" / "academic.json"
+STATS_PATH = ROOT / "data" / "stats.json"
 DEFAULT_OUT = ROOT / "profile-readme" / "README.md"
 
 
@@ -29,18 +26,17 @@ def render_profile_readme(
     profile: dict[str, Any],
     projects_payload: dict[str, Any],
     academic_payload: dict[str, Any],
+    stats_payload: dict[str, Any],
 ) -> str:
     person = profile["person"]
     links = profile["links"]
     projects = projects_payload.get("projects", [])
     works = academic_payload.get("works", [])
+    gh_stats = stats_payload.get("github", {})
     synced_date = projects_payload.get("synced_date", "")
 
-    # Proyectos más recientes con sitio en vivo (ya vienen ordenados de más reciente a más antiguo)
     recent_live = [p for p in projects if p.get("live_url") and p.get("live_status") == "live"][:10]
-    engineering_tools = [
-        p for p in projects if p.get("category") == "Ingeniería y Herramientas" and p.get("repo_url")
-    ][:6]
+    tools = [p for p in projects if p.get("category") == "Herramientas" and p.get("repo_url")][:6]
 
     orcid_badge = links["orcid"].replace("-", "--")
     openalex_url = links.get("openalex", "https://openalex.org/authors/A5132619105")
@@ -57,32 +53,43 @@ def render_profile_readme(
             f"[![Kaggle](https://img.shields.io/badge/Kaggle-andreschirinos-20BEFF?style=flat-square&logo=kaggle&logoColor=white)]({links['kaggle']}) "
             f"[![ORCID](https://img.shields.io/badge/ORCID-{orcid_badge}-A6CE39?style=flat-square&logo=orcid&logoColor=white)]({links['orcid_url']}) "
             f"[![OpenAlex](https://img.shields.io/badge/OpenAlex-{openalex_id}-C84B31?style=flat-square)]({openalex_url}) "
-            f"[![El Cuaderno](https://img.shields.io/badge/El_Cuaderno-Notas-3D4A54?style=flat-square&logo=obsidian&logoColor=white)]({links['notebook']})"
+            f"[![CV Harvard](https://img.shields.io/badge/CV-Formato_Harvard-2B3A42?style=flat-square)]({person['website']}cv/)"
         ),
         "",
         person["summary_es"],
         "",
-        "### Qué estoy construyendo",
+    ]
+
+    if gh_stats.get("total_contributions"):
+        total_c = f"{gh_stats['total_contributions']:,}".replace(",", ".")
+        lines += [
+            f"> **Actividad del último año:** **{total_c} contribuciones** en **{gh_stats.get('active_weeks', 0)}/{gh_stats.get('total_weeks', 52)} semanas** "
+            f"· **{projects_payload.get('live_count', 0)} sitios en línea** · **{len(works)} publicaciones con DOI**.",
+            "",
+        ]
+
+    lines += [
+        "### En qué trabajo",
         "",
-        "- **Datos Abiertos y ODKN (Bolivia):** paquetes de datos autoexplicativos, contratos Frictionless, observatorios estáticos offline-first y catálogo federado DataMesh.",
-        "- **Ingeniería de Datos y CKAN:** pipelines ETL reproducibles en Python/DuckDB/Parquet, automatización con GitHub Actions y extensiones para CKAN 2.11 (`ckanext-odkn`, `ckanext-duckdb-datastore`).",
-        "- **Comunidad y Ciencia de Datos:** presidente y fundador de [**SOCIEST**](https://sociest.org/) (UMSA), impulsor de [**Datos Bolivia**](https://datosbolivia.github.io/) y líder del equipo universitario de programación competitiva en [**Club de Algoritmos**](https://github.com/clubalgoritmos) (ICPC South Finals 2023–2025).",
+        "- **Datos públicos de Bolivia:** observatorios interactivos, mapas y buscadores abiertos sobre vivienda, justicia, ciencia, sismos, empresas y elecciones.",
+        "- **Análisis e ingeniería de datos:** automatización de recolección, limpieza y consulta rápida de grandes volúmenes de información pública.",
+        "- **Comunidad:** presidente y fundador de [**SOCIEST**](https://sociest.org/) (UMSA), impulsor de [**Datos Bolivia**](https://datosbolivia.github.io/) y capitán del equipo universitario de programación competitiva (ICPC South Finals 2023–2025).",
         "",
         "---",
         "",
-        "## Proyectos y Observatorios Recientes",
+        "## Proyectos Recientes",
         "",
-        f"Ordenados de más reciente a más antiguo · Catálogo completo con capturas en vivo en [**{person['domain']}**]({person['website']}).",
+        f"Ordenados del más reciente al más antiguo · Catálogo completo con vistas previas y mapa de actividad en [**{person['domain']}**]({person['website']}).",
         "",
-        "| Proyecto | Enfoque | Actualizado | Enlaces |",
+        "| Proyecto | Qué permite ver | Actualizado | Enlaces |",
         "| :--- | :--- | :---: | :--- |",
     ]
 
     for p in recent_live:
         title = p["title"]
         desc = p["description_es"]
-        if len(desc) > 130:
-            desc = desc[:127].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+        if len(desc) > 125:
+            desc = desc[:122].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
         pushed = (p.get("pushed_at") or "")[:7]
         link_bits = []
         if p.get("live_url"):
@@ -94,7 +101,7 @@ def render_profile_readme(
     if works:
         lines += [
             "",
-            "## Publicaciones y Datasets (ORCID · OpenAlex)",
+            "## Publicaciones y Conjuntos de Datos",
             "",
         ]
         for w in works:
@@ -109,18 +116,19 @@ def render_profile_readme(
             suffix = f" — {' · '.join(link_parts)}" if link_parts else ""
             lines.append(f"- **{w['title']}** (`{kind}` · {venue} · `{date_lbl}`){suffix}")
 
-    lines += [
-        "",
-        "## Herramientas, Extensiones y Datos",
-        "",
-    ]
-    for p in engineering_tools:
-        url = p.get("repo_url") or p.get("live_url")
-        lines.append(f"- [**{p['title']}**]({url}) — {p['description_es']}")
+    if tools:
+        lines += [
+            "",
+            "## Herramientas Abiertas",
+            "",
+        ]
+        for p in tools:
+            url = p.get("repo_url") or p.get("live_url")
+            lines.append(f"- [**{p['title']}**]({url}) — {p['description_es']}")
 
     lines += [
         "",
-        "## Stack Técnico",
+        "## Habilidades",
         "",
     ]
     for sk in profile.get("skills", []):
@@ -130,7 +138,7 @@ def render_profile_readme(
 
     lines += [
         "",
-        "## Reconocimientos Recientes",
+        "## Reconocimientos",
         "",
     ]
     for aw in [a for a in profile.get("awards", []) if a.get("featured")][:6]:
@@ -142,14 +150,14 @@ def render_profile_readme(
         "",
         "## Contacto y CV",
         "",
-        f"- **Sitio personal y portafolio vivo:** [{person['website']}]({person['website']})",
-        f"- **CV público imprimible:** [{person['website']}cv/]({person['website']}cv/)",
+        f"- **Sitio personal:** [{person['website']}]({person['website']})",
+        f"- **CV en formato Harvard:** [{person['website']}cv/]({person['website']}cv/)",
         f"- **ORCID / OpenAlex:** [{links['orcid']}]({links['orcid_url']}) · [{openalex_id}]({openalex_url})",
-        f"- **Correo público:** [{person['email_public']}](mailto:{person['email_public']})",
-        f"- **Bóveda de notas:** [{person['notebook_url']}]({person['notebook_url']})",
+        f"- **Correo:** [{person['email_public']}](mailto:{person['email_public']})",
+        f"- **Cuaderno de notas:** [{person['notebook_url']}]({person['notebook_url']})",
         "",
-        f"<sub>Sincronizado desde [{person['handle']}.github.io](https://github.com/{person['handle']}/{person['handle']}.github.io)"
-        + (f" · Última actualización: {synced_date}" if synced_date else "")
+        f"<sub>Actualizado desde [{person['handle']}.github.io](https://github.com/{person['handle']}/{person['handle']}.github.io)"
+        + (f" · {synced_date}" if synced_date else "")
         + "</sub>",
         "",
     ]
@@ -165,7 +173,8 @@ def main() -> int:
     profile = yaml.safe_load(PROFILE_PATH.read_text(encoding="utf-8"))
     projects_payload = json.loads(PROJECTS_PATH.read_text(encoding="utf-8")) if PROJECTS_PATH.exists() else {"projects": []}
     academic_payload = json.loads(ACADEMIC_PATH.read_text(encoding="utf-8")) if ACADEMIC_PATH.exists() else {"works": []}
-    content = render_profile_readme(profile, projects_payload, academic_payload)
+    stats_payload = json.loads(STATS_PATH.read_text(encoding="utf-8")) if STATS_PATH.exists() else {"github": {}}
+    content = render_profile_readme(profile, projects_payload, academic_payload, stats_payload)
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(content, encoding="utf-8")

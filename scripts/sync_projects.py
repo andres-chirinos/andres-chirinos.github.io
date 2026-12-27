@@ -211,12 +211,12 @@ def infer_category(repo: dict[str, Any], description: str) -> str:
         ]
     ).lower()
     if any(k in text for k in ("charla", "conocimiento", "competitive", "cuaderno", "islp", "sociest")):
-        return "Comunidad y Educación"
+        return "Comunidad"
     if any(k in text for k in ("observatorio", "dashboard", "monitor", "visor", "portales", "elecciones", "ciencia", "turisbol", "pasajes", "p2p", "usdt")):
-        return "Observatorios y Dashboards"
+        return "Observatorios"
     if any(k in text for k in ("odkn", "datamesh", "datos", "censo", "ine", "bcb", "seprec", "sismo", "gtfs", "normas", "anh", "asfi", "obscd", "inmobiliaria", "air-quality", "crawl")):
-        return "Datos Abiertos y ODKN"
-    return "Ingeniería y Herramientas"
+        return "Datos de Bolivia"
+    return "Herramientas"
 
 
 def pretty_title(repo_name: str) -> str:

@@ -38,11 +38,10 @@
         <nav aria-label="Navegación principal">
           <ul class="nav-list">
             <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+            <li><a class="nav-link nav-hide-sm" href="#actividad">Actividad</a></li>
             <li><a class="nav-link nav-hide-sm" href="#publicaciones">Publicaciones</a></li>
-            <li><a class="nav-link nav-hide-sm" href="#trayectoria">Trayectoria</a></li>
+            <li><a class="nav-link nav-hide-sm" href="#experiencia">Experiencia</a></li>
             <li><a class="nav-link nav-hide-sm" href="#habilidades">Habilidades</a></li>
-            <li><a class="nav-link nav-hide-sm" href="#logros">Logros</a></li>
-            <li><a class="nav-link nav-hide-sm" href="{{ profile.person.notebook_url }}" target="_blank" rel="noopener noreferrer">Cuaderno</a></li>
             <li><a class="nav-link is-emphasis" href="cv/">CV</a></li>
           </ul>
         </nav>
@@ -62,7 +61,7 @@
   </header>
 
   <main id="contenido-principal">
-    <!-- Hero -->
+    <!-- Inicio -->
     <section id="inicio" class="hero">
       <div class="container">
         <div class="hero-grid">
@@ -74,12 +73,11 @@
             <p class="hero-lead">{{ profile.person.summary_es }}</p>
 
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#proyectos">Explorar proyectos</a>
-              <a class="btn btn-secondary" href="cv/">Ver CV público</a>
+              <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+              <a class="btn btn-secondary" href="cv/">CV en formato Harvard</a>
               <a class="btn btn-ghost" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
               <a class="btn btn-ghost" href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
               <a class="btn btn-ghost" href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID</a>
-              <a class="btn btn-ghost" href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex</a>
             </div>
           </div>
 
@@ -96,58 +94,57 @@
           </div>
         </div>
 
-        <div class="hero-meta-strip" aria-label="Resumen de actividad">
+        <div class="hero-meta-strip" aria-label="Resumen">
           <div class="meta-item">
-            <span class="meta-value">{{ projects_meta.catalog_count }}</span>
-            <span class="meta-label">Proyectos en catálogo ({{ projects_meta.live_count }} con sitio en vivo)</span>
+            <span class="meta-value">{{ projects_meta.live_count }}</span>
+            <span class="meta-label">Sitios y observatorios en línea</span>
           </div>
           <div class="meta-item">
-            <span class="meta-value">{{ projects_meta.total_public_repos }}+</span>
-            <span class="meta-label">Repositorios públicos en GitHub</span>
+            <span class="meta-value">{% if stats.github.total_contributions %}{{ "{:,}".format(stats.github.total_contributions).replace(",", ".") }}{% else %}{{ projects_meta.total_public_repos }}+{% endif %}</span>
+            <span class="meta-label">Contribuciones en el último año</span>
           </div>
           <div class="meta-item">
-            <span class="meta-value">SOCIEST · Datos Bolivia</span>
-            <span class="meta-label">Comunidades de estadística y datos abiertos</span>
+            <span class="meta-value">~82.000</span>
+            <span class="meta-label">Personas alcanzadas en el Censo UMSA</span>
           </div>
           <div class="meta-item">
-            <span class="meta-value">ICPC 2023–2025</span>
-            <span class="meta-label">Mención de Honor · South America Finals</span>
+            <span class="meta-value">3× ICPC</span>
+            <span class="meta-label">Mención de Honor en Finales Sudamericanas</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects Catalog -->
+    <!-- Proyectos -->
     <section id="proyectos" class="section" aria-labelledby="heading-proyectos">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-eyebrow">Portafolio Vivo · Sincronizado con GitHub</p>
-            <h2 id="heading-proyectos">Proyectos, observatorios y herramientas</h2>
+            <p class="section-eyebrow">Portafolio</p>
+            <h2 id="heading-proyectos">Proyectos</h2>
             <p class="section-desc">
-              Ordenados de más reciente a más antiguo y actualizados automáticamente cada mes desde GitHub
-              con vistas previas capturadas en vivo.
+              Del más reciente al más antiguo. Cada mes se revisan automáticamente los sitios en línea y se actualizan sus vistas previas.
             </p>
           </div>
-          <p class="sync-meta">Última sincronización: {{ projects_meta.synced_date }}</p>
+          <p class="sync-meta">Actualizado: {{ projects_meta.synced_date }}</p>
         </div>
 
         <search class="catalog-controls" aria-label="Filtrar y buscar proyectos">
-          <div class="filter-chips" role="group" aria-label="Categorías de proyectos">
+          <div class="filter-chips" role="group" aria-label="Temas">
             <button type="button" class="chip" data-filter="all" aria-pressed="true">Todos ({{ projects_meta.catalog_count }})</button>
-            <button type="button" class="chip" data-filter="live" aria-pressed="false">Con vista en vivo ({{ projects_meta.live_count }})</button>
+            <button type="button" class="chip" data-filter="live" aria-pressed="false">En línea ({{ projects_meta.live_count }})</button>
             {% for cat in projects_meta.categories %}
             <button type="button" class="chip" data-filter="{{ cat }}" aria-pressed="false">{{ cat }}</button>
             {% endfor %}
           </div>
 
           <div class="search-box">
-            <label for="project-search" class="visually-hidden">Buscar proyecto por nombre, tema o tecnología</label>
+            <label for="project-search" class="visually-hidden">Buscar proyecto</label>
             <input
               id="project-search"
               class="search-input"
               type="search"
-              placeholder="Buscar proyecto, ODKN, CKAN, Python…"
+              placeholder="Buscar por tema, ciudad o herramienta…"
               autocomplete="off"
             >
           </div>
@@ -166,7 +163,7 @@
             data-has-live="{{ 'true' if p.live_url else 'false' }}"
             data-title="{{ p.title }}"
             data-description="{{ p.description_es }}"
-            data-meta="{{ p.category }} · {{ p.owner }} · {{ p.language }}{% if p.pushed_at %} · {{ p.pushed_at }}{% endif %}"
+            data-meta="{{ p.category }} · {{ p.language }}{% if p.pushed_at %} · {{ p.pushed_at }}{% endif %}"
             data-screenshot="{{ p.screenshot or '' }}"
             data-live-url="{{ p.live_url or '' }}"
             data-repo-url="{{ p.repo_url or '' }}"
@@ -175,7 +172,7 @@
             {% if p.screenshot %}
             <img
               src="{{ p.screenshot }}"
-              alt="Captura de pantalla de {{ p.title }}"
+              alt="Vista previa de {{ p.title }}"
               width="960"
               height="600"
               loading="lazy"
@@ -186,11 +183,11 @@
               <div class="card-meta-row">
                 <span class="card-category">{{ p.category }}</span>
                 {% if p.live_url and p.live_status == 'live' %}
-                <span class="card-live-dot">En vivo</span>
+                <span class="card-live-dot">En línea</span>
                 {% elif p.live_url %}
                 <span>Web</span>
                 {% else %}
-                <span>{{ p.owner }}</span>
+                <span>Código abierto</span>
                 {% endif %}
               </div>
               <h3>
@@ -204,7 +201,7 @@
 
             <footer>
               <span class="card-tech">
-                <span>{{ p.language }}</span>
+                <span>{{ 'Python' if p.language == 'Jupyter Notebook' else p.language }}</span>
                 {% if p.pushed_at %}
                 <span>· {{ p.pushed_at }}</span>
                 {% endif %}
@@ -213,11 +210,11 @@
               <div class="card-actions">
                 {% if p.screenshot %}
                 <button type="button" class="card-action-btn" data-preview-btn aria-label="Ampliar vista previa de {{ p.title }}">
-                  Vista previa
+                  Ampliar
                 </button>
                 {% endif %}
                 {% if p.repo_url %}
-                <a class="card-action-btn" href="{{ p.repo_url }}" target="_blank" rel="noopener noreferrer" aria-label="Ver código fuente de {{ p.title }} en GitHub">
+                <a class="card-action-btn" href="{{ p.repo_url }}" target="_blank" rel="noopener noreferrer" aria-label="Ver código de {{ p.title }} en GitHub">
                   Código
                 </a>
                 {% endif %}
@@ -229,23 +226,179 @@
       </div>
     </section>
 
+    {% if stats.github and stats.heatmap.weeks %}
+    <!-- Actividad y Estadísticas -->
+    <section id="actividad" class="section" aria-labelledby="heading-actividad">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">En números</p>
+            <h2 id="heading-actividad">Actividad</h2>
+            <p class="section-desc">
+              Resumen de trabajo público en el último año: constancia diaria, ritmo mensual y distribución de mis proyectos abiertos.
+            </p>
+          </div>
+          <a class="btn btn-ghost" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">Ver perfil en GitHub</a>
+        </div>
+
+        <div class="stats-kpis">
+          <div class="kpi-card">
+            <span class="kpi-num">{{ "{:,}".format(stats.github.total_contributions).replace(",", ".") }}</span>
+            <span class="kpi-title">Contribuciones en el año</span>
+            <span class="kpi-sub">{{ stats.github.total_commits }} commits · {{ stats.github.total_prs }} mejoras integradas</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-num">{{ stats.github.active_weeks }} / {{ stats.github.total_weeks }}</span>
+            <span class="kpi-title">Semanas con actividad</span>
+            <span class="kpi-sub">{{ stats.github.active_days }} días activos · racha de {{ stats.github.longest_streak_days }} días</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-num">{{ stats.github.original_public_repos }}</span>
+            <span class="kpi-title">Proyectos públicos propios</span>
+            <span class="kpi-sub">{{ stats.github.repos_created_year }} iniciados en el último año</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-num">{{ academic.works_count }}</span>
+            <span class="kpi-title">Publicaciones con DOI</span>
+            <span class="kpi-sub">Registradas en ORCID y OpenAlex</span>
+          </div>
+        </div>
+
+        <div class="heatmap-card">
+          <div class="heatmap-top">
+            <h3 style="font-size: 1.08rem;">Mapa de calor de actividad (últimas {{ stats.github.total_weeks }} semanas)</h3>
+            <p id="heatmap-readout" class="heatmap-readout" aria-live="polite">
+              {% if stats.github.busiest_day and stats.github.busiest_day.count %}
+              Día de mayor actividad: {{ stats.github.busiest_day.label }} ({{ stats.github.busiest_day.count }} contribuciones)
+              {% else %}
+              Pasa el cursor sobre un día para ver el detalle
+              {% endif %}
+            </p>
+          </div>
+
+          <div class="heatmap-scroll">
+            <div class="heatmap-frame">
+              <div class="hm-weekdays" aria-hidden="true">
+                <span></span>
+                <span>Lun</span>
+                <span></span>
+                <span>Mié</span>
+                <span></span>
+                <span>Vie</span>
+                <span></span>
+              </div>
+              <div>
+                <div class="hm-months" aria-hidden="true">
+                  {% set month_map = {} %}
+                  {% for ml in stats.heatmap.month_labels %}
+                    {% set _ = month_map.update({ml.week_index: ml.label}) %}
+                  {% endfor %}
+                  {% for w in stats.heatmap.weeks %}
+                  <span>{{ month_map.get(loop.index0, '') }}</span>
+                  {% endfor %}
+                </div>
+                <div id="activity-heatmap" class="hm-grid" role="grid" aria-label="Mapa de calor diario de contribuciones en GitHub">
+                  {% for w in stats.heatmap.weeks %}
+                    {% for d in w.days %}
+                    <button
+                      type="button"
+                      class="hm-cell"
+                      data-level="{{ d.level }}"
+                      data-count="{{ d.count }}"
+                      data-date-label="{{ d.label }}"
+                      aria-label="{{ d.label }}: {{ d.count }} contribuciones"
+                    ></button>
+                    {% endfor %}
+                  {% endfor %}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="heatmap-legend">
+            <span>Fuente: actividad pública en GitHub ({{ stats.synced_date }})</span>
+            <span class="legend-scale" aria-hidden="true">
+              <span>Menos</span>
+              <span class="legend-swatch hm-cell" data-level="0"></span>
+              <span class="legend-swatch hm-cell" data-level="1"></span>
+              <span class="legend-swatch hm-cell" data-level="2"></span>
+              <span class="legend-swatch hm-cell" data-level="3"></span>
+              <span class="legend-swatch hm-cell" data-level="4"></span>
+              <span>Más</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="dashboard-panels">
+          <div class="dash-panel">
+            <h3>Ritmo mensual (últimos 12 meses)</h3>
+            <div class="monthly-bars" role="img" aria-label="Contribuciones agrupadas por mes en el último año">
+              {% for m in stats.monthly_activity %}
+              <div class="m-col">
+                <span class="m-val">{{ m.count }}</span>
+                <div class="m-bar-track">
+                  <div class="m-bar-fill" style="height: {{ m.pct }}%;"></div>
+                </div>
+                <span class="m-lbl">{{ m.label }}</span>
+              </div>
+              {% endfor %}
+            </div>
+          </div>
+
+          <div class="dash-panel">
+            <h3>En qué se concentran los proyectos</h3>
+            <ul class="prop-list">
+              {% for cat in stats.categories %}
+              <li>
+                <div class="prop-row-head">
+                  <span>{{ cat.name }}</span>
+                  <span class="sync-meta">{{ cat.count }} ({{ cat.pct }}%)</span>
+                </div>
+                <div class="prop-track">
+                  <div class="prop-fill" style="width: {{ cat.pct }}%;"></div>
+                </div>
+              </li>
+              {% endfor %}
+            </ul>
+
+            {% if stats.languages %}
+            <div class="lang-stack">
+              <span class="sync-meta">Principales lenguajes en repositorios propios</span>
+              <div class="lang-bar" aria-hidden="true">
+                {% for lang in stats.languages %}
+                <span style="width: {{ lang.pct }}%; background: {{ lang.color }};"></span>
+                {% endfor %}
+              </div>
+              <ul class="lang-legend">
+                {% for lang in stats.languages %}
+                <li><span class="lang-dot" style="background: {{ lang.color }};"></span>{{ lang.name }} {{ lang.pct }}%</li>
+                {% endfor %}
+              </ul>
+            </div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
     {% if academic.works %}
-    <!-- Academic Publications & Datasets (ORCID · OpenAlex) -->
+    <!-- Publicaciones -->
     <section id="publicaciones" class="section" aria-labelledby="heading-publicaciones">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-eyebrow">Producción Académica · ORCID &amp; OpenAlex</p>
-            <h2 id="heading-publicaciones">Publicaciones y conjuntos de datos</h2>
+            <p class="section-eyebrow">Investigación y datos abiertos</p>
+            <h2 id="heading-publicaciones">Publicaciones</h2>
             <p class="section-desc">
-              Sincronizados mensualmente desde mis registros públicos en
+              Artículos, documentos de trabajo y conjuntos de datos con identificador DOI registrados en
               <a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID</a> y
               <a href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex</a>.
             </p>
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-            <a class="btn btn-ghost" href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID {{ profile.links.orcid }}</a>
-            <a class="btn btn-ghost" href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex {{ profile.links.openalex_id }}</a>
+            <a class="btn btn-ghost" href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID</a>
+            <a class="btn btn-ghost" href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex</a>
           </div>
         </div>
 
@@ -284,46 +437,33 @@
               <a href="{{ w.doi_url }}" target="_blank" rel="noopener noreferrer">DOI: {{ w.doi }}</a>
               {% endif %}
               {% if w.openalex_url %}
-              <a href="{{ w.openalex_url }}" target="_blank" rel="noopener noreferrer">Registro OpenAlex</a>
+              <a href="{{ w.openalex_url }}" target="_blank" rel="noopener noreferrer">OpenAlex</a>
               {% endif %}
               {% if w.url and w.url != w.doi_url %}
-              <a href="{{ w.url }}" target="_blank" rel="noopener noreferrer">Abrir fuente</a>
+              <a href="{{ w.url }}" target="_blank" rel="noopener noreferrer">Ver publicación</a>
               {% endif %}
             </div>
           </li>
           {% endfor %}
         </ol>
-
-        {% if academic.openalex and academic.openalex.topics %}
-        <div class="topics-strip" aria-label="Áreas temáticas en OpenAlex">
-          <span class="sync-meta">Temas en OpenAlex:</span>
-          {% for topic in academic.openalex.topics %}
-          <span class="topic-pill">{{ topic }}</span>
-          {% endfor %}
-        </div>
-        {% endif %}
       </div>
     </section>
     {% endif %}
 
-    <!-- Experience & Education -->
-    <section id="trayectoria" class="section" aria-labelledby="heading-trayectoria">
+    <!-- Experiencia y Educación -->
+    <section id="experiencia" class="section" aria-labelledby="heading-experiencia">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-eyebrow">Trayectoria</p>
-            <h2 id="heading-trayectoria">Experiencia, formación y liderazgo</h2>
-            <p class="section-desc">
-              Construida a partir de la misma fuente estructurada que genera mi CV reproducible en Quarto,
-              manteniendo la información sensible fuera del repositorio público.
-            </p>
+            <h2 id="heading-experiencia">Experiencia y educación</h2>
           </div>
-          <a class="btn btn-secondary" href="cv/">Abrir versión imprimible del CV</a>
+          <a class="btn btn-secondary" href="cv/">Exportar CV (Formato Harvard)</a>
         </div>
 
         <div class="two-col">
           <div>
-            <h3 style="margin-block-end: 1.25rem; font-size: 1.3rem;">Experiencia y proyectos de campo</h3>
+            <h3 style="margin-block-end: 1.25rem; font-size: 1.3rem;">Experiencia</h3>
             <ol class="timeline">
               {% for exp in profile.experience %}
               <li class="timeline-item">
@@ -341,7 +481,7 @@
           </div>
 
           <div>
-            <h3 style="margin-block-end: 1.25rem; font-size: 1.3rem;">Formación académica y comunidad</h3>
+            <h3 style="margin-block-end: 1.25rem; font-size: 1.3rem;">Educación y comunidad</h3>
             <ol class="timeline">
               {% for edu in profile.education %}
               <li class="timeline-item">
@@ -374,13 +514,13 @@
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- Habilidades -->
     <section id="habilidades" class="section" aria-labelledby="heading-habilidades">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-eyebrow">Stack Técnico</p>
-            <h2 id="heading-habilidades">Competencias y herramientas</h2>
+            <p class="section-eyebrow">Herramientas</p>
+            <h2 id="heading-habilidades">Habilidades</h2>
           </div>
         </div>
 
@@ -399,13 +539,13 @@
       </div>
     </section>
 
-    <!-- Honors & Training -->
+    <!-- Reconocimientos -->
     <section id="logros" class="section" aria-labelledby="heading-logros">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-eyebrow">Reconocimientos</p>
-            <h2 id="heading-logros">Logros y formación adicional</h2>
+            <p class="section-eyebrow">Distinciones</p>
+            <h2 id="heading-logros">Reconocimientos</h2>
           </div>
         </div>
 
@@ -419,7 +559,7 @@
         </ul>
 
         <details class="training-disclosure">
-          <summary>Ver formación adicional, congresos y certificaciones ({{ profile.training | length }})</summary>
+          <summary>Cursos, congresos y talleres ({{ profile.training | length }})</summary>
           <ul class="training-list">
             {% for tr in profile.training %}
             <li>
@@ -433,7 +573,7 @@
     </section>
   </main>
 
-  <!-- Native Light-Dismiss Preview Dialog -->
+  <!-- Visor modal nativo -->
   <dialog id="preview-dialog" class="preview-dialog" closedby="any" aria-labelledby="dialog-title">
     <div class="dialog-header">
       <div>
@@ -452,7 +592,7 @@
 
     <div class="dialog-footer">
       <div class="card-actions">
-        <a id="dialog-live-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Abrir sitio en vivo</a>
+        <a id="dialog-live-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Abrir proyecto</a>
         <a id="dialog-repo-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
       </div>
       <form method="dialog">
@@ -467,7 +607,7 @@
         <div>
           <h2 style="font-size: 1.35rem;">{{ profile.person.display_name }}</h2>
           <p style="color: var(--ink-secondary); margin-block-start: 0.35rem; max-width: 48ch;">
-            Abierto a colaboraciones en ingeniería de datos, ciencia de datos, datos abiertos y proyectos tecnológicos en Bolivia y Latinoamérica.
+            Abierto a proyectos de análisis de datos, desarrollo web, investigación aplicada y colaboraciones en Bolivia y América Latina.
           </p>
         </div>
 
@@ -478,14 +618,14 @@
           <li><a href="{{ profile.links.kaggle }}" target="_blank" rel="noopener noreferrer">Kaggle</a></li>
           <li><a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID</a></li>
           <li><a href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex</a></li>
-          <li><a href="{{ profile.person.notebook_url }}" target="_blank" rel="noopener noreferrer">El Cuaderno</a></li>
-          <li><a href="cv/">CV público</a></li>
+          <li><a href="{{ profile.person.notebook_url }}" target="_blank" rel="noopener noreferrer">Cuaderno</a></li>
+          <li><a href="cv/">CV Harvard</a></li>
         </ul>
       </div>
 
       <div class="footer-note">
-        <span>{{ profile.person.location }} · Generado desde <code>data/profile.yaml</code> y <code>data/projects.json</code></span>
-        <span>Catálogo actualizado el {{ projects_meta.synced_date }}</span>
+        <span>{{ profile.person.location }}</span>
+        <span>Actualizado el {{ projects_meta.synced_date }}</span>
       </div>
     </div>
   </footer>

@@ -1,12 +1,9 @@
 # Configuración del sincronizador mensual de proyectos (scripts/sync_projects.py).
-# Escanea automáticamente los repositorios públicos con URL o GitHub Pages de `primary_owner`,
-# agrega repositorios seleccionados de organizaciones comunitarias y aplica metadatos curados
-# cuando un repositorio no tiene descripción o requiere categoría/título editorial.
+# Títulos simples y descripciones pensadas para el público general, sin tecnicismos innecesarios.
 
 primary_owner: "andres-chirinos"
 custom_pages_domain: "https://www.andreschirinos.com"
 
-# Repositorios del usuario principal excluidos del catálogo público (sitio raíz, URLs obsoletas o redirigidas a la raíz)
 exclude_repos:
   - "andres-chirinos/andres-chirinos.github.io"
   - "andres-chirinos/andres-chirinos"
@@ -14,24 +11,19 @@ exclude_repos:
   - "andres-chirinos/github-actions-etl-template"
   - "andres-chirinos/monitorbolivia-old"
 
-# Repositorios adicionales de organizaciones o sin sitio web que merecen figurar en el catálogo y CV
 extra_repos:
-  # Datos Bolivia / DataMesh
   - "datosbolivia/datosbolivia.github.io"
   - "datosbolivia/elecciones2025"
   - "datosbolivia/normas-bolivia"
   - "datosbolivia/censos"
   - "datosbolivia/gtfs"
   - "datosbolivia/datamesh"
-  # SOCIEST
   - "sociest/conocimiento"
   - "sociest/elecciones-dashboard"
   - "sociest/ue-report"
   - "sociest/lapaz"
   - "sociest/islp-bolivia.github.io"
-  # Club de Algoritmos
   - "clubalgoritmos/CompetitiveProgramming"
-  # Paquetes de ingeniería / datos de andres-chirinos sin GitHub Pages
   - "andres-chirinos/ckanext-odkn"
   - "andres-chirinos/ckanext-duckdb-datastore"
   - "andres-chirinos/ckanext-sociest-theme"
@@ -40,16 +32,15 @@ extra_repos:
   - "andres-chirinos/datos-abiertos-lapaz"
   - "andres-chirinos/crtsh_scanner"
 
-# Proyectos externos que no son un repositorio individual de GitHub
 external_projects:
   - id: "sociest-org"
     slug: "sociest-org"
-    title: "Plataformas SOCIEST & ASOCIES"
-    category: "Comunidad y Educación"
+    title: "Portal SOCIEST y ASOCIES"
+    category: "Comunidad"
     live_url: "https://sociest.org/"
     repo_url: "https://github.com/sociest"
-    description_es: "Plataformas digitales de la Sociedad Científica de Estudiantes de Estadística (UMSA), compartidas con ASOCIES para gestión académica y acceso abierto a recursos."
-    description_en: "Digital platforms for the UMSA Statistics Students' Scientific Society (SOCIEST), shared with ASOCIES for academic management and open resources."
+    description_es: "Sitio web y plataformas de gestión de la Sociedad Científica de Estudiantes de Estadística (UMSA), compartidas con ASOCIES para acercar recursos a estudiantes."
+    description_en: "Web portal and management platforms for the UMSA Statistics Students' Scientific Society (SOCIEST), shared with ASOCIES."
     language: "Web"
     topics: ["sociest", "umsa", "estadistica", "comunidad"]
     updated_at: "2026-06-01"
@@ -59,393 +50,392 @@ external_projects:
 
   - id: "kaggle-p2p-bob"
     slug: "kaggle-p2p-bob"
-    title: "Peer-to-Peer Boliviano (BOB) Exchange Data"
-    category: "Observatorios y Dashboards"
+    title: "Cotización P2P del Dólar en Bolivia"
+    category: "Observatorios"
     live_url: "https://www.kaggle.com/dsv/12315521"
     repo_url: "https://github.com/andres-chirinos/p2p-bob-exchange"
-    description_es: "Conjunto de datos abierto en Kaggle sobre transacciones y cotizaciones P2P de criptomonedas frente al boliviano (BOB), actualizado con pipelines ETL automatizados."
-    description_en: "Open Kaggle dataset tracking P2P cryptocurrency exchange offers and rates against the Bolivian Boliviano (BOB) via automated ETL pipelines."
+    description_es: "Conjunto de datos público en Kaggle sobre ofertas y precios de cambio de criptomonedas frente al boliviano (BOB), actualizado automáticamente."
+    description_en: "Open Kaggle dataset tracking P2P cryptocurrency exchange rates against the Bolivian Boliviano (BOB) with automated updates."
     language: "Python"
-    topics: ["kaggle", "etl", "bolivia", "finanzas"]
+    topics: ["kaggle", "bolivia", "finanzas"]
     updated_at: "2025-11-28"
     featured: false
     include_in_cv: true
     skip_screenshot: true
     source: "Kaggle"
 
-# Categorías válidas y orden editorial
+# Categorías simples para todo público
 categories:
-  - "Observatorios y Dashboards"
-  - "Datos Abiertos y ODKN"
-  - "Ingeniería y Herramientas"
-  - "Comunidad y Educación"
+  - "Observatorios"
+  - "Datos de Bolivia"
+  - "Herramientas"
+  - "Comunidad"
 
-# Metadatos editoriales por repositorio (enriquecen lo que devuelve la API de GitHub sin sobrescribir métricas vivas)
 overrides:
   "andres-chirinos/datos-bo":
-    title: "Datos Bolivia · Catálogo DataMesh"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Catálogo abierto federado de Datos Bolivia sobre ODKN con 25 bundles nativos, portal web estático y librería Python para proveedores bolivianos."
-    description_en: "Federated open data catalog for Bolivia built on ODKN with 25 native bundles, static web portal, and Python library."
+    title: "Datos Bolivia"
+    category: "Datos de Bolivia"
+    description_es: "Buscador abierto que reúne 25 conjuntos de datos públicos sobre Bolivia para consulta ciudadana, periodismo e investigación."
+    description_en: "Open catalog bringing together 25 structured Bolivian public datasets for citizens, journalists, and researchers."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/datos-bo/"
 
   "andres-chirinos/portales.mp.gob.bo":
-    title: "Observatorio · Ministerio Público"
-    category: "Observatorios y Dashboards"
-    description_es: "Explorador analítico e interactivo basado en reportes públicos del Ministerio Público de Bolivia sobre incidencia delictiva y seguridad."
-    description_en: "Interactive analytical explorer built from Bolivian Public Ministry public crime and justice reports."
+    title: "Justicia Penal en Bolivia"
+    category: "Observatorios"
+    description_es: "Explorador interactivo de denuncias, casos abiertos y tiempos de cierre publicados por el Ministerio Público."
+    description_en: "Interactive explorer of public criminal cases, clearance rates, and resolution times from Bolivia's Public Ministry."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/portales.mp.gob.bo/"
 
   "andres-chirinos/ciencia":
-    title: "Ciencia Abierta Bolivia"
-    category: "Observatorios y Dashboards"
-    description_es: "Observatorio ciudadano de producción científica boliviana con explorador estático offline-first (Astro + Observable) y paquete de conocimiento ODKN v0.4."
-    description_en: "Civic observatory of Bolivian scientific output with an offline-first static explorer and ODKN v0.4 knowledge package."
+    title: "Ciencia en Bolivia"
+    category: "Observatorios"
+    description_es: "Observatorio ciudadano para explorar la producción científica boliviana, sus autores, instituciones y áreas de investigación."
+    description_en: "Civic observatory exploring Bolivian scientific output, authors, institutions, and research areas."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/ciencia/"
 
   "andres-chirinos/inmobiliaria-bo":
-    title: "Mercado Inmobiliario Bolivia"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Base de datos abierta y extractores automatizados de oferta inmobiliaria en Bolivia (alquiler, anticrético y venta) bajo estándar ODKN v0.4."
-    description_en: "Open database and automated GitHub Actions extractors for Bolivian real estate listings under ODKN v0.4."
+    title: "Vivienda y Alquileres en Bolivia"
+    category: "Observatorios"
+    description_es: "Seguimiento abierto de precios de venta, alquiler y anticrético de viviendas en distintas ciudades de Bolivia."
+    description_en: "Open tracker of housing sale, rental, and anticrético prices across Bolivian cities."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/inmobiliaria-bo/"
 
   "andres-chirinos/archivo-asamblea":
-    title: "Avisario Hemerográfico · Archivo Asamblea"
-    category: "Observatorios y Dashboards"
-    description_es: "Índice hemerográfico abierto y visor web para explorar la prensa histórica boliviana (1873–1942) sobre paquete semántico ODKN v0.4."
-    description_en: "Open historical newspaper index and web viewer for Bolivian press archives (1873–1942) backed by ODKN v0.4."
+    title: "Prensa Histórica (1873–1942)"
+    category: "Observatorios"
+    description_es: "Buscador abierto para consultar periódicos históricos bolivianos conservados en la hemeroteca de la Asamblea."
+    description_en: "Open search portal for historical Bolivian newspapers (1873–1942) preserved in the Assembly archive."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/archivo-asamblea/"
 
   "andres-chirinos/obs-organo-judicial":
-    title: "Observatorio de Justicia y Género"
-    category: "Observatorios y Dashboards"
-    description_es: "Extractor reproducible, datos normalizados y paquete ODKN del Observatorio de Justicia y Género del Órgano Judicial de Bolivia."
-    description_en: "Reproducible extractor, normalized datasets, and ODKN package for Bolivia's Judicial Branch Observatory on Justice and Gender."
+    title: "Justicia y Género"
+    category: "Observatorios"
+    description_es: "Consulta organizada de indicadores del Observatorio de Justicia y Género del Órgano Judicial de Bolivia."
+    description_en: "Structured public indicators from Bolivia's Judicial Branch Observatory on Justice and Gender."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/obs-organo-judicial/"
 
   "andres-chirinos/sismos":
-    title: "Sismología de Bolivia y Cuadrante Andino"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Catálogo multi-bundle ODKN v0.4 que integra fuentes sismológicas públicas de Bolivia y la región andino-amazónica con contratos Frictionless."
-    description_en: "Multi-bundle ODKN v0.4 seismological catalog for Bolivia and the Andean-Amazonian quadrant with Frictionless contracts."
+    title: "Sismos en Bolivia"
+    category: "Datos de Bolivia"
+    description_es: "Registro histórico y consulta abierta de actividad sísmica en Bolivia y la región andino-amazónica."
+    description_en: "Open historical catalog of seismic activity in Bolivia and the Andean-Amazonian region."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/sismos/"
 
   "andres-chirinos/bolivia-web-observatory":
-    title: "Observatorio de la Web Boliviana"
-    category: "Observatorios y Dashboards"
-    description_es: "Consumidor ODKN v0.4 de dominios .bo con DuckDB/Parquet, bóveda WARC/PNG y exportadores reproducibles hacia Kaggle y Hugging Face."
-    description_en: "Bolivian web observatory built with DuckDB/Parquet, WARC/PNG archiving, and automated open exports."
+    title: "Sitios Web de Bolivia (.bo)"
+    category: "Observatorios"
+    description_es: "Mapa y archivo histórico de portales públicos y dominios bolivianos en internet para estudiar su evolución."
+    description_en: "Observatory and historical archive tracking Bolivian public portals and .bo domains."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/bolivia-web-observatory/"
 
   "andres-chirinos/seprec-data":
-    title: "SEPREC · Empresas Formales en Bolivia"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Recopilación y estructuración abierta de registros estadísticos del SEPREC sobre la base empresarial formal en Bolivia."
-    description_en: "Open compilation and structuring of SEPREC statistics on formal businesses in Bolivia."
+    title: "Empresas en Bolivia"
+    category: "Datos de Bolivia"
+    description_es: "Evolución y distribución de empresas formales registradas en Bolivia a partir de reportes públicos del SEPREC."
+    description_en: "Evolution and distribution of formal companies in Bolivia compiled from public SEPREC reports."
     featured: false
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/seprec-data/"
 
   "andres-chirinos/obscd":
-    title: "OBSCD · E-Dossier de Seguridad Ciudadana"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Pipeline ETL reproducible en Python para descargar, des-pivotar y normalizar los boletines estadísticos de seguridad ciudadana (OBSCD)."
-    description_en: "Reproducible Python ETL pipeline normalizing Bolivia's Citizen Security Observatory (OBSCD) statistical dossiers."
+    title: "Seguridad Ciudadana"
+    category: "Datos de Bolivia"
+    description_es: "Boletines estadísticos de seguridad ciudadana de Bolivia limpiados y organizados para facilitar análisis y comparación."
+    description_en: "Bolivian citizen security statistical bulletins cleaned and structured for public comparison."
     featured: false
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/obscd/"
 
   "andres-chirinos/pasajes-y-vuelos":
-    title: "Pasajes y Vuelos · Transporte Bolivia"
-    category: "Observatorios y Dashboards"
-    description_es: "Monitoreo y exploración abierta de tarifas y disponibilidad de pasajes aéreos y transporte interdepartamental en Bolivia."
-    description_en: "Open monitoring and exploration of domestic flight fares and interdepartmental transport in Bolivia."
+    title: "Pasajes y Vuelos"
+    category: "Observatorios"
+    description_es: "Seguimiento abierto de precios y disponibilidad de pasajes aéreos y transporte interdepartamental en Bolivia."
+    description_en: "Open tracker of domestic airfares and interdepartmental travel prices in Bolivia."
     featured: false
     include_in_cv: false
     live_url: "https://www.andreschirinos.com/pasajes-y-vuelos/"
 
   "andres-chirinos/turisbol-engine":
-    title: "Turisbol Engine · GIS Turístico La Paz"
-    category: "Observatorios y Dashboards"
-    description_es: "Sistema de información geográfica, búsqueda y planificación turística para La Paz basado en Wikidata. 1.er puesto en la Feria de SIG 2025 (UDABOL)."
-    description_en: "GIS tourism discovery and route planning engine for La Paz powered by Wikidata (1st Place, 2025 GIS Fair)."
+    title: "Mapa Turístico de La Paz"
+    category: "Observatorios"
+    description_es: "Buscador y planificador turístico interactivo para La Paz con mapas abiertos. 1.er lugar en la Feria de SIG 2025 (UDABOL)."
+    description_en: "Interactive tourism finder and route planner for La Paz powered by open maps (1st Place, 2025 GIS Fair)."
     featured: true
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/turisbol-engine/"
 
   "andres-chirinos/anh-dispatch-reports":
-    title: "Reportes de Despacho · ANH"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Recopilación y análisis histórico de reportes públicos de despacho de combustibles de la Agencia Nacional de Hidrocarburos (ANH)."
-    description_en: "Automated collection and analysis of public hydrocarbon dispatch reports from Bolivia's ANH."
+    title: "Despacho de Combustibles"
+    category: "Datos de Bolivia"
+    description_es: "Recopilación histórica de reportes públicos de distribución de combustibles publicados por la ANH."
+    description_en: "Historical compilation of public fuel dispatch reports published by Bolivia's ANH."
     featured: false
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/anh-dispatch-reports/"
 
   "andres-chirinos/air-quality-lapaz":
-    title: "Calidad del Aire · Bolivia y La Paz"
-    category: "Observatorios y Dashboards"
-    description_es: "Pipeline reproducible de extracción y visualización histórica de registros de calidad del aire en La Paz y Bolivia."
-    description_en: "Reproducible extraction pipeline and historical views for air quality monitoring in La Paz and Bolivia."
+    title: "Calidad del Aire en Bolivia"
+    category: "Observatorios"
+    description_es: "Registro histórico y vistas de monitoreo de la calidad del aire en La Paz y otras ciudades de Bolivia."
+    description_en: "Historical records and visual monitoring of air quality in La Paz and Bolivia."
     featured: false
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/air-quality-lapaz/"
 
   "andres-chirinos/asfidigital.asfi.gob.bo":
-    title: "ASFI Digital · Datos Financieros"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Extracción automatizada y normalización de indicadores del sistema financiero publicados por la ASFI en Bolivia."
-    description_en: "Automated scraping and normalization of financial sector indicators published by Bolivia's ASFI."
+    title: "Sistema Financiero (ASFI)"
+    category: "Datos de Bolivia"
+    description_es: "Indicadores del sistema financiero boliviano recopilados y ordenados desde reportes públicos de la ASFI."
+    description_en: "Bolivian financial sector indicators compiled from public ASFI reports."
     featured: false
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/asfidigital.asfi.gob.bo/"
 
   "andres-chirinos/p2p-bob-exchange":
-    title: "Monitor P2P BOB / USDT"
-    category: "Observatorios y Dashboards"
-    description_es: "Pipeline ETL y dashboard interactivo en Streamlit para monitorear la cotización peer-to-peer del dólar digital frente al boliviano (BOB)."
-    description_en: "ETL pipeline and interactive Streamlit dashboard tracking P2P digital dollar exchange rates against the BOB."
+    title: "Monitor del Dólar Digital (P2P)"
+    category: "Observatorios"
+    description_es: "Tablero interactivo y recolección diaria de la cotización del dólar digital frente al boliviano."
+    description_en: "Interactive dashboard tracking daily P2P digital dollar exchange rates against the Bolivian Boliviano."
     featured: false
     include_in_cv: false
     live_url: "https://p2p-bob-exchange.streamlit.app/"
 
   "andres-chirinos/usdt-bob-dashboard":
-    title: "Dashboard USDT / BOB"
-    category: "Observatorios y Dashboards"
-    description_es: "Dashboard estático e interactivo que documenta la evolución diaria de la cotización del USDT respecto al boliviano."
-    description_en: "Static interactive dashboard tracking daily USDT-to-BOB exchange rate evolution."
+    title: "Histórico USDT / Boliviano"
+    category: "Observatorios"
+    description_es: "Gráfico interactivo que documenta la evolución diaria del tipo de cambio entre USDT y el boliviano."
+    description_en: "Interactive chart tracking daily USDT-to-BOB exchange rate history."
     featured: false
     include_in_cv: false
     live_url: "https://www.andreschirinos.com/usdt-bob-dashboard/"
 
   "andres-chirinos/cuaderno":
-    title: "El Cuaderno de Andrés"
-    category: "Comunidad y Educación"
-    description_es: "Bóveda digital y jardín de conocimiento con apuntes de estadística, ingeniería de sistemas, sistemas distribuidos y notas de investigación."
-    description_en: "Personal digital garden and knowledge vault documenting study notes on statistics, distributed systems, and software engineering."
+    title: "El Cuaderno de Notas"
+    category: "Comunidad"
+    description_es: "Biblioteca personal abierta con apuntes de estadística, programación, clases y notas de estudio."
+    description_en: "Open personal knowledge library with study notes on statistics, software engineering, and research."
     featured: true
     include_in_cv: true
     live_url: "https://cuaderno.andreschirinos.com/"
 
   "andres-chirinos/finanzas-personales":
-    title: "Billetera · Finanzas Personales"
-    category: "Ingeniería y Herramientas"
-    description_es: "Aplicación web en React + TypeScript para el registro, seguimiento y control personal de ingresos, gastos y balances."
-    description_en: "Personal finance web application built with React and TypeScript for tracking income, expenses, and budgets."
+    title: "Billetera Personal"
+    category: "Herramientas"
+    description_es: "Aplicación web sencilla para registrar ingresos, gastos diarios y llevar un control claro del presupuesto personal."
+    description_en: "Web app for tracking daily income, expenses, and personal budgets."
     featured: false
     include_in_cv: false
     live_url: "https://billetera.andreschirinos.com/"
 
   "andres-chirinos/crawl-bolivian-websites":
-    title: "Archivo Web Boliviano"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Iniciativa inspirada en Internet Archive para rastrear, preservar y estudiar la evolución histórica de sitios web bolivianos."
-    description_en: "Web crawler and preservation project inspired by the Internet Archive to preserve Bolivian digital history."
+    title: "Archivo Web de Bolivia"
+    category: "Datos de Bolivia"
+    description_es: "Proyecto inspirado en Internet Archive para preservar copias históricas de sitios web bolivianos."
+    description_en: "Initiative inspired by the Internet Archive to preserve snapshots of Bolivian websites."
     featured: false
     include_in_cv: true
     live_url: "https://www.andreschirinos.com/crawl-bolivian-websites/"
 
   "andres-chirinos/AppsScriptClassroomPlus":
-    title: "AppsScript ClassroomPlus"
-    category: "Ingeniería y Herramientas"
-    description_es: "Librería de extensiones para la API de Google Classroom en Google Apps Script, orientada a automatizar flujos educativos."
-    description_en: "Google Apps Script extension library simplifying integrations and workflows on top of the Google Classroom API."
+    title: "Extensiones para Google Classroom"
+    category: "Herramientas"
+    description_es: "Utilidades para automatizar tareas docentes y administrativas sobre Google Classroom desde Google Workspace."
+    description_en: "Utilities to automate teaching and administrative workflows on top of Google Classroom."
     featured: false
     include_in_cv: false
     live_url: "https://www.andreschirinos.com/AppsScriptClassroomPlus/"
 
   "andres-chirinos/datamesh-charla20250812":
-    title: "Charla · DataMesh Bolivia (2025)"
-    category: "Comunidad y Educación"
-    description_es: "Presentación técnica sobre arquitectura DataMesh y soberanía de datos abiertos aplicada al ecosistema boliviano."
-    description_en: "Technical talk slides on DataMesh architecture and open data ecosystems in Bolivia."
+    title: "Charla: Datos Abiertos en Red"
+    category: "Comunidad"
+    description_es: "Presentación sobre cómo compartir y conectar datos públicos de forma colaborativa en Bolivia."
+    description_en: "Talk slides on collaborative open data sharing across Bolivia."
     featured: false
     include_in_cv: false
     live_url: "https://www.andreschirinos.com/datamesh-charla20250812/"
 
   "andres-chirinos/charla-31-quarto":
-    title: "Charla · Publicación Reproducible con Quarto"
-    category: "Comunidad y Educación"
-    description_es: "Taller introductorio sobre ciencia reproducible, reportes interactivos y publicación web con Quarto."
-    description_en: "Introductory workshop on reproducible publishing and interactive reporting with Quarto."
+    title: "Taller: Reportes con Quarto"
+    category: "Comunidad"
+    description_es: "Charla introductoria sobre cómo crear informes y documentos interactivos reproducibles con Quarto."
+    description_en: "Introductory workshop on creating reproducible reports and websites with Quarto."
     featured: false
     include_in_cv: false
     live_url: "https://www.andreschirinos.com/charla-31-quarto/"
 
   "andres-chirinos/rosatom-hackathom":
-    title: "HackAtom · Prototipo Web"
-    category: "Ingeniería y Herramientas"
-    description_es: "Prototipo web interactivo desarrollado para el hackathon internacional HackAtom."
-    description_en: "Interactive web prototype built for the HackAtom competition."
+    title: "Prototipo HackAtom"
+    category: "Herramientas"
+    description_es: "Prototipo web interactivo desarrollado durante el hackathon internacional HackAtom."
+    description_en: "Interactive web prototype built during the international HackAtom competition."
     featured: false
     include_in_cv: false
     live_url: "https://www.andreschirinos.com/rosatom-hackathom/"
 
   "andres-chirinos/ckanext-odkn":
-    title: "ckanext-odkn (Extensión CKAN 2.11)"
-    category: "Ingeniería y Herramientas"
-    description_es: "Extensión de CKAN 2.11 que implementa contratos de datos ODKN, enrutamiento multi-estándar (DCAT, Scheming, Datastore) y validación integrada."
-    description_en: "CKAN 2.11 extension implementing ODKN data-contract authority, multi-standard routing, and automated validation."
+    title: "Validador para Portales de Datos"
+    category: "Herramientas"
+    description_es: "Extensión para portales públicos CKAN que verifica automáticamente el formato y la documentación de los datos publicados."
+    description_en: "CKAN portal extension that automatically validates dataset schemas and documentation."
     featured: true
     include_in_cv: true
 
   "andres-chirinos/ckanext-duckdb-datastore":
-    title: "ckanext-duckdb-datastore"
-    category: "Ingeniería y Herramientas"
-    description_es: "Motor analítico DuckDB independiente para CKAN 2.11+ sobre Parquet/CSV en S3 con políticas de seguridad RLS/CLS mediante Open Policy Agent."
-    description_en: "Standalone DuckDB query engine for CKAN 2.11+ over S3 Parquet/CSV with OPA row/column-level security enforcement."
+    title: "Consultas Rápidas en Portales CKAN"
+    category: "Herramientas"
+    description_es: "Motor de consultas rápidas para analizar archivos grandes de datos abiertos directamente desde portales públicos con control de acceso."
+    description_en: "Fast analytical query engine for large open-data files inside CKAN portals with access control."
     featured: true
     include_in_cv: true
 
   "andres-chirinos/ckanext-sociest-theme":
-    title: "ckanext-sociest-theme"
-    category: "Ingeniería y Herramientas"
-    description_es: "Tema Bootstrap 5 moderno y accesible para el portal CKAN 2.11 de SOCIEST con soporte nativo para ODKN y OpenAPI."
-    description_en: "Modern accessible Bootstrap 5 theme for SOCIEST's CKAN 2.11 portal with ODKN and OpenAPI support."
+    title: "Diseño Web del Portal SOCIEST"
+    category: "Herramientas"
+    description_es: "Tema visual moderno y accesible diseñado para el portal de datos abiertos de SOCIEST."
+    description_en: "Modern, accessible web theme built for SOCIEST's open data portal."
     featured: false
     include_in_cv: false
 
   "andres-chirinos/ine-data":
-    title: "INE Bolivia · Catálogo ANDA y Series"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Bundle ODKN que indexa el catálogo ANDA del INE (121 estudios DDI y 42.000+ variables) y normaliza 15 familias estadísticas oficiales."
-    description_en: "ODKN bundle indexing Bolivia's INE ANDA microdata catalog (121 DDI studies) and 15 normalized statistical series."
+    title: "Catálogo Estadístico del INE"
+    category: "Datos de Bolivia"
+    description_es: "Índice estructurado de 121 estudios oficiales y más de 42.000 variables del Instituto Nacional de Estadística."
+    description_en: "Structured index of 121 official studies and 42,000+ variables from Bolivia's National Institute of Statistics."
     featured: false
     include_in_cv: true
 
   "andres-chirinos/bcb-data":
-    title: "BCB · Series del Banco Central de Bolivia"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Paquete de datos abiertos ODKN v0.4 con series macroeconómicas y familias documentales del Banco Central de Bolivia."
-    description_en: "ODKN v0.4 open knowledge bundle of macroeconomic series and documents from the Central Bank of Bolivia."
+    title: "Indicadores del Banco Central"
+    category: "Datos de Bolivia"
+    description_es: "Series económicas e informes históricos del Banco Central de Bolivia organizados en formato abierto."
+    description_en: "Macroeconomic series and historical reports from the Central Bank of Bolivia in open format."
     featured: false
     include_in_cv: true
 
   "andres-chirinos/datos-abiertos-lapaz":
-    title: "Datos Abiertos La Paz (ETL → Kaggle)"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Pipelines reproducibles en Python para ingesta, limpieza y publicación del Anuario Estadístico Municipal de La Paz en Kaggle."
-    description_en: "Reproducible Python pipelines ingesting, cleaning, and publishing La Paz municipal open datasets to Kaggle."
+    title: "Datos Abiertos de La Paz"
+    category: "Datos de Bolivia"
+    description_es: "Recopilación y publicación del Anuario Estadístico Municipal de La Paz en formato listo para análisis en Kaggle."
+    description_en: "Automated cleaning and publishing of La Paz's Municipal Statistical Yearbook on Kaggle."
     featured: false
     include_in_cv: true
 
   "andres-chirinos/crtsh_scanner":
-    title: "crtsh_scanner"
-    category: "Ingeniería y Herramientas"
-    description_es: "Herramienta en Python para descubrimiento continuo de dominios y subdominios mediante registros de Certificate Transparency (crt.sh)."
-    description_en: "Python tool for continuous domain and subdomain discovery via Certificate Transparency logs (crt.sh)."
+    title: "Descubridor de Dominios Web"
+    category: "Herramientas"
+    description_es: "Herramienta para encontrar y listar subdominios públicos a partir de registros abiertos de certificados digitales."
+    description_en: "Tool for discovering public domains and subdomains from open certificate transparency logs."
     featured: false
     include_in_cv: false
 
   "datosbolivia/datosbolivia.github.io":
-    title: "Portal DataMesh · Datos Bolivia"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Registro central y portal comunitario de datos abiertos de la red DataMesh Bolivia."
-    description_en: "Central registry and community open data portal for the DataMesh Bolivia network."
+    title: "Portal Comunitario Datos Bolivia"
+    category: "Datos de Bolivia"
+    description_es: "Punto de entrada comunitario para descubrir y compartir conjuntos de datos abiertos sobre Bolivia."
+    description_en: "Community registry and portal to discover and share open datasets about Bolivia."
     featured: true
     include_in_cv: true
 
   "datosbolivia/elecciones2025":
-    title: "Elecciones Generales Bolivia 2025"
-    category: "Observatorios y Dashboards"
-    description_es: "Recopilación abierta, seguimiento y recursos de datos ciudadanos para las Elecciones Generales de Bolivia 2025."
-    description_en: "Open civic datasets, tracking, and analytical resources for Bolivia's 2025 General Elections."
+    title: "Elecciones Bolivia 2025"
+    category: "Observatorios"
+    description_es: "Datos ciudadanos, seguimiento y recursos abiertos sobre las Elecciones Generales de Bolivia 2025."
+    description_en: "Open civic datasets and tracking resources for Bolivia's 2025 General Elections."
     featured: true
     include_in_cv: true
 
   "datosbolivia/normas-bolivia":
-    title: "Normas Bolivia · Gaceta Estructurada"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Compendio estructurado de normativa legal vigente de Bolivia, preparado para consulta abierta y procesamiento de lenguaje natural (NLP)."
-    description_en: "Structured open compendium of Bolivian legal statutes designed for research and NLP pipelines."
+    title: "Normativa Legal de Bolivia"
+    category: "Datos de Bolivia"
+    description_es: "Compendio ordenado de leyes y decretos vigentes en Bolivia para consulta rápida e investigación."
+    description_en: "Structured open collection of Bolivian laws and decrees for quick search and research."
     featured: false
     include_in_cv: true
 
   "datosbolivia/censos":
-    title: "Censos de Bolivia"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Consolidación estructurada de censos históricos de Bolivia para investigación demográfica y análisis social reproducible."
-    description_en: "Structured open consolidation of historical Bolivian census data for demographic and social research."
+    title: "Censos Históricos de Bolivia"
+    category: "Datos de Bolivia"
+    description_es: "Recopilación estructurada de censos de Bolivia para estudiar la evolución demográfica y social del país."
+    description_en: "Structured collection of historical Bolivian censuses for demographic and social research."
     featured: false
     include_in_cv: true
 
   "datosbolivia/gtfs":
-    title: "GTFS Bolivia · Transporte Público"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Feeds comunitarios abiertos en estándar GTFS para rutas y transporte público en Bolivia."
-    description_en: "Community-maintained open GTFS transit feeds for Bolivian public transportation."
+    title: "Rutas de Transporte Público"
+    category: "Datos de Bolivia"
+    description_es: "Datos abiertos de líneas y paradas de transporte público en Bolivia (incluyendo Mi Teleférico)."
+    description_en: "Community open transit schedules and routes for Bolivian public transportation."
     featured: false
     include_in_cv: false
 
   "datosbolivia/datamesh":
-    title: "DataMesh SDK (OKF / ODKF)"
-    category: "Ingeniería y Herramientas"
-    description_es: "SDK descentralizado en arquitectura hexagonal para el Formato de Conocimiento Abierto Federado (OKF / ODKF)."
-    description_en: "Decentralized hexagonal-architecture SDK for the Federated Open Knowledge Format (OKF / ODKF)."
+    title: "Librería de Datos Compartidos"
+    category: "Herramientas"
+    description_es: "Herramienta de software libre para publicar, documentar y conectar conjuntos de datos abiertos."
+    description_en: "Open-source library for publishing, documenting, and linking open datasets."
     featured: false
     include_in_cv: true
 
   "sociest/conocimiento":
-    title: "Wiki de Conocimiento · SOCIEST"
-    category: "Comunidad y Educación"
-    description_es: "Repositorio colaborativo basado en Obsidian y Quartz con guías y apuntes abiertos de Estadística y Ciencia de Datos."
-    description_en: "Collaborative Obsidian + Quartz open knowledge base covering Statistics and Data Science fundamentals."
+    title: "Enciclopedia de Estadística"
+    category: "Comunidad"
+    description_es: "Wiki abierta y colaborativa con guías claras paso a paso sobre estadística y ciencia de datos."
+    description_en: "Open collaborative wiki with clear guides on statistics and data science."
     featured: true
     include_in_cv: true
 
   "sociest/elecciones-dashboard":
-    title: "Dashboard Electoral · SOCIEST"
-    category: "Observatorios y Dashboards"
-    description_es: "Tablero interactivo en Python para monitorear el avance del proyecto electoral y datos de postulantes de SOCIEST."
-    description_en: "Interactive Python dashboard tracking SOCIEST's electoral transparency and candidate monitoring initiative."
+    title: "Avance del Proyecto Electoral"
+    category: "Observatorios"
+    description_es: "Tablero interactivo que muestra el avance del relevamiento de información pública de postulantes en SOCIEST."
+    description_en: "Interactive progress tracker for SOCIEST's public candidate-information project."
     featured: false
     include_in_cv: true
 
   "sociest/ue-report":
-    title: "Reporte de Unidades Educativas · Bolivia"
-    category: "Observatorios y Dashboards"
-    description_es: "Análisis exploratorio y proyecciones estadísticas de unidades educativas y población estudiantil en Bolivia."
-    description_en: "Exploratory analysis and statistical projections of educational institutions and student enrollment in Bolivia."
+    title: "Escuelas y Estudiantes en Bolivia"
+    category: "Observatorios"
+    description_es: "Análisis y proyecciones de la cantidad de unidades educativas y población estudiantil en Bolivia."
+    description_en: "Analysis and projections of schools and student enrollment across Bolivia."
     featured: false
     include_in_cv: true
 
   "sociest/lapaz":
-    title: "Datos La Paz · Catálogo SOCIEST"
-    category: "Datos Abiertos y ODKN"
-    description_es: "Catálogo abierto de conjuntos de datos municipales de La Paz diseñado para investigadores, ciudadanos y agentes de IA."
-    description_en: "Open data catalog for La Paz designed for researchers, citizens, and AI agents."
+    title: "Catálogo Datos La Paz"
+    category: "Datos de Bolivia"
+    description_es: "Índice abierto de conjuntos de datos municipales de La Paz para estudiantes, investigadores y ciudadanos."
+    description_en: "Open index of La Paz municipal datasets for students, researchers, and citizens."
     featured: false
     include_in_cv: false
 
   "sociest/islp-bolivia.github.io":
-    title: "ISLP Bolivia · Alfabetización Estadística"
-    category: "Comunidad y Educación"
-    description_es: "Portal informativo para la competencia International Statistical Literacy Project (ISLP) en Bolivia."
-    description_en: "Information portal for the International Statistical Literacy Project (ISLP) competition in Bolivia."
+    title: "Competencia ISLP Bolivia"
+    category: "Comunidad"
+    description_es: "Sitio informativo de la competencia internacional de alfabetización estadística (ISLP) en Bolivia."
+    description_en: "Information website for the International Statistical Literacy Project (ISLP) in Bolivia."
     featured: false
     include_in_cv: false
 
   "clubalgoritmos/CompetitiveProgramming":
-    title: "Competitive Programming (~400 soluciones)"
-    category: "Comunidad y Educación"
-    description_es: "Colección curada de alrededor de 400 soluciones documentadas a problemas algorítmicos y de competencias ICPC."
-    description_en: "Curated collection of ~400 documented algorithmic solutions for ICPC and competitive programming preparation."
+    title: "400 Problemas de Programación"
+    category: "Comunidad"
+    description_es: "Colección de alrededor de 400 ejercicios resueltos paso a paso para practicar algoritmos y competencias ICPC."
+    description_en: "Collection of ~400 solved algorithmic problems for ICPC and programming contest preparation."
     featured: true
     include_in_cv: true
