@@ -20,3 +20,4 @@ cv/*.log
 cv/*.out
 cv/*.toc
 cv/*.tex
+!cv/harvard-cv.tex
