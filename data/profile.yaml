@@ -1,4 +1,4 @@
-# Fuente pública única de verdad para el sitio web personal, el README de perfil y el generador de CV.
+# Fuente pública única de verdad para el sitio web personal, el README de perfil y el CV en formato Harvard.
 # REGLA DE PRIVACIDAD: Nunca incluyas teléfonos, dirección exacta, promedios privados ni teléfonos de terceros aquí.
 # Los datos confidenciales solo se añaden localmente en `cv/private.local.yaml` (ignorado por Git).
 
@@ -13,25 +13,21 @@ person:
   notebook_url: "https://cuaderno.andreschirinos.com/"
   portrait_web: "assets/img/portrait.webp"
   portrait_cv: "../assets/img/portrait.png"
-  tagline_es: "Ingeniería de Sistemas · Estadística · Datos Abiertos en Bolivia"
-  tagline_en: "Systems Engineering · Statistics · Open Civic Data in Bolivia"
-  headline_es: "Construyo infraestructura de datos abiertos, observatorios ciudadanos y sistemas reproducibles."
+  tagline_es: "Ingeniería de Sistemas · Estadística · Datos Públicos"
+  tagline_en: "Systems Engineering · Statistics · Public Data"
+  headline_es: "Convierto datos públicos en herramientas claras para entender Bolivia."
   summary_es: >-
-    Estudiante de Ingeniería de Sistemas (UDABOL) y Licenciatura en Estadística (UMSA) en La Paz, Bolivia,
-    con ingreso por mérito académico tras destacarme en Olimpiadas Científicas. Fundador y presidente de
-    SOCIEST, líder del equipo universitario de programación competitiva (ICPC) e impulsor de ecosistemas
-    de datos abiertos en Bolivia bajo el estándar ODKN y DataMesh.
+    Estudio Ingeniería de Sistemas (UDABOL) y Estadística (UMSA) en La Paz, Bolivia, tras ingresar por mérito en
+    Olimpiadas Científicas. Fundé y presido SOCIEST, lidero el equipo universitario de programación competitiva (ICPC)
+    y construyo observatorios, mapas y catálogos abiertos que acercan información pública a la ciudadanía.
   summary_cv_es: >-
-    Estudiante de Ingeniería de Sistemas y Estadística con sólida base en lógica matemática,
-    arquitectura de software y análisis de datos. Ingresé a la universidad por mérito académico
-    gracias a mi desempeño en Olimpiadas Científicas. Actualmente lidero e integro proyectos
-    de ingeniería de datos, observatorios abiertos y sistemas de información orientados a la
-    toma de decisiones basada en evidencia.
+    Estudiante de Ingeniería de Sistemas y Estadística enfocado en convertir datos complejos en sistemas confiables
+    y herramientas útiles para la toma de decisiones. Experiencia liderando operaciones de datos a gran escala
+    (hasta 82.000 participantes), proyectos institucionales de información pública y comunidades científicas estudiantiles.
   summary_cv_en: >-
-    Dual-degree student in Systems Engineering and Statistics with a strong foundation in
-    mathematical logic, software architecture, and data engineering. Earned direct merit-based
-    university admission through national Science Olympiads. Currently building open civic data
-    ecosystems, reproducible ETL pipelines, and analytical web platforms in Bolivia.
+    Dual-degree student in Systems Engineering and Statistics focused on turning complex public datasets into reliable
+    software and clear analytical tools. Proven experience coordinating large-scale data operations (82,000+ participants),
+    institutional data platforms, and competitive programming teams.
 
 links:
   github: "https://github.com/andres-chirinos"
@@ -51,7 +47,7 @@ organizations:
     url: "https://sociest.org/"
     github: "https://github.com/sociest"
   - name: "Datos Bolivia"
-    role_es: "Impulsor · Red DataMesh / ODKN"
+    role_es: "Impulsor de Datos Abiertos"
     url: "https://datosbolivia.github.io/"
     github: "https://github.com/datosbolivia"
   - name: "Club de Algoritmos"
@@ -59,18 +55,21 @@ organizations:
     url: "https://clubalgoritmos.github.io/CompetitiveProgramming/"
     github: "https://github.com/clubalgoritmos"
 
+# Redactado bajo metodología STAR / XYZ (Acción + Métrica + Resultado)
 experience:
   - id: "caf-datalake-2026"
     organization: "CAF – Banco de Desarrollo de América Latina y el Caribe"
     location: "La Paz, Bolivia"
     role_es: "Ingeniero de Datos · Proyecto Data Lake (Ministerio de Economía y Finanzas Públicas)"
     role_en: "Data Engineer · Data Lake Project (Ministry of Economy and Public Finance)"
-    period_es: "Noviembre – Diciembre 2026"
-    period_en: "November – December 2026"
+    period_es: "Noviembre 2026 – Diciembre 2026"
+    period_en: "November 2026 – December 2026"
     highlights_es:
-      - "Ingeniería de datos para la iniciativa Data Lake orientada al Ministerio de Economía y Finanzas Públicas de Bolivia (registro público verificado en ORCID)."
+      - "Estructuré e integré fuentes de información pública para el proyecto Data Lake orientado al Ministerio de Economía y Finanzas Públicas, fortaleciendo la consolidación de datos financieros."
+      - "Contribuí a estandarizar la organización y calidad de los registros institucionales para habilitar consultas analíticas confiables."
     highlights_en:
-      - "Data engineering for the Data Lake initiative supporting Bolivia's Ministry of Economy and Public Finance (verified via ORCID)."
+      - "Structured and integrated institutional datasets for the Data Lake initiative supporting Bolivia's Ministry of Economy and Public Finance."
+      - "Standardized ingestion and data quality rules to enable reliable analytical reporting."
 
   - id: "lonabol-2026"
     organization: "Lotería Nacional de Beneficencia y Salubridad (LONABOL)"
@@ -80,51 +79,51 @@ experience:
     period_es: "Mayo 2026"
     period_en: "May 2026"
     highlights_es:
-      - "Seleccionado por recomendación docente para fortalecer operaciones tecnológicas internas."
-      - "Soporte informático integral en diagnóstico de hardware y software, seguridad operativa y propuesta de adopción de plataformas de interoperabilidad del Estado Boliviano."
+      - "Seleccionado por recomendación docente para dar soporte técnico integral en hardware y software al personal administrativo, reduciendo tiempos de atención ante fallas operativas."
+      - "Propuse mejoras de seguridad informática y el uso de plataformas de interoperabilidad del Estado Boliviano para agilizar procesos internos."
     highlights_en:
-      - "Recommended by university faculty to support internal IT systems and administrative modernization."
-      - "Provided hardware/software diagnostics and proposed security and efficiency improvements leveraging Bolivian State interoperability platforms."
+      - "Recruited via faculty recommendation to deliver hardware and software support for administrative staff, resolving day-to-day operational incidents."
+      - "Proposed security enhancements and adoption of Bolivian State interoperability services to streamline internal administrative workflows."
 
   - id: "umsa-censo-2025"
     organization: "Universidad Mayor de San Andrés (UMSA)"
     location: "La Paz, Bolivia"
-    role_es: "Diseño y Evaluación de Boletas · Proyecto Censo Universitario UMSA 2025"
-    role_en: "Lead Developer & Data Coordinator · 2025 University Census Project"
-    period_es: "Mayo – Octubre 2025"
-    period_en: "May – October 2025"
+    role_es: "Coordinador de Boletas y Sistemas · Censo Universitario UMSA 2025"
+    role_en: "Lead Developer & Data Coordinator · 2025 University Census"
+    period_es: "Mayo 2025 – Octubre 2025"
+    period_en: "May 2025 – October 2025"
     highlights_es:
-      - "Coordinación de recolección de datos para ~80.000 estudiantes y ~2.000 docentes, gestionando 5 equipos de 4 personas mediante un sistema informático propio de seguimiento e integración con sistemas universitarios."
-      - "Administración de servidores GNU/Linux (Debian), establecimiento de túneles seguros y control de acceso perimetral con Cloudflare."
+      - "Coordiné el relevamiento censal de ~80.000 estudiantes y ~2.000 docentes, dirigiendo 5 equipos de 4 personas (20 colaboradores) mediante un sistema propio de control y seguimiento."
+      - "Integré el registro censal con bases universitarias existentes y administré servidores Linux con accesos seguros en la nube para asegurar disponibilidad continua durante picos de uso."
     highlights_en:
-      - "Orchestrated data collection for approximately 80,000 students and 2,000 faculty members across 5 technical teams using a custom monitoring and case-tracking system integrated with university databases."
-      - "Managed on-premise Debian GNU/Linux servers, secure tunnels, and Cloudflare access controls during high-concurrency collection periods."
+      - "Coordinated census data collection across ~80,000 students and ~2,000 faculty members, leading 5 teams of 4 (20 staff) through a custom tracking and integration system."
+      - "Operated Debian Linux servers with hardened cloud access controls to maintain uptime and data integrity under peak concurrency."
 
   - id: "ine-censo-2024"
     organization: "Instituto Nacional de Estadística (INE)"
     location: "La Paz, Bolivia"
-    role_es: "Agente Censal y Supervisor de Sector · Censo de Población y Vivienda 2024"
-    role_en: "Sector Supervisor · 2024 Population and Housing Census"
+    role_es: "Supervisor de Sector · Censo de Población y Vivienda 2024"
+    role_en: "Sector Supervisor · 2024 National Population and Housing Census"
     period_es: "Marzo 2024"
     period_en: "March 2024"
     highlights_es:
-      - "Designado Supervisor de Sector en la etapa de preparación por desempeño y compromiso técnico."
-      - "Coordinación logística de boletas censales en un complejo habitacional de ~80 viviendas y soporte metodológico en campo a agentes censales."
+      - "Ascendido a Supervisor de Sector durante la etapa preparatoria gracias al rigor operativo y compromiso demostrado en campo."
+      - "Dirigí la logística y el control de calidad de boletas censales en un complejo de ~80 viviendas, brindando soporte continuo a los agentes censales."
     highlights_en:
-      - "Promoted to Sector Supervisor during preparation based on technical rigor and commitment."
-      - "Coordinated field logistics and quality assurance for a residential complex of approximately 80 households."
+      - "Promoted to Sector Supervisor during preparation based on operational rigor and commitment."
+      - "Managed field logistics and questionnaire quality control across ~80 households while supporting census enumerators."
 
   - id: "umsa-encuesta-2023"
     organization: "Universidad Mayor de San Andrés (UMSA)"
     location: "La Paz, Bolivia"
-    role_es: "Agente Censal · Encuesta Institucional preparatoria para el 2.º Congreso"
+    role_es: "Agente Censal · Encuesta Institucional (2.º Congreso Universitario)"
     role_en: "Census Enumerator · Pre-Congress Institutional Survey"
-    period_es: "Septiembre – Octubre 2023"
-    period_en: "September – October 2023"
+    period_es: "Septiembre 2023 – Octubre 2023"
+    period_en: "September 2023 – October 2023"
     highlights_es:
-      - "Recolección de datos a ~70 estudiantes y docentes en el campus de Cota Cota (Ciencias Puras y Naturales, Geografía y Ciencias de la Educación), optimizando el flujo de campo para completar la meta en la mitad del tiempo previsto."
+      - "Relevé datos de ~70 estudiantes y 5 docentes en 3 facultades del campus de Cota Cota, optimizando el recorrido para completar la meta en el 50 % del tiempo planificado (tiempo récord)."
     highlights_en:
-      - "Collected survey data across three faculties at Cota Cota campus, streamlining field workflows to finish in half the scheduled time."
+      - "Collected survey responses from ~70 students and 5 faculty across 3 faculties at Cota Cota campus, optimizing field workflow to finish in 50% of the scheduled time."
 
 education:
   - id: "udabol"
@@ -132,28 +131,28 @@ education:
     location: "La Paz, Bolivia"
     degree_es: "Ingeniería de Sistemas (7.º Semestre)"
     degree_en: "B.S. in Systems Engineering (7th Semester)"
-    period_es: "Marzo 2023 – En curso"
+    period_es: "Marzo 2023 – Presente"
     period_en: "March 2023 – Present"
     highlights_es:
-      - "Líder del equipo representante en Programación Competitiva (ICPC) a nivel nacional (2023 – Presente)."
-      - "1.er puesto en la Feria de Sistemas de Información Geográfica 2025 con un sistema de búsqueda y planificación turística basado en datos abiertos (Turisbol Engine), además de un prototipo de blockchain interna para trazabilidad académica."
+      - "Líder del equipo representante en programación competitiva (ICPC) a nivel nacional durante 3 gestiones consecutivas (2023–2025)."
+      - "1.er lugar en la Feria de Sistemas de Información Geográfica 2025 con un planificador turístico de La Paz basado en mapas abiertos."
     highlights_en:
-      - "Lead of the university's national ICPC Competitive Programming team (2023 – Present)."
-      - "1st Place at the 2025 GIS Fair for an open-data tourism planning engine (Turisbol Engine) and creator of a private blockchain prototype for academic record tracking."
+      - "Captain of the university's national ICPC Competitive Programming team for 3 consecutive seasons (2023–2025)."
+      - "1st Place at the 2025 Geographic Information Systems Fair for an open-map tourism planner for La Paz."
 
   - id: "umsa"
     institution: "Universidad Mayor de San Andrés (UMSA)"
     location: "La Paz, Bolivia"
     degree_es: "Licenciatura en Estadística · Mención Ciencia de Datos (4.º Semestre)"
     degree_en: "B.S. in Statistics · Data Science Track (4th Semester)"
-    period_es: "Marzo 2023 – En curso"
+    period_es: "Marzo 2023 – Presente"
     period_en: "March 2023 – Present"
     highlights_es:
-      - "Ingreso libre por mérito académico gracias a desempeño destacado en la Olimpiada Científica Escolar de Informática."
-      - "Miembro fundador y presidente de la Sociedad Científica de Estudiantes de Estadística (SOCIEST)."
+      - "Ingreso directo por mérito académico tras obtener distinción en la Olimpiada Científica Escolar de Informática."
+      - "Fundador y presidente de la Sociedad Científica de Estudiantes de Estadística (SOCIEST)."
     highlights_en:
-      - "Direct merit-based admission earned via national Informatics Science Olympiads."
-      - "Founding Member and President of the Statistics Students' Scientific Society (SOCIEST)."
+      - "Direct merit-based admission earned via national Informatics Science Olympiad honors."
+      - "Founder and President of the Statistics Students' Scientific Society (SOCIEST)."
 
   - id: "ueam"
     institution: "Unidad Educativa Adventista Miraflores (UEAM)"
@@ -163,50 +162,45 @@ education:
     period_es: "2022"
     period_en: "2022"
     highlights_es:
-      - "Representante en Olimpiadas de Matemática, Química, Física, Informática y Geografía."
-      - "Presidente de promoción (2021–2022) y percusionista de la Banda Sinfónica ganadora del 1.er puesto nacional (2022)."
+      - "Representante en Olimpiadas de Matemática, Química, Física, Informática y Geografía; presidente de promoción (2021–2022)."
+      - "Integrante de la Banda Sinfónica ganadora del 1.er puesto nacional (2022)."
     highlights_en:
-      - "School representative in Mathematics, Chemistry, Physics, Informatics, and Geography Olympiads."
-      - "Class President (2021–2022) and percussionist in the 1st-place national symphonic band (2022)."
+      - "School representative across Math, Chemistry, Physics, Informatics, and Geography Olympiads; Class President (2021–2022)."
 
 skills:
-  - category_es: "Lenguajes"
-    category_en: "Languages"
+  - category_es: "Programación"
+    category_en: "Programming"
     items:
-      - "Python (pandas, numpy, xarray, dask, DuckDB, matplotlib)"
-      - "TypeScript / JavaScript"
+      - "Python (pandas, numpy, DuckDB, matplotlib)"
+      - "JavaScript / TypeScript"
       - "SQL"
       - "R (básico)"
-  - category_es: "Ingeniería de Datos y ODKN"
-    category_en: "Data Engineering & ODKN"
+  - category_es: "Análisis y Gestión de Datos"
+    category_en: "Data & Analytics"
     items:
-      - "Pipelines ETL reproducibles"
-      - "Estándar ODKN / Frictionless / DataMesh"
-      - "Web Scraping (BeautifulSoup, Playwright, Selenium)"
-      - "APIs REST, Parquet y CKAN 2.11"
-      - "Automatización con GitHub Actions y Google Apps Script"
-  - category_es: "Datos Geoespaciales"
-    category_en: "Geospatial Data"
+      - "Limpieza y automatización de datos"
+      - "Recolección web (Playwright, Selenium, BeautifulSoup)"
+      - "APIs y bases de datos (PostgreSQL, MongoDB, SQLite)"
+      - "Portales de datos abiertos (CKAN)"
+  - category_es: "Mapas y Territorio"
+    category_en: "Mapping & GIS"
     items:
       - "QGIS (intermedio) y ArcGIS (básico)"
-      - "Shapefiles, GeoJSON y Wikidata geoespacial"
-      - "APIs de mapas y visualización cartográfica interactiva"
-  - category_es: "Desarrollo Web y Visualización"
-    category_en: "Web Development & Visualization"
+      - "Mapas interactivos y datos geográficos"
+      - "Wikidata geoespacial"
+  - category_es: "Web y Visualización"
+    category_en: "Web & Visualization"
     items:
-      - "HTML5, CSS moderno y JavaScript"
-      - "Astro, Vite / React, Flask"
-      - "Observable JS, Quarto y Streamlit"
-      - "PostgreSQL, MongoDB, SQLite y DuckDB"
-  - category_es: "Infraestructura"
+      - "HTML5, CSS moderno, Astro y React"
+      - "Tableros interactivos (Observable, Quarto, Streamlit)"
+      - "Flask"
+  - category_es: "Servidores y Nube"
     category_en: "Infrastructure"
     items:
-      - "GNU/Linux on-premise (Debian)"
-      - "Cloudflare Tunnels & Access"
-      - "AWS (S3, EC2, RDS – nivel base)"
-      - "Docker, Git y GitHub"
+      - "Linux (Debian), Git y GitHub Actions"
+      - "Cloudflare, Docker y AWS (S3, EC2, RDS)"
   - category_es: "Idiomas"
-    category_en: "Spoken Languages"
+    category_en: "Languages"
     items:
       - "Español (nativo)"
       - "Inglés (B2 intermedio – lectura y comunicación técnica)"
@@ -216,27 +210,30 @@ leadership:
     location: "La Paz, Bolivia"
     role_es: "Presidente y Fundador"
     role_en: "President & Founder"
-    period_es: "Octubre 2024 – En curso"
+    period_es: "Octubre 2024 – Presente"
     period_en: "October 2024 – Present"
     url: "https://sociest.org/"
     highlights_es:
-      - "Organización de talleres técnicos para estudiantes de estadística y ciencia de datos."
-      - "Impulso a la investigación estudiantil, análisis de datos públicos y plataformas colaborativas compartidas con ASOCIES-UMSA."
-      - "Articulación de convenios y alianzas con autoridades universitarias, sector privado y organizaciones civiles."
+      - "Lidero la organización de talleres prácticos de estadística y análisis de datos abiertos, promoviendo proyectos de investigación estudiantil en la UMSA."
+      - "Impulsé plataformas digitales compartidas con ASOCIES-UMSA y gestioné acuerdos de colaboración con autoridades académicas, empresas y ONG."
+    highlights_en:
+      - "Lead hands-on workshops in statistics and public data analysis, fostering student-led applied research at UMSA."
+      - "Built shared digital platforms with ASOCIES-UMSA and established partnerships with university leadership, private firms, and NGOs."
 
   - organization: "Club de Conquistadores"
     location: "La Paz, Bolivia"
     role_es: "Instructor y Consejero"
     role_en: "Instructor & Counselor"
-    period_es: "Agosto 2021 – En curso"
+    period_es: "Agosto 2021 – Presente"
     period_en: "August 2021 – Present"
     highlights_es:
-      - "Formación práctica, liderazgo juvenil y valores éticos en actividades al aire libre."
-      - "Planificación y ejecución de campamentos, jornadas de integración y servicio comunitario."
+      - "Guío a niños y jóvenes en campamentos, habilidades prácticas, liderazgo y actividades de servicio comunitario durante más de 5 años."
+    highlights_en:
+      - "Mentor youth in outdoor leadership, practical skills, camp planning, and community service for 5+ years."
 
 awards:
-  - title_es: "1.er Puesto · Feria de Sistemas de Información Geográfica (Turisbol Engine)"
-    title_en: "1st Place · Geographic Information Systems Fair (Turisbol Engine)"
+  - title_es: "1.er Lugar · Feria de Sistemas de Información Geográfica (Mapa Turístico de La Paz)"
+    title_en: "1st Place · Geographic Information Systems Fair (La Paz Tourism Planner)"
     issuer: "Universidad de Aquino Bolivia (UDABOL)"
     location: "La Paz, Bolivia"
     date_es: "2025"
@@ -256,8 +253,8 @@ awards:
     date_es: "Noviembre 2025"
     date_en: "November 2025"
     featured: true
-  - title_es: "Participación · ICPC Bolivia (Competencia Boliviana de Programación 2025)"
-    title_en: "Participant · ICPC Bolivia National Contest 2025"
+  - title_es: "Participación · Competencia Boliviana de Programación (ICPC 2025)"
+    title_en: "Participant · Bolivian Programming Contest (ICPC 2025)"
     issuer: "ICPC Bolivia"
     location: "La Paz, Bolivia"
     date_es: "Septiembre 2025"
@@ -270,8 +267,8 @@ awards:
     date_es: "Noviembre 2024"
     date_en: "November 2024"
     featured: true
-  - title_es: "Participación · ICPC Bolivia (Competencia Boliviana de Programación 2024)"
-    title_en: "Participant · ICPC Bolivia National Contest 2024"
+  - title_es: "Participación · Competencia Boliviana de Programación (ICPC 2024)"
+    title_en: "Participant · Bolivian Programming Contest (ICPC 2024)"
     issuer: "ICPC Bolivia"
     location: "La Paz, Bolivia"
     date_es: "Agosto 2024"
@@ -279,12 +276,12 @@ awards:
     featured: false
   - title_es: "Medalla de Bronce (Finalista) · Sansi Cup 2023"
     title_en: "Bronze Medal (Finalist) · Sansi Cup 2023"
-    issuer: "Universidad Mayor de San Simón · Depto. de Informática y Sistemas"
+    issuer: "Universidad Mayor de San Simón"
     location: "Cochabamba, Bolivia"
     date_es: "Diciembre 2023"
     date_en: "December 2023"
     featured: true
-  - title_es: "3.er Lugar (Finalista) · Chukuta Grand Developer – Coding"
+  - title_es: "3.er Lugar (Finalista) · Chukuta Grand Developer – Programación"
     title_en: "3rd Place (Finalist) · Chukuta Grand Developer – Coding"
     issuer: "Gobierno Autónomo Municipal de La Paz"
     location: "La Paz, Bolivia"
@@ -298,7 +295,7 @@ awards:
     date_es: "Octubre 2023"
     date_en: "October 2023"
     featured: false
-  - title_es: "Mención de Honor (41.º Lugar) · ICPC Bolivia Preliminary 2023"
+  - title_es: "Mención de Honor (41.º Lugar) · ICPC Bolivia Preliminar 2023"
     title_en: "Honorable Mention (41st Place) · ICPC Bolivia Preliminary 2023"
     issuer: "International Collegiate Programming Contest"
     location: "La Paz, Bolivia"
@@ -312,15 +309,15 @@ awards:
     date_es: "Diciembre 2022"
     date_en: "December 2022"
     featured: true
-  - title_es: "Participación · XVIII Concurso Canguro Matemático Bolivia 2021"
-    title_en: "Participant · XVIII Mathematical Kangaroo Bolivia 2021"
+  - title_es: "Participación · XVIII Concurso Canguro Matemático Bolivia"
+    title_en: "Participant · XVIII Mathematical Kangaroo Bolivia"
     issuer: "Association Kangourou sans Frontières"
     location: "La Paz, Bolivia"
     date_es: "Junio 2021"
     date_en: "June 2021"
     featured: false
-  - title_es: "Diploma Mención de Honor · 14.ª Olimpiada Paceña de Matemática"
-    title_en: "Honorable Mention Diploma · 14th La Paz Mathematics Olympiad"
+  - title_es: "Mención de Honor · 14.ª Olimpiada Paceña de Matemática"
+    title_en: "Honorable Mention · 14th La Paz Mathematics Olympiad"
     issuer: "Universidad Mayor de San Andrés"
     location: "La Paz, Bolivia"
     date_es: "Diciembre 2018"
@@ -376,7 +373,7 @@ training:
     issuer: "Instituto Nacional de Estadística (INE)"
     location: "La Paz, Bolivia"
     date: "Marzo 2024"
-  - title: "Python Essentials 1 & 2"
+  - title: "Python Essentials 1 y 2"
     issuer: "Cisco Networking Academy"
     location: "Virtual"
     date: "Octubre 2023"

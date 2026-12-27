@@ -12,82 +12,59 @@
       }
     } catch {}
   </script>
-  <title>CV Público — {{ profile.person.full_name }}</title>
-  <meta name="description" content="Currículum Vitae público de {{ profile.person.full_name }}, generado desde los datos estructurados del portafolio y proyectos de GitHub.">
+  <title>CV Formato Harvard — {{ profile.person.full_name }}</title>
+  <meta name="description" content="Currículum Vitae en formato Harvard de {{ profile.person.full_name }}.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
   <div class="cv-toolbar no-print">
     <div class="container cv-toolbar-inner">
-      <a class="btn btn-ghost" href="../">← Volver al portafolio</a>
-      <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
-        <a class="btn btn-ghost" href="https://github.com/andres-chirinos/andres-chirinos.github.io/tree/main/cv" target="_blank" rel="noopener noreferrer">Fuente Quarto CV</a>
-        <button id="cv-print-btn" class="btn btn-primary" type="button">Imprimir / Guardar PDF</button>
+      <a class="btn btn-ghost" href="../">← Volver al sitio</a>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+        <div class="cv-lang-group" role="group" aria-label="Idioma del CV">
+          <button type="button" class="cv-lang-btn" data-cv-lang="es" aria-pressed="true">Español</button>
+          <button type="button" class="cv-lang-btn" data-cv-lang="en" aria-pressed="false">English</button>
+        </div>
+        <button id="cv-print-btn" class="btn btn-primary" type="button">Exportar PDF (Formato Harvard)</button>
       </div>
     </div>
   </div>
 
-  <main class="cv-sheet">
-    <header class="cv-header">
-      <div>
-        <h1>{{ profile.person.full_name }}</h1>
-        <p style="color: var(--ink-secondary); margin-block-start: 0.25rem;">{{ profile.person.tagline_es }}</p>
-        <div class="cv-contact-row">
-          <span>{{ profile.person.location }}</span>
-          <a href="mailto:{{ profile.person.email_public }}">{{ profile.person.email_public }}</a>
-          <a href="{{ profile.person.website }}">{{ profile.person.domain }}</a>
-          <a href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">github.com/{{ profile.person.handle }}</a>
-          <a href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin.com/in/{{ profile.person.handle }}</a>
-          <a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID {{ profile.links.orcid }}</a>
-          <a href="{{ profile.links.openalex }}" target="_blank" rel="noopener noreferrer">OpenAlex {{ profile.links.openalex_id }}</a>
-        </div>
+  <!-- VERSIÓN ESPAÑOL (FORMATO HARVARD CLÁSICO) -->
+  <main class="harvard-sheet" data-cv-panel="es">
+    <header class="harvard-header">
+      <h1>{{ profile.person.full_name }}</h1>
+      <div class="harvard-contact">
+        <span>{{ profile.person.location }}</span>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:{{ profile.person.email_public }}">{{ profile.person.email_public }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.person.website }}">{{ profile.person.domain }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">github.com/{{ profile.person.handle }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin.com/in/{{ profile.person.handle }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID {{ profile.links.orcid }}</a>
       </div>
-      <img
-        class="cv-avatar"
-        src="../{{ profile.person.portrait_web }}"
-        alt="Retrato de {{ profile.person.full_name }}"
-        width="84"
-        height="84"
-        fetchpriority="high"
-      >
     </header>
 
-    <section class="cv-section">
-      <h2>Resumen</h2>
-      <p style="color: var(--ink-secondary);">{{ profile.person.summary_cv_es }}</p>
-    </section>
-
-    <section class="cv-section">
-      <h2>Experiencia</h2>
-      {% for exp in profile.experience %}
-      <article class="cv-entry">
-        <div class="cv-entry-head">
-          <span class="cv-entry-title">{{ exp.organization }}</span>
-          <span class="cv-entry-date">{{ exp.period_es }} · {{ exp.location }}</span>
-        </div>
-        <p class="cv-entry-sub">{{ exp.role_es }}</p>
-        <ul>
-          {% for h in exp.highlights_es %}
-          <li>{{ h }}</li>
-          {% endfor %}
-        </ul>
-      </article>
-      {% endfor %}
-    </section>
-
-    <section class="cv-section">
-      <h2>Formación Académica</h2>
+    <section class="harvard-section">
+      <h2>Educación</h2>
       {% for edu in profile.education %}
-      <article class="cv-entry">
-        <div class="cv-entry-head">
-          <span class="cv-entry-title">{{ edu.institution }}</span>
-          <span class="cv-entry-date">{{ edu.period_es }} · {{ edu.location }}</span>
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">{{ edu.institution }}</span>
+          <span class="harvard-row-right">{{ edu.location }}</span>
         </div>
-        <p class="cv-entry-sub">{{ edu.degree_es }}</p>
-        <ul>
+        <div class="harvard-row">
+          <span class="harvard-row-sub">{{ edu.degree_es }}</span>
+          <span class="harvard-row-right">{{ edu.period_es }}</span>
+        </div>
+        <ul class="harvard-bullets">
           {% for h in edu.highlights_es %}
           <li>{{ h }}</li>
           {% endfor %}
@@ -96,42 +73,73 @@
       {% endfor %}
     </section>
 
+    <section class="harvard-section">
+      <h2>Experiencia</h2>
+      {% for exp in profile.experience %}
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">{{ exp.organization }}</span>
+          <span class="harvard-row-right">{{ exp.location }}</span>
+        </div>
+        <div class="harvard-row">
+          <span class="harvard-row-sub">{{ exp.role_es }}</span>
+          <span class="harvard-row-right">{{ exp.period_es }}</span>
+        </div>
+        <ul class="harvard-bullets">
+          {% for h in exp.highlights_es %}
+          <li>{{ h }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="harvard-section">
+      <h2>Proyectos Seleccionados</h2>
+      {% for p in cv_projects %}
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">
+            <a href="{{ p.live_url or p.repo_url }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a>
+          </span>
+          <span class="harvard-row-right">{{ p.pushed_at[:4] if p.pushed_at else '' }}</span>
+        </div>
+        <ul class="harvard-bullets">
+          <li>{{ p.description_es }}</li>
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
     {% if academic.works %}
-    <section class="cv-section">
-      <h2>Publicaciones y Conjuntos de Datos (ORCID · OpenAlex)</h2>
-      <ul style="padding-inline-start: 1.15rem; font-size: 0.89rem; color: var(--ink-secondary); display: grid; gap: 0.35rem;">
+    <section class="harvard-section">
+      <h2>Publicaciones y Conjuntos de Datos</h2>
+      <ul class="harvard-compact-list">
         {% for w in academic.works %}
-        <li>
-          <strong style="color: var(--ink);">{{ w.title }}</strong>
-          ({{ w.type_label_es }} · {{ w.venue }} · {{ w.publication_date or w.year }}){% if w.doi_url %} — <a href="{{ w.doi_url }}" target="_blank" rel="noopener noreferrer">DOI: {{ w.doi }}</a>{% endif %}
+        <li class="harvard-row">
+          <span>
+            <strong>{{ w.title }}</strong> — {{ w.venue }}{% if w.doi_url %} · <a href="{{ w.doi_url }}" target="_blank" rel="noopener noreferrer">DOI: {{ w.doi }}</a>{% endif %}
+          </span>
+          <span class="harvard-row-right">{{ w.year }}</span>
         </li>
         {% endfor %}
       </ul>
     </section>
     {% endif %}
 
-    <section class="cv-section">
-      <h2>Habilidades Técnicas</h2>
-      <dl style="display: grid; gap: 0.45rem; font-size: 0.9rem;">
-        {% for sk in profile.skills %}
-        <div>
-          <dt style="display: inline; font-weight: 700; color: var(--ink);">{{ sk.category_es }}:</dt>
-          <dd style="display: inline; color: var(--ink-secondary); margin-inline-start: 0.35rem;">{{ sk['items'] | join(', ') }}.</dd>
-        </div>
-        {% endfor %}
-      </dl>
-    </section>
-
-    <section class="cv-section">
+    <section class="harvard-section">
       <h2>Liderazgo y Actividades</h2>
       {% for lead in profile.leadership %}
-      <article class="cv-entry">
-        <div class="cv-entry-head">
-          <span class="cv-entry-title">{{ lead.organization }}</span>
-          <span class="cv-entry-date">{{ lead.period_es }} · {{ lead.location }}</span>
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">{{ lead.organization }}</span>
+          <span class="harvard-row-right">{{ lead.location }}</span>
         </div>
-        <p class="cv-entry-sub">{{ lead.role_es }}</p>
-        <ul>
+        <div class="harvard-row">
+          <span class="harvard-row-sub">{{ lead.role_es }}</span>
+          <span class="harvard-row-right">{{ lead.period_es }}</span>
+        </div>
+        <ul class="harvard-bullets">
           {% for h in lead.highlights_es %}
           <li>{{ h }}</li>
           {% endfor %}
@@ -140,51 +148,172 @@
       {% endfor %}
     </section>
 
-    <section class="cv-section">
-      <h2>Proyectos Destacados (Sincronizados con GitHub)</h2>
-      <ul class="cv-projects-list">
-        {% for p in cv_projects %}
-        <li>
-          <strong><a href="{{ p.live_url or p.repo_url }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a></strong>:
-          <span style="color: var(--ink-secondary);">{{ p.description_es }}</span>
+    <section class="harvard-section">
+      <h2>Habilidades e Idiomas</h2>
+      <ul class="harvard-compact-list">
+        {% for sk in profile.skills %}
+        <li><strong>{{ sk.category_es }}:</strong> {{ sk['items'] | join(', ') }}.</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="harvard-section">
+      <h2>Reconocimientos</h2>
+      <ul class="harvard-compact-list">
+        {% for aw in profile.awards if aw.featured %}
+        <li class="harvard-row">
+          <span><strong>{{ aw.title_es }}</strong> — {{ aw.issuer }}</span>
+          <span class="harvard-row-right">{{ aw.date_es }}</span>
         </li>
         {% endfor %}
       </ul>
     </section>
 
-    <section class="cv-section">
-      <h2>Logros y Reconocimientos</h2>
-      <ul style="padding-inline-start: 1.15rem; font-size: 0.89rem; color: var(--ink-secondary); display: grid; gap: 0.28rem;">
-        {% for aw in profile.awards %}
-        <li><strong style="color: var(--ink);">{{ aw.title_es }}</strong> — {{ aw.issuer }} ({{ aw.date_es }})</li>
+    <p class="harvard-note no-print">
+      Formato Harvard clásico (una columna, sin fotografía, optimizado para impresión y lectura ATS).
+      Los datos personales de contacto telefónico y referencias directas se mantienen privados y disponibles a solicitud.
+    </p>
+  </main>
+
+  <!-- ENGLISH VERSION (CLASSIC HARVARD RESUME) -->
+  <main class="harvard-sheet" data-cv-panel="en" hidden>
+    <header class="harvard-header">
+      <h1>{{ profile.person.full_name }}</h1>
+      <div class="harvard-contact">
+        <span>{{ profile.person.location }}</span>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:{{ profile.person.email_public }}">{{ profile.person.email_public }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.person.website }}">{{ profile.person.domain }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">github.com/{{ profile.person.handle }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.links.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin.com/in/{{ profile.person.handle }}</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ profile.links.orcid_url }}" target="_blank" rel="noopener noreferrer">ORCID {{ profile.links.orcid }}</a>
+      </div>
+    </header>
+
+    <section class="harvard-section">
+      <h2>Education</h2>
+      {% for edu in profile.education[:2] %}
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">{{ edu.institution }}</span>
+          <span class="harvard-row-right">{{ edu.location }}</span>
+        </div>
+        <div class="harvard-row">
+          <span class="harvard-row-sub">{{ edu.degree_en }}</span>
+          <span class="harvard-row-right">{{ edu.period_en }}</span>
+        </div>
+        <ul class="harvard-bullets">
+          {% for h in edu.highlights_en %}
+          <li>{{ h }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="harvard-section">
+      <h2>Experience</h2>
+      {% for exp in profile.experience %}
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">{{ exp.organization }}</span>
+          <span class="harvard-row-right">{{ exp.location }}</span>
+        </div>
+        <div class="harvard-row">
+          <span class="harvard-row-sub">{{ exp.role_en }}</span>
+          <span class="harvard-row-right">{{ exp.period_en }}</span>
+        </div>
+        <ul class="harvard-bullets">
+          {% for h in exp.highlights_en %}
+          <li>{{ h }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="harvard-section">
+      <h2>Selected Projects</h2>
+      {% for p in cv_projects[:8] %}
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">
+            <a href="{{ p.live_url or p.repo_url }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a>
+          </span>
+          <span class="harvard-row-right">{{ p.pushed_at[:4] if p.pushed_at else '' }}</span>
+        </div>
+        <ul class="harvard-bullets">
+          <li>{{ p.description_en }}</li>
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    {% if academic.works %}
+    <section class="harvard-section">
+      <h2>Publications &amp; Datasets</h2>
+      <ul class="harvard-compact-list">
+        {% for w in academic.works %}
+        <li class="harvard-row">
+          <span>
+            <strong>{{ w.title }}</strong> — {{ w.venue }}{% if w.doi_url %} · <a href="{{ w.doi_url }}" target="_blank" rel="noopener noreferrer">DOI: {{ w.doi }}</a>{% endif %}
+          </span>
+          <span class="harvard-row-right">{{ w.year }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <section class="harvard-section">
+      <h2>Leadership &amp; Activities</h2>
+      {% for lead in profile.leadership %}
+      <article class="harvard-entry">
+        <div class="harvard-row">
+          <span class="harvard-row-main">{{ lead.organization }}</span>
+          <span class="harvard-row-right">{{ lead.location }}</span>
+        </div>
+        <div class="harvard-row">
+          <span class="harvard-row-sub">{{ lead.role_en }}</span>
+          <span class="harvard-row-right">{{ lead.period_en }}</span>
+        </div>
+        <ul class="harvard-bullets">
+          {% for h in lead.highlights_en %}
+          <li>{{ h }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </section>
+
+    <section class="harvard-section">
+      <h2>Skills &amp; Languages</h2>
+      <ul class="harvard-compact-list">
+        {% for sk in profile.skills %}
+        <li><strong>{{ sk.category_en }}:</strong> {{ sk['items'] | join(', ') }}.</li>
         {% endfor %}
       </ul>
     </section>
 
-    <section class="cv-section">
-      <h2>Formación Adicional</h2>
-      <ul style="padding-inline-start: 1.15rem; font-size: 0.87rem; color: var(--ink-secondary); display: grid; gap: 0.22rem;">
-        {% for tr in profile.training %}
-        <li><strong style="color: var(--ink);">{{ tr.title }}</strong> — {{ tr.issuer }} ({{ tr.date }})</li>
+    <section class="harvard-section">
+      <h2>Honors &amp; Awards</h2>
+      <ul class="harvard-compact-list">
+        {% for aw in profile.awards if aw.featured %}
+        <li class="harvard-row">
+          <span><strong>{{ aw.title_en }}</strong> — {{ aw.issuer }}</span>
+          <span class="harvard-row-right">{{ aw.date_en }}</span>
+        </li>
         {% endfor %}
       </ul>
     </section>
 
-    <section class="cv-section">
-      <h2>Referencias</h2>
-      <ul style="padding-inline-start: 1.15rem; font-size: 0.88rem; color: var(--ink-secondary); display: grid; gap: 0.3rem;">
-        {% for ref in profile.references %}
-        <li><strong style="color: var(--ink);">{{ ref.name }}</strong> — {{ ref.role_es }} ({{ ref.institution }})</li>
-        {% endfor %}
-      </ul>
-      <p style="font-size: 0.83rem; color: var(--ink-muted); margin-block-start: 0.5rem;">
-        Datos de contacto directo de referencias y teléfono personal disponibles a solicitud.
-      </p>
-    </section>
-
-    <p class="cv-privacy-note no-print">
-      Versión pública sin datos confidenciales · Sincronizada automáticamente desde <code>data/profile.yaml</code> y <code>data/projects.json</code> ({{ projects_meta.synced_date }}).
-      Para compilar la versión completa en PDF con LaTeX/Quarto localmente, consulta <code>cv/README.md</code>.
+    <p class="harvard-note no-print">
+      Classic Harvard format (single-column, no photo, ATS-friendly, ready for PDF export).
+      Phone number and direct reference contacts are kept private and available upon request.
     </p>
   </main>
 
