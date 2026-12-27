@@ -52,6 +52,7 @@ external_projects:
     description_en: "Digital platforms for the UMSA Statistics Students' Scientific Society (SOCIEST), shared with ASOCIES for academic management and open resources."
     language: "Web"
     topics: ["sociest", "umsa", "estadistica", "comunidad"]
+    updated_at: "2026-06-01"
     featured: true
     include_in_cv: true
     source: "Web"
@@ -66,6 +67,7 @@ external_projects:
     description_en: "Open Kaggle dataset tracking P2P cryptocurrency exchange offers and rates against the Bolivian Boliviano (BOB) via automated ETL pipelines."
     language: "Python"
     topics: ["kaggle", "etl", "bolivia", "finanzas"]
+    updated_at: "2025-11-28"
     featured: false
     include_in_cv: true
     skip_screenshot: true

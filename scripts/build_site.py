@@ -21,6 +21,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE_PATH = ROOT / "data" / "profile.yaml"
 PROJECTS_PATH = ROOT / "data" / "projects.json"
+ACADEMIC_PATH = ROOT / "data" / "academic.json"
 SITE_SRC = ROOT / "site"
 ASSETS_SRC = ROOT / "assets"
 DIST_DIR = ROOT / "dist"
@@ -29,6 +30,11 @@ DIST_DIR = ROOT / "dist"
 def main() -> int:
     profile = yaml.safe_load(PROFILE_PATH.read_text(encoding="utf-8"))
     projects_payload = json.loads(PROJECTS_PATH.read_text(encoding="utf-8"))
+    academic_payload = (
+        json.loads(ACADEMIC_PATH.read_text(encoding="utf-8"))
+        if ACADEMIC_PATH.exists()
+        else {"works": [], "works_count": 0, "orcid": {}, "openalex": {}}
+    )
     projects = projects_payload.get("projects", [])
     cv_projects = [p for p in projects if p.get("include_in_cv")][:16]
 
@@ -57,6 +63,7 @@ def main() -> int:
         "projects": projects,
         "cv_projects": cv_projects,
         "projects_meta": projects_payload,
+        "academic": academic_payload,
     }
 
     index_html = env.get_template("index.html.j2").render(**context)
@@ -65,14 +72,19 @@ def main() -> int:
     cv_html = env.get_template("cv.html.j2").render(**context)
     (DIST_DIR / "cv" / "index.html").write_text(cv_html, encoding="utf-8")
 
-    # Export public JSON catalog for machine-readability / integrations
+    # Export public JSON catalogs for machine-readability / integrations
     shutil.copy2(PROJECTS_PATH, DIST_DIR / "projects.json")
+    if ACADEMIC_PATH.exists():
+        shutil.copy2(ACADEMIC_PATH, DIST_DIR / "academic.json")
 
     # GitHub Pages custom domain + disable Jekyll processing
     (DIST_DIR / "CNAME").write_text(f"{profile['person']['domain']}\n", encoding="utf-8")
     (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
-    print(f"Built static site in {DIST_DIR} ({len(projects)} projects, CNAME={profile['person']['domain']}).")
+    print(
+        f"Built static site in {DIST_DIR} "
+        f"({len(projects)} projects, {academic_payload.get('works_count', 0)} works, CNAME={profile['person']['domain']})."
+    )
     return 0
 
 

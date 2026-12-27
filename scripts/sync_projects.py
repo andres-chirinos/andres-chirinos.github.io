@@ -439,7 +439,7 @@ def main() -> int:
                 "language": ext.get("language", "Web"),
                 "topics": ext.get("topics", []),
                 "stars": 0,
-                "pushed_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                "pushed_at": ext.get("updated_at") or datetime.now(timezone.utc).strftime("%Y-%m-%d"),
                 "featured": bool(ext.get("featured", False)),
                 "include_in_cv": bool(ext.get("include_in_cv", False)),
                 "skip_screenshot": bool(ext.get("skip_screenshot", False)),
@@ -449,12 +449,11 @@ def main() -> int:
             }
         )
 
-    # Sort: featured first, then has live_url, then pushed_at desc, then title
+    # Ordenar estrictamente de más reciente a más antiguo (fecha de último push/actualización descendente)
     projects.sort(
         key=lambda p: (
-            0 if p["featured"] else 1,
-            0 if p.get("live_url") else 1,
             -(int(p["pushed_at"].replace("-", "")) if p.get("pushed_at") else 0),
+            0 if p.get("live_url") else 1,
             p["title"].lower(),
         )
     )

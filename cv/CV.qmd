@@ -17,7 +17,7 @@ csl: apa-cv.csl
 validate-yaml: false
 ---
 
-<!-- Archivo generado automáticamente por scripts/build_cv.py desde data/profile.yaml y data/projects.json -->
+<!-- Archivo generado automáticamente por scripts/build_cv.py desde data/profile.yaml, data/projects.json y data/academic.json -->
 
 # Resumen
 
@@ -27,6 +27,11 @@ Estudiante de Ingeniería de Sistemas y Estadística con sólida base en lógica
 \end{tabular}
 
 # Experiencia Laboral
+
+### CAF – Banco de Desarrollo de América Latina y el Caribe \hfill La Paz, Bolivia
+Ingeniero de Datos · Proyecto Data Lake (Ministerio de Economía y Finanzas Públicas) \hfill _Noviembre – Diciembre 2026_
+
+- Ingeniería de datos para la iniciativa Data Lake orientada al Ministerio de Economía y Finanzas Públicas de Bolivia (registro público verificado en ORCID).
 
 ### Lotería Nacional de Beneficencia y Salubridad (LONABOL) \hfill La Paz, Bolivia
 Auxiliar de Sistemas \hfill _Mayo 2026_
@@ -60,7 +65,7 @@ Ingeniería de Sistemas (7.º Semestre) \hfill _Marzo 2023 – En curso_
 - 1.er puesto en la Feria de Sistemas de Información Geográfica 2025 con un sistema de búsqueda y planificación turística basado en datos abiertos (Turisbol Engine), además de un prototipo de blockchain interna para trazabilidad académica.
 
 ### Universidad Mayor de San Andrés (UMSA) \hfill La Paz, Bolivia
-Licenciatura en Estadística (4.º Semestre) \hfill _Marzo 2023 – En curso_
+Licenciatura en Estadística · Mención Ciencia de Datos (4.º Semestre) \hfill _Marzo 2023 – En curso_
 
 - Ingreso libre por mérito académico gracias a desempeño destacado en la Olimpiada Científica Escolar de Informática.
 - Miembro fundador y presidente de la Sociedad Científica de Estudiantes de Estadística (SOCIEST).
@@ -70,6 +75,17 @@ Diploma de Bachiller en Humanidades \hfill _2022_
 
 - Representante en Olimpiadas de Matemática, Química, Física, Informática y Geografía.
 - Presidente de promoción (2021–2022) y percusionista de la Banda Sinfónica ganadora del 1.er puesto nacional (2022).
+
+# Publicaciones y Conjuntos de Datos (ORCID · OpenAlex)
+
+### Elecciones Subnacionales Bolivia 2026 \hfill Dataset
+Kaggle (2026-04-01) \hfill [DOI:10.34740/kaggle/ds/9894748](https://doi.org/10.34740/kaggle/ds/9894748)
+
+### DataMesh Bolivia: Hacia un Ecosistema de Datos Colaborativo y Abierto \hfill Preprint
+Zenodo (2025-09-08) \hfill [DOI:10.5281/zenodo.22986310](https://doi.org/10.5281/zenodo.22986310)
+
+### Peer-to-Peer Boliviano (BOB) Exchange Data \hfill Dataset
+Kaggle (2025-05-14) \hfill [DOI:10.34740/kaggle/dsv/11815200](https://doi.org/10.34740/kaggle/dsv/11815200)
 
 # Habilidades
 
@@ -106,14 +122,17 @@ Instructor y Consejero \hfill _Agosto 2021 – En curso_
 
 # Proyectos Destacados
 
+### Datos Bolivia · Catálogo DataMesh \hfill GitHub
+Catálogo abierto federado de Datos Bolivia sobre ODKN con 25 bundles nativos, portal web estático y librería Python para proveedores bolivianos. \hfill [Sitio](https://www.andreschirinos.com/datos-bo/) · [Repositorio](https://github.com/andres-chirinos/datos-bo)
+
+### SEPREC · Empresas Formales en Bolivia \hfill GitHub
+Recopilación y estructuración abierta de registros estadísticos del SEPREC sobre la base empresarial formal en Bolivia. \hfill [Sitio](https://www.andreschirinos.com/seprec-data/) · [Repositorio](https://github.com/andres-chirinos/seprec-data)
+
 ### Mercado Inmobiliario Bolivia \hfill GitHub
 Base de datos abierta y extractores automatizados de oferta inmobiliaria en Bolivia (alquiler, anticrético y venta) bajo estándar ODKN v0.4. \hfill [Sitio](https://www.andreschirinos.com/inmobiliaria-bo/) · [Repositorio](https://github.com/andres-chirinos/inmobiliaria-bo)
 
 ### Observatorio · Ministerio Público \hfill GitHub
 Explorador analítico e interactivo basado en reportes públicos del Ministerio Público de Bolivia sobre incidencia delictiva y seguridad. \hfill [Sitio](https://www.andreschirinos.com/portales.mp.gob.bo/) · [Repositorio](https://github.com/andres-chirinos/portales.mp.gob.bo)
-
-### Plataformas SOCIEST & ASOCIES \hfill Web
-Plataformas digitales de la Sociedad Científica de Estudiantes de Estadística (UMSA), compartidas con ASOCIES para gestión académica y acceso abierto a recursos. \hfill [Sitio](https://sociest.org/) · [Repositorio](https://github.com/sociest)
 
 ### Sismología de Bolivia y Cuadrante Andino \hfill GitHub
 Catálogo multi-bundle ODKN v0.4 que integra fuentes sismológicas públicas de Bolivia y la región andino-amazónica con contratos Frictionless. \hfill [Sitio](https://www.andreschirinos.com/sismos/) · [Repositorio](https://github.com/andres-chirinos/sismos)
@@ -121,8 +140,8 @@ Catálogo multi-bundle ODKN v0.4 que integra fuentes sismológicas públicas de 
 ### Ciencia Abierta Bolivia \hfill GitHub
 Observatorio ciudadano de producción científica boliviana con explorador estático offline-first (Astro + Observable) y paquete de conocimiento ODKN v0.4. \hfill [Sitio](https://www.andreschirinos.com/ciencia/) · [Repositorio](https://github.com/andres-chirinos/ciencia)
 
-### Datos Bolivia · Catálogo DataMesh \hfill GitHub
-Catálogo abierto federado de Datos Bolivia sobre ODKN con 25 bundles nativos, portal web estático y librería Python para proveedores bolivianos. \hfill [Sitio](https://www.andreschirinos.com/datos-bo/) · [Repositorio](https://github.com/andres-chirinos/datos-bo)
+### OBSCD · E-Dossier de Seguridad Ciudadana \hfill GitHub
+Pipeline ETL reproducible en Python para descargar, des-pivotar y normalizar los boletines estadísticos de seguridad ciudadana (OBSCD). \hfill [Sitio](https://www.andreschirinos.com/obscd/) · [Repositorio](https://github.com/andres-chirinos/obscd)
 
 ### Observatorio de Justicia y Género \hfill GitHub
 Extractor reproducible, datos normalizados y paquete ODKN del Observatorio de Justicia y Género del Órgano Judicial de Bolivia. \hfill [Sitio](https://www.andreschirinos.com/obs-organo-judicial/) · [Repositorio](https://github.com/andres-chirinos/obs-organo-judicial)
@@ -130,35 +149,32 @@ Extractor reproducible, datos normalizados y paquete ODKN del Observatorio de Ju
 ### Observatorio de la Web Boliviana \hfill GitHub
 Consumidor ODKN v0.4 de dominios .bo con DuckDB/Parquet, bóveda WARC/PNG y exportadores reproducibles hacia Kaggle y Hugging Face. \hfill [Sitio](https://www.andreschirinos.com/bolivia-web-observatory/) · [Repositorio](https://github.com/andres-chirinos/bolivia-web-observatory)
 
-### Avisario Hemerográfico · Archivo Asamblea \hfill GitHub
-Índice hemerográfico abierto y visor web para explorar la prensa histórica boliviana (1873–1942) sobre paquete semántico ODKN v0.4. \hfill [Sitio](https://www.andreschirinos.com/archivo-asamblea/) · [Repositorio](https://github.com/andres-chirinos/archivo-asamblea)
-
-### Portal DataMesh · Datos Bolivia \hfill GitHub
-Registro central y portal comunitario de datos abiertos de la red DataMesh Bolivia. \hfill [Sitio](https://datosbolivia.github.io/) · [Repositorio](https://github.com/datosbolivia/datosbolivia.github.io)
-
-### Elecciones Generales Bolivia 2025 \hfill GitHub
-Recopilación abierta, seguimiento y recursos de datos ciudadanos para las Elecciones Generales de Bolivia 2025. \hfill [Sitio](https://datosbolivia.github.io/elecciones2025/) · [Repositorio](https://github.com/datosbolivia/elecciones2025)
-
-### Turisbol Engine · GIS Turístico La Paz \hfill GitHub
-Sistema de información geográfica, búsqueda y planificación turística para La Paz basado en Wikidata. 1.er puesto en la Feria de SIG 2025 (UDABOL). \hfill [Sitio](https://www.andreschirinos.com/turisbol-engine/) · [Repositorio](https://github.com/andres-chirinos/turisbol-engine)
-
-### Competitive Programming (~400 soluciones) \hfill GitHub
-Colección curada de alrededor de 400 soluciones documentadas a problemas algorítmicos y de competencias ICPC. \hfill [Sitio](https://clubalgoritmos.github.io/CompetitiveProgramming/) · [Repositorio](https://github.com/clubalgoritmos/CompetitiveProgramming)
-
-### El Cuaderno de Andrés \hfill GitHub
-Bóveda digital y jardín de conocimiento con apuntes de estadística, ingeniería de sistemas, sistemas distribuidos y notas de investigación. \hfill [Sitio](https://cuaderno.andreschirinos.com/) · [Repositorio](https://github.com/andres-chirinos/cuaderno)
-
-### Wiki de Conocimiento · SOCIEST \hfill GitHub
-Repositorio colaborativo basado en Obsidian y Quartz con guías y apuntes abiertos de Estadística y Ciencia de Datos. \hfill [Sitio](http://conocimiento.sociest.org/) · [Repositorio](https://github.com/sociest/conocimiento)
-
 ### ckanext-duckdb-datastore \hfill GitHub
 Motor analítico DuckDB independiente para CKAN 2.11+ sobre Parquet/CSV en S3 con políticas de seguridad RLS/CLS mediante Open Policy Agent. \hfill [Repositorio](https://github.com/andres-chirinos/ckanext-duckdb-datastore)
 
 ### ckanext-odkn (Extensión CKAN 2.11) \hfill GitHub
 Extensión de CKAN 2.11 que implementa contratos de datos ODKN, enrutamiento multi-estándar (DCAT, Scheming, Datastore) y validación integrada. \hfill [Repositorio](https://github.com/andres-chirinos/ckanext-odkn)
 
-### Peer-to-Peer Boliviano (BOB) Exchange Data \hfill Kaggle
-Conjunto de datos abierto en Kaggle sobre transacciones y cotizaciones P2P de criptomonedas frente al boliviano (BOB), actualizado con pipelines ETL automatizados. \hfill [Sitio](https://www.kaggle.com/dsv/12315521) · [Repositorio](https://github.com/andres-chirinos/p2p-bob-exchange)
+### Normas Bolivia · Gaceta Estructurada \hfill GitHub
+Compendio estructurado de normativa legal vigente de Bolivia, preparado para consulta abierta y procesamiento de lenguaje natural (NLP). \hfill [Sitio](https://datosbolivia.github.io/normas-bolivia/) · [Repositorio](https://github.com/datosbolivia/normas-bolivia)
+
+### Avisario Hemerográfico · Archivo Asamblea \hfill GitHub
+Índice hemerográfico abierto y visor web para explorar la prensa histórica boliviana (1873–1942) sobre paquete semántico ODKN v0.4. \hfill [Sitio](https://www.andreschirinos.com/archivo-asamblea/) · [Repositorio](https://github.com/andres-chirinos/archivo-asamblea)
+
+### BCB · Series del Banco Central de Bolivia \hfill GitHub
+Paquete de datos abiertos ODKN v0.4 con series macroeconómicas y familias documentales del Banco Central de Bolivia. \hfill [Repositorio](https://github.com/andres-chirinos/bcb-data)
+
+### Datos Abiertos La Paz (ETL → Kaggle) \hfill GitHub
+Pipelines reproducibles en Python para ingesta, limpieza y publicación del Anuario Estadístico Municipal de La Paz en Kaggle. \hfill [Repositorio](https://github.com/andres-chirinos/datos-abiertos-lapaz)
+
+### INE Bolivia · Catálogo ANDA y Series \hfill GitHub
+Bundle ODKN que indexa el catálogo ANDA del INE (121 estudios DDI y 42.000+ variables) y normaliza 15 familias estadísticas oficiales. \hfill [Repositorio](https://github.com/andres-chirinos/ine-data)
+
+### DataMesh SDK (OKF / ODKF) \hfill GitHub
+SDK descentralizado en arquitectura hexagonal para el Formato de Conocimiento Abierto Federado (OKF / ODKF). \hfill [Sitio](https://datosbolivia.github.io/datamesh/) · [Repositorio](https://github.com/datosbolivia/datamesh)
+
+### Portal DataMesh · Datos Bolivia \hfill GitHub
+Registro central y portal comunitario de datos abiertos de la red DataMesh Bolivia. \hfill [Sitio](https://datosbolivia.github.io/) · [Repositorio](https://github.com/datosbolivia/datosbolivia.github.io)
 
 # Logros y Reconocimientos
 
