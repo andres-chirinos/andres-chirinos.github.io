@@ -1059,6 +1059,294 @@
     flex-shrink: 0;
   }
 
+  /* Activity Dashboard & GitHub Heatmap */
+  .stats-kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+    gap: 1rem;
+    margin-block-end: 1.4rem;
+  }
+
+  .kpi-card {
+    padding: 1.15rem 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .kpi-num {
+    font-family: var(--font-display);
+    font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+
+  .kpi-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--ink-secondary);
+  }
+
+  .kpi-sub {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+  }
+
+  .heatmap-card {
+    padding: 1.3rem 1.4rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    margin-block-end: 1.4rem;
+  }
+
+  .heatmap-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1.25rem;
+    margin-block-end: 1rem;
+  }
+
+  .heatmap-readout {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--accent);
+    min-height: 1.2em;
+  }
+
+  .heatmap-scroll {
+    overflow-x: auto;
+    padding-block-end: 0.35rem;
+  }
+
+  .heatmap-frame {
+    display: inline-grid;
+    grid-template-columns: 2.1rem auto;
+    gap: 0.45rem;
+    align-items: start;
+    min-width: max-content;
+  }
+
+  .hm-weekdays {
+    display: grid;
+    grid-template-rows: repeat(7, 13px);
+    gap: 3px;
+    padding-block-start: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    color: var(--ink-muted);
+    line-height: 13px;
+  }
+
+  .hm-months {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 16px;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    color: var(--ink-muted);
+    margin-block-end: 0.3rem;
+    height: 1rem;
+  }
+
+  .hm-grid {
+    display: grid;
+    grid-template-rows: repeat(7, 13px);
+    grid-auto-flow: column;
+    grid-auto-columns: 13px;
+    gap: 3px;
+  }
+
+  .hm-cell {
+    width: 13px;
+    height: 13px;
+    border-radius: 3px;
+    border: 1px solid light-dark(rgba(20, 26, 33, 0.06), rgba(255, 255, 255, 0.05));
+    padding: 0;
+    cursor: default;
+    transition: transform 120ms var(--ease);
+  }
+
+  .hm-cell:hover,
+  .hm-cell:focus-visible {
+    transform: scale(1.22);
+    outline: 1.5px solid var(--ink);
+    outline-offset: 1px;
+    z-index: 2;
+  }
+
+  .hm-cell[data-level="0"] { background: light-dark(#ece9e2, #1c242e); }
+  .hm-cell[data-level="1"] { background: light-dark(#b7d7df, #1b4350); }
+  .hm-cell[data-level="2"] { background: light-dark(#6fa9ba, #26677a); }
+  .hm-cell[data-level="3"] { background: light-dark(#2e7588, #3d92aa); }
+  .hm-cell[data-level="4"] { background: light-dark(#144655, #73c7df); }
+
+  .heatmap-legend {
+    margin-block-start: 0.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+  }
+
+  .legend-scale {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .legend-swatch {
+    width: 11px;
+    height: 11px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+
+  .dashboard-panels {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  @media (min-width: 820px) {
+    .dashboard-panels {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .dash-panel {
+    padding: 1.25rem 1.35rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+  }
+
+  .dash-panel h3 {
+    font-size: 1.05rem;
+    margin-block-end: 1rem;
+  }
+
+  .monthly-bars {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 0.4rem;
+    align-items: end;
+    height: 145px;
+    padding-block-start: 1.2rem;
+  }
+
+  .m-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    height: 100%;
+    justify-content: flex-end;
+  }
+
+  .m-val {
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    color: var(--ink-muted);
+  }
+
+  .m-bar-track {
+    width: 100%;
+    max-width: 24px;
+    flex: 1 1 auto;
+    display: flex;
+    align-items: flex-end;
+    background: var(--bg-subtle);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .m-bar-fill {
+    width: 100%;
+    background: var(--accent);
+    border-radius: 4px 4px 0 0;
+    min-height: 4px;
+  }
+
+  .m-lbl {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    color: var(--ink-secondary);
+  }
+
+  .prop-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.72rem;
+  }
+
+  .prop-row-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.84rem;
+    margin-block-end: 0.24rem;
+  }
+
+  .prop-track {
+    height: 7px;
+    border-radius: 999px;
+    background: var(--bg-subtle);
+    overflow: hidden;
+  }
+
+  .prop-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+
+  .lang-stack {
+    margin-block-start: 1.1rem;
+    padding-block-start: 0.9rem;
+    border-block-start: 1px solid var(--border);
+  }
+
+  .lang-bar {
+    display: flex;
+    height: 9px;
+    border-radius: 999px;
+    overflow: hidden;
+    gap: 2px;
+    margin-block: 0.5rem 0.65rem;
+  }
+
+  .lang-legend {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.85rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--ink-secondary);
+  }
+
+  .lang-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-inline-end: 0.32rem;
+  }
+
   /* Footer */
   .site-footer {
     padding-block: 2.6rem 3.2rem;
@@ -1095,7 +1383,7 @@
     gap: 0.5rem 1.5rem;
   }
 
-  /* Printable CV Page */
+  /* Classic Harvard Resume / CV Page */
   .cv-toolbar {
     background: var(--bg-subtle);
     border-block-end: 1px solid var(--border);
@@ -1110,121 +1398,151 @@
     gap: 0.75rem;
   }
 
-  .cv-sheet {
-    width: min(100% - 2rem, 860px);
-    margin: 2rem auto 3.5rem;
-    padding: clamp(1.6rem, 4vw, 3.1rem);
+  .cv-lang-group {
+    display: inline-flex;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    box-shadow: var(--shadow-sm);
   }
 
-  .cv-header {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: start;
-    gap: 1.25rem;
-    padding-block-end: 1.35rem;
-    border-block-end: 2px solid var(--ink);
+  .cv-lang-btn {
+    padding: 0.42rem 0.78rem;
+    border: none;
+    background: transparent;
+    color: var(--ink-secondary);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
   }
 
-  @media (max-width: 560px) {
-    .cv-header {
-      grid-template-columns: 1fr;
-    }
+  .cv-lang-btn[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--accent-ink);
   }
 
-  .cv-header h1 {
-    font-size: clamp(1.75rem, 3vw, 2.3rem);
+  .harvard-sheet {
+    width: min(100% - 2rem, 816px);
+    margin: 2rem auto 3.5rem;
+    padding: clamp(1.8rem, 5vw, 3.2rem) clamp(1.6rem, 5vw, 3.4rem);
+    background: #ffffff;
+    color: #111111;
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-md);
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    font-size: 11pt;
+    line-height: 1.38;
   }
 
-  .cv-contact-row {
-    margin-block-start: 0.55rem;
+  .harvard-sheet a {
+    color: #111111;
+    text-decoration: none;
+  }
+
+  .harvard-sheet a:hover {
+    text-decoration: underline;
+    color: #111111;
+  }
+
+  .harvard-header {
+    text-align: center;
+    padding-block-end: 0.55rem;
+    border-block-end: 1.25px solid #111111;
+  }
+
+  .harvard-header h1 {
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #111111;
+    line-height: 1.15;
+  }
+
+  .harvard-contact {
+    margin-block-start: 0.35rem;
+    font-size: 0.94rem;
+    color: #222222;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.35rem 1rem;
-    font-size: 0.86rem;
-    color: var(--ink-secondary);
+    justify-content: center;
+    gap: 0.15rem 0.55rem;
   }
 
-  .cv-avatar {
-    width: 84px;
-    height: 84px;
-    border-radius: 10px;
-    object-fit: cover;
-    border: 1px solid var(--border);
-    background: var(--bg-subtle);
+  .harvard-section {
+    margin-block-start: 1.05rem;
   }
 
-  .cv-section {
-    margin-block-start: 1.65rem;
-  }
-
-  .cv-section h2 {
-    font-family: var(--font-sans);
-    font-size: 0.85rem;
+  .harvard-section h2 {
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    font-size: 1.02rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-    padding-block-end: 0.35rem;
-    border-block-end: 1px solid var(--border-strong);
-    margin-block-end: 0.9rem;
+    letter-spacing: 0.06em;
+    color: #111111;
+    padding-block-end: 0.15rem;
+    border-block-end: 1px solid #111111;
+    margin-block-end: 0.55rem;
   }
 
-  .cv-entry {
-    margin-block-end: 1rem;
+  .harvard-entry {
+    margin-block-end: 0.72rem;
   }
 
-  .cv-entry-head {
+  .harvard-entry:last-child {
+    margin-block-end: 0;
+  }
+
+  .harvard-row {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-between;
-    gap: 0.25rem 1rem;
+    align-items: baseline;
+    gap: 0.75rem;
   }
 
-  .cv-entry-title {
+  .harvard-row-main {
     font-weight: 700;
-    color: var(--ink);
+    color: #111111;
   }
 
-  .cv-entry-date {
-    font-family: var(--font-mono);
-    font-size: 0.8rem;
-    color: var(--ink-muted);
-  }
-
-  .cv-entry-sub {
-    font-size: 0.9rem;
-    color: var(--ink-secondary);
+  .harvard-row-sub {
     font-style: italic;
+    color: #222222;
   }
 
-  .cv-entry ul {
-    margin-block-start: 0.35rem;
-    padding-inline-start: 1.15rem;
-    font-size: 0.9rem;
-    color: var(--ink-secondary);
+  .harvard-row-right {
+    text-align: right;
+    white-space: nowrap;
+    font-size: 0.96rem;
+    color: #222222;
   }
 
-  .cv-projects-list {
+  .harvard-bullets {
+    margin-block-start: 0.22rem;
+    padding-inline-start: 1.25rem;
+    color: #1a1a1a;
+  }
+
+  .harvard-bullets li {
+    margin-block-end: 0.14rem;
+  }
+
+  .harvard-compact-list {
     list-style: none;
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
-    gap: 0.65rem 1.4rem;
-    font-size: 0.88rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.22rem;
   }
 
-  .cv-privacy-note {
-    margin-block-start: 1.8rem;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius-sm);
-    background: var(--bg-subtle);
-    border: 1px solid var(--border);
-    font-size: 0.82rem;
-    color: var(--ink-muted);
+  .harvard-note {
+    margin-block-start: 1.15rem;
+    padding-block-start: 0.65rem;
+    border-block-start: 1px solid #d4d4d4;
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    color: #555555;
   }
 }
 
@@ -1242,6 +1560,11 @@
   }
 }
 
+@page {
+  size: letter;
+  margin: 0.55in 0.65in;
+}
+
 @media print {
   :root {
     color-scheme: light !important;
@@ -1249,30 +1572,25 @@
 
   body {
     background: #ffffff !important;
-    color: #111111 !important;
-    font-size: 10.5pt;
-    line-height: 1.45;
+    color: #000000 !important;
   }
 
   .no-print {
     display: none !important;
   }
 
-  .cv-sheet {
+  .harvard-sheet {
     width: 100% !important;
+    max-width: none !important;
     margin: 0 !important;
     padding: 0 !important;
     border: none !important;
     box-shadow: none !important;
-    background: #ffffff !important;
+    font-size: 10.5pt;
+    line-height: 1.32;
   }
 
-  a {
-    color: #111111 !important;
-    text-decoration: none !important;
-  }
-
-  .cv-section, .cv-entry {
+  .harvard-section, .harvard-entry {
     break-inside: avoid;
   }
 }

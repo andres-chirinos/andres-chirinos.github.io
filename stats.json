@@ -1,0 +1,3033 @@
+{
+  "synced_at": "2026-12-27T00:56:29Z",
+  "synced_date": "2026-12-27",
+  "github": {
+    "total_contributions": 1450,
+    "total_commits": 841,
+    "total_prs": 73,
+    "total_issues": 0,
+    "repos_created_year": 43,
+    "original_public_repos": 57,
+    "followers": 17,
+    "stars": 3,
+    "active_days": 178,
+    "active_weeks": 48,
+    "total_weeks": 53,
+    "longest_streak_days": 13,
+    "busiest_day": {
+      "date": "2026-10-04",
+      "label": "4 oct 2026",
+      "count": 90,
+      "level": 4,
+      "weekday": 0
+    }
+  },
+  "heatmap": {
+    "month_labels": [
+      {
+        "week_index": 0,
+        "label": "Dic"
+      },
+      {
+        "week_index": 5,
+        "label": "Feb"
+      },
+      {
+        "week_index": 9,
+        "label": "Mar"
+      },
+      {
+        "week_index": 14,
+        "label": "Abr"
+      },
+      {
+        "week_index": 18,
+        "label": "May"
+      },
+      {
+        "week_index": 23,
+        "label": "Jun"
+      },
+      {
+        "week_index": 27,
+        "label": "Jul"
+      },
+      {
+        "week_index": 31,
+        "label": "Ago"
+      },
+      {
+        "week_index": 36,
+        "label": "Sep"
+      },
+      {
+        "week_index": 40,
+        "label": "Oct"
+      },
+      {
+        "week_index": 44,
+        "label": "Nov"
+      },
+      {
+        "week_index": 49,
+        "label": "Dic"
+      }
+    ],
+    "weeks": [
+      {
+        "first_day": "2025-12-28",
+        "days": [
+          {
+            "date": "2025-12-28",
+            "label": "28 dic 2025",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2025-12-29",
+            "label": "29 dic 2025",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2025-12-30",
+            "label": "30 dic 2025",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2025-12-31",
+            "label": "31 dic 2025",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-01-01",
+            "label": "1 ene 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-01-02",
+            "label": "2 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-01-03",
+            "label": "3 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-01-04",
+        "days": [
+          {
+            "date": "2026-01-04",
+            "label": "4 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-01-05",
+            "label": "5 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-01-06",
+            "label": "6 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-01-07",
+            "label": "7 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-01-08",
+            "label": "8 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-01-09",
+            "label": "9 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-01-10",
+            "label": "10 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-01-11",
+        "days": [
+          {
+            "date": "2026-01-11",
+            "label": "11 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-01-12",
+            "label": "12 ene 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-01-13",
+            "label": "13 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-01-14",
+            "label": "14 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-01-15",
+            "label": "15 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-01-16",
+            "label": "16 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-01-17",
+            "label": "17 ene 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-01-18",
+        "days": [
+          {
+            "date": "2026-01-18",
+            "label": "18 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-01-19",
+            "label": "19 ene 2026",
+            "count": 8,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-01-20",
+            "label": "20 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-01-21",
+            "label": "21 ene 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-01-22",
+            "label": "22 ene 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-01-23",
+            "label": "23 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-01-24",
+            "label": "24 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-01-25",
+        "days": [
+          {
+            "date": "2026-01-25",
+            "label": "25 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-01-26",
+            "label": "26 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-01-27",
+            "label": "27 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-01-28",
+            "label": "28 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-01-29",
+            "label": "29 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-01-30",
+            "label": "30 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-01-31",
+            "label": "31 ene 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-02-01",
+        "days": [
+          {
+            "date": "2026-02-01",
+            "label": "1 feb 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-02-02",
+            "label": "2 feb 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-02-03",
+            "label": "3 feb 2026",
+            "count": 11,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-02-04",
+            "label": "4 feb 2026",
+            "count": 11,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-02-05",
+            "label": "5 feb 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-02-06",
+            "label": "6 feb 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-02-07",
+            "label": "7 feb 2026",
+            "count": 12,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-02-08",
+        "days": [
+          {
+            "date": "2026-02-08",
+            "label": "8 feb 2026",
+            "count": 15,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-02-09",
+            "label": "9 feb 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-02-10",
+            "label": "10 feb 2026",
+            "count": 12,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-02-11",
+            "label": "11 feb 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-02-12",
+            "label": "12 feb 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-02-13",
+            "label": "13 feb 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-02-14",
+            "label": "14 feb 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-02-15",
+        "days": [
+          {
+            "date": "2026-02-15",
+            "label": "15 feb 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-02-16",
+            "label": "16 feb 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-02-17",
+            "label": "17 feb 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-02-18",
+            "label": "18 feb 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-02-19",
+            "label": "19 feb 2026",
+            "count": 9,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-02-20",
+            "label": "20 feb 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-02-21",
+            "label": "21 feb 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-02-22",
+        "days": [
+          {
+            "date": "2026-02-22",
+            "label": "22 feb 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-02-23",
+            "label": "23 feb 2026",
+            "count": 11,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-02-24",
+            "label": "24 feb 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-02-25",
+            "label": "25 feb 2026",
+            "count": 15,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-02-26",
+            "label": "26 feb 2026",
+            "count": 14,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-02-27",
+            "label": "27 feb 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-02-28",
+            "label": "28 feb 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-03-01",
+        "days": [
+          {
+            "date": "2026-03-01",
+            "label": "1 mar 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-03-02",
+            "label": "2 mar 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-03-03",
+            "label": "3 mar 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-03-04",
+            "label": "4 mar 2026",
+            "count": 17,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-03-05",
+            "label": "5 mar 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-03-06",
+            "label": "6 mar 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-03-07",
+            "label": "7 mar 2026",
+            "count": 10,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-03-08",
+        "days": [
+          {
+            "date": "2026-03-08",
+            "label": "8 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-03-09",
+            "label": "9 mar 2026",
+            "count": 8,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-03-10",
+            "label": "10 mar 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-03-11",
+            "label": "11 mar 2026",
+            "count": 14,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-03-12",
+            "label": "12 mar 2026",
+            "count": 19,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-03-13",
+            "label": "13 mar 2026",
+            "count": 20,
+            "level": 2,
+            "weekday": 5
+          },
+          {
+            "date": "2026-03-14",
+            "label": "14 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-03-15",
+        "days": [
+          {
+            "date": "2026-03-15",
+            "label": "15 mar 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-03-16",
+            "label": "16 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-03-17",
+            "label": "17 mar 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-03-18",
+            "label": "18 mar 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-03-19",
+            "label": "19 mar 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-03-20",
+            "label": "20 mar 2026",
+            "count": 15,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-03-21",
+            "label": "21 mar 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-03-22",
+        "days": [
+          {
+            "date": "2026-03-22",
+            "label": "22 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-03-23",
+            "label": "23 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-03-24",
+            "label": "24 mar 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-03-25",
+            "label": "25 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-03-26",
+            "label": "26 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-03-27",
+            "label": "27 mar 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-03-28",
+            "label": "28 mar 2026",
+            "count": 9,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-03-29",
+        "days": [
+          {
+            "date": "2026-03-29",
+            "label": "29 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-03-30",
+            "label": "30 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-03-31",
+            "label": "31 mar 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-04-01",
+            "label": "1 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-04-02",
+            "label": "2 abr 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-04-03",
+            "label": "3 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-04-04",
+            "label": "4 abr 2026",
+            "count": 12,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-04-05",
+        "days": [
+          {
+            "date": "2026-04-05",
+            "label": "5 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-04-06",
+            "label": "6 abr 2026",
+            "count": 14,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-04-07",
+            "label": "7 abr 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-04-08",
+            "label": "8 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-04-09",
+            "label": "9 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-04-10",
+            "label": "10 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-04-11",
+            "label": "11 abr 2026",
+            "count": 23,
+            "level": 2,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-04-12",
+        "days": [
+          {
+            "date": "2026-04-12",
+            "label": "12 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-04-13",
+            "label": "13 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-04-14",
+            "label": "14 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-04-15",
+            "label": "15 abr 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-04-16",
+            "label": "16 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-04-17",
+            "label": "17 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-04-18",
+            "label": "18 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-04-19",
+        "days": [
+          {
+            "date": "2026-04-19",
+            "label": "19 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-04-20",
+            "label": "20 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-04-21",
+            "label": "21 abr 2026",
+            "count": 6,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-04-22",
+            "label": "22 abr 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-04-23",
+            "label": "23 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-04-24",
+            "label": "24 abr 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-04-25",
+            "label": "25 abr 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-04-26",
+        "days": [
+          {
+            "date": "2026-04-26",
+            "label": "26 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-04-27",
+            "label": "27 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-04-28",
+            "label": "28 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-04-29",
+            "label": "29 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-04-30",
+            "label": "30 abr 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-05-01",
+            "label": "1 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-05-02",
+            "label": "2 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-05-03",
+        "days": [
+          {
+            "date": "2026-05-03",
+            "label": "3 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-05-04",
+            "label": "4 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-05-05",
+            "label": "5 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-05-06",
+            "label": "6 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-05-07",
+            "label": "7 may 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-05-08",
+            "label": "8 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-05-09",
+            "label": "9 may 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-05-10",
+        "days": [
+          {
+            "date": "2026-05-10",
+            "label": "10 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-05-11",
+            "label": "11 may 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-05-12",
+            "label": "12 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-05-13",
+            "label": "13 may 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-05-14",
+            "label": "14 may 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-05-15",
+            "label": "15 may 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-05-16",
+            "label": "16 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-05-17",
+        "days": [
+          {
+            "date": "2026-05-17",
+            "label": "17 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-05-18",
+            "label": "18 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-05-19",
+            "label": "19 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-05-20",
+            "label": "20 may 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-05-21",
+            "label": "21 may 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-05-22",
+            "label": "22 may 2026",
+            "count": 14,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-05-23",
+            "label": "23 may 2026",
+            "count": 8,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-05-24",
+        "days": [
+          {
+            "date": "2026-05-24",
+            "label": "24 may 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-05-25",
+            "label": "25 may 2026",
+            "count": 14,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-05-26",
+            "label": "26 may 2026",
+            "count": 8,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-05-27",
+            "label": "27 may 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-05-28",
+            "label": "28 may 2026",
+            "count": 9,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-05-29",
+            "label": "29 may 2026",
+            "count": 29,
+            "level": 2,
+            "weekday": 5
+          },
+          {
+            "date": "2026-05-30",
+            "label": "30 may 2026",
+            "count": 10,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-05-31",
+        "days": [
+          {
+            "date": "2026-05-31",
+            "label": "31 may 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-06-01",
+            "label": "1 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-06-02",
+            "label": "2 jun 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-06-03",
+            "label": "3 jun 2026",
+            "count": 33,
+            "level": 2,
+            "weekday": 3
+          },
+          {
+            "date": "2026-06-04",
+            "label": "4 jun 2026",
+            "count": 13,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-06-05",
+            "label": "5 jun 2026",
+            "count": 12,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-06-06",
+            "label": "6 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-06-07",
+        "days": [
+          {
+            "date": "2026-06-07",
+            "label": "7 jun 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-06-08",
+            "label": "8 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-06-09",
+            "label": "9 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-06-10",
+            "label": "10 jun 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-06-11",
+            "label": "11 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-06-12",
+            "label": "12 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-06-13",
+            "label": "13 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-06-14",
+        "days": [
+          {
+            "date": "2026-06-14",
+            "label": "14 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-06-15",
+            "label": "15 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-06-16",
+            "label": "16 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-06-17",
+            "label": "17 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-06-18",
+            "label": "18 jun 2026",
+            "count": 6,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-06-19",
+            "label": "19 jun 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-06-20",
+            "label": "20 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-06-21",
+        "days": [
+          {
+            "date": "2026-06-21",
+            "label": "21 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-06-22",
+            "label": "22 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-06-23",
+            "label": "23 jun 2026",
+            "count": 9,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-06-24",
+            "label": "24 jun 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-06-25",
+            "label": "25 jun 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-06-26",
+            "label": "26 jun 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-06-27",
+            "label": "27 jun 2026",
+            "count": 15,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-06-28",
+        "days": [
+          {
+            "date": "2026-06-28",
+            "label": "28 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-06-29",
+            "label": "29 jun 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-06-30",
+            "label": "30 jun 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-07-01",
+            "label": "1 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-07-02",
+            "label": "2 jul 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-07-03",
+            "label": "3 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-07-04",
+            "label": "4 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-07-05",
+        "days": [
+          {
+            "date": "2026-07-05",
+            "label": "5 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-07-06",
+            "label": "6 jul 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-07-07",
+            "label": "7 jul 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-07-08",
+            "label": "8 jul 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-07-09",
+            "label": "9 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-07-10",
+            "label": "10 jul 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-07-11",
+            "label": "11 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-07-12",
+        "days": [
+          {
+            "date": "2026-07-12",
+            "label": "12 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-07-13",
+            "label": "13 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-07-14",
+            "label": "14 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-07-15",
+            "label": "15 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-07-16",
+            "label": "16 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-07-17",
+            "label": "17 jul 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-07-18",
+            "label": "18 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-07-19",
+        "days": [
+          {
+            "date": "2026-07-19",
+            "label": "19 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-07-20",
+            "label": "20 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-07-21",
+            "label": "21 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-07-22",
+            "label": "22 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-07-23",
+            "label": "23 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-07-24",
+            "label": "24 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-07-25",
+            "label": "25 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-07-26",
+        "days": [
+          {
+            "date": "2026-07-26",
+            "label": "26 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-07-27",
+            "label": "27 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-07-28",
+            "label": "28 jul 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-07-29",
+            "label": "29 jul 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-07-30",
+            "label": "30 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-07-31",
+            "label": "31 jul 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-08-01",
+            "label": "1 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-08-02",
+        "days": [
+          {
+            "date": "2026-08-02",
+            "label": "2 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-08-03",
+            "label": "3 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-08-04",
+            "label": "4 ago 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-08-05",
+            "label": "5 ago 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-08-06",
+            "label": "6 ago 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-08-07",
+            "label": "7 ago 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-08-08",
+            "label": "8 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-08-09",
+        "days": [
+          {
+            "date": "2026-08-09",
+            "label": "9 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-08-10",
+            "label": "10 ago 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-08-11",
+            "label": "11 ago 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-08-12",
+            "label": "12 ago 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-08-13",
+            "label": "13 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-08-14",
+            "label": "14 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-08-15",
+            "label": "15 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-08-16",
+        "days": [
+          {
+            "date": "2026-08-16",
+            "label": "16 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-08-17",
+            "label": "17 ago 2026",
+            "count": 8,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-08-18",
+            "label": "18 ago 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-08-19",
+            "label": "19 ago 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-08-20",
+            "label": "20 ago 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-08-21",
+            "label": "21 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-08-22",
+            "label": "22 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-08-23",
+        "days": [
+          {
+            "date": "2026-08-23",
+            "label": "23 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-08-24",
+            "label": "24 ago 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-08-25",
+            "label": "25 ago 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-08-26",
+            "label": "26 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-08-27",
+            "label": "27 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-08-28",
+            "label": "28 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-08-29",
+            "label": "29 ago 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-08-30",
+        "days": [
+          {
+            "date": "2026-08-30",
+            "label": "30 ago 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-08-31",
+            "label": "31 ago 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-09-01",
+            "label": "1 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-09-02",
+            "label": "2 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-09-03",
+            "label": "3 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-09-04",
+            "label": "4 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-09-05",
+            "label": "5 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-09-06",
+        "days": [
+          {
+            "date": "2026-09-06",
+            "label": "6 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-09-07",
+            "label": "7 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-09-08",
+            "label": "8 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-09-09",
+            "label": "9 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-09-10",
+            "label": "10 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-09-11",
+            "label": "11 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-09-12",
+            "label": "12 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-09-13",
+        "days": [
+          {
+            "date": "2026-09-13",
+            "label": "13 sep 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-09-14",
+            "label": "14 sep 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-09-15",
+            "label": "15 sep 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-09-16",
+            "label": "16 sep 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-09-17",
+            "label": "17 sep 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-09-18",
+            "label": "18 sep 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-09-19",
+            "label": "19 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-09-20",
+        "days": [
+          {
+            "date": "2026-09-20",
+            "label": "20 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-09-21",
+            "label": "21 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-09-22",
+            "label": "22 sep 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-09-23",
+            "label": "23 sep 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-09-24",
+            "label": "24 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-09-25",
+            "label": "25 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-09-26",
+            "label": "26 sep 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-09-27",
+        "days": [
+          {
+            "date": "2026-09-27",
+            "label": "27 sep 2026",
+            "count": 4,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-09-28",
+            "label": "28 sep 2026",
+            "count": 40,
+            "level": 3,
+            "weekday": 1
+          },
+          {
+            "date": "2026-09-29",
+            "label": "29 sep 2026",
+            "count": 31,
+            "level": 2,
+            "weekday": 2
+          },
+          {
+            "date": "2026-09-30",
+            "label": "30 sep 2026",
+            "count": 13,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-10-01",
+            "label": "1 oct 2026",
+            "count": 10,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-10-02",
+            "label": "2 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-10-03",
+            "label": "3 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-10-04",
+        "days": [
+          {
+            "date": "2026-10-04",
+            "label": "4 oct 2026",
+            "count": 90,
+            "level": 4,
+            "weekday": 0
+          },
+          {
+            "date": "2026-10-05",
+            "label": "5 oct 2026",
+            "count": 14,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-10-06",
+            "label": "6 oct 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-10-07",
+            "label": "7 oct 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-10-08",
+            "label": "8 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-10-09",
+            "label": "9 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-10-10",
+            "label": "10 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-10-11",
+        "days": [
+          {
+            "date": "2026-10-11",
+            "label": "11 oct 2026",
+            "count": 14,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-10-12",
+            "label": "12 oct 2026",
+            "count": 8,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-10-13",
+            "label": "13 oct 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-10-14",
+            "label": "14 oct 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-10-15",
+            "label": "15 oct 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-10-16",
+            "label": "16 oct 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-10-17",
+            "label": "17 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-10-18",
+        "days": [
+          {
+            "date": "2026-10-18",
+            "label": "18 oct 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-10-19",
+            "label": "19 oct 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-10-20",
+            "label": "20 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-10-21",
+            "label": "21 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-10-22",
+            "label": "22 oct 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-10-23",
+            "label": "23 oct 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-10-24",
+            "label": "24 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-10-25",
+        "days": [
+          {
+            "date": "2026-10-25",
+            "label": "25 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-10-26",
+            "label": "26 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-10-27",
+            "label": "27 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-10-28",
+            "label": "28 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-10-29",
+            "label": "29 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-10-30",
+            "label": "30 oct 2026",
+            "count": 10,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-10-31",
+            "label": "31 oct 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-11-01",
+        "days": [
+          {
+            "date": "2026-11-01",
+            "label": "1 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-11-02",
+            "label": "2 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-11-03",
+            "label": "3 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-11-04",
+            "label": "4 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-11-05",
+            "label": "5 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-11-06",
+            "label": "6 nov 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-11-07",
+            "label": "7 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-11-08",
+        "days": [
+          {
+            "date": "2026-11-08",
+            "label": "8 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-11-09",
+            "label": "9 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
+          },
+          {
+            "date": "2026-11-10",
+            "label": "10 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-11-11",
+            "label": "11 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-11-12",
+            "label": "12 nov 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-11-13",
+            "label": "13 nov 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-11-14",
+            "label": "14 nov 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-11-15",
+        "days": [
+          {
+            "date": "2026-11-15",
+            "label": "15 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          },
+          {
+            "date": "2026-11-16",
+            "label": "16 nov 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-11-17",
+            "label": "17 nov 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-11-18",
+            "label": "18 nov 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-11-19",
+            "label": "19 nov 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-11-20",
+            "label": "20 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-11-21",
+            "label": "21 nov 2026",
+            "count": 13,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-11-22",
+        "days": [
+          {
+            "date": "2026-11-22",
+            "label": "22 nov 2026",
+            "count": 10,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-11-23",
+            "label": "23 nov 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-11-24",
+            "label": "24 nov 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 2
+          },
+          {
+            "date": "2026-11-25",
+            "label": "25 nov 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-11-26",
+            "label": "26 nov 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-11-27",
+            "label": "27 nov 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 5
+          },
+          {
+            "date": "2026-11-28",
+            "label": "28 nov 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-11-29",
+        "days": [
+          {
+            "date": "2026-11-29",
+            "label": "29 nov 2026",
+            "count": 21,
+            "level": 2,
+            "weekday": 0
+          },
+          {
+            "date": "2026-11-30",
+            "label": "30 nov 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-12-01",
+            "label": "1 dic 2026",
+            "count": 1,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-12-02",
+            "label": "2 dic 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 3
+          },
+          {
+            "date": "2026-12-03",
+            "label": "3 dic 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-12-04",
+            "label": "4 dic 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-12-05",
+            "label": "5 dic 2026",
+            "count": 2,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-12-06",
+        "days": [
+          {
+            "date": "2026-12-06",
+            "label": "6 dic 2026",
+            "count": 7,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-12-07",
+            "label": "7 dic 2026",
+            "count": 15,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-12-08",
+            "label": "8 dic 2026",
+            "count": 21,
+            "level": 2,
+            "weekday": 2
+          },
+          {
+            "date": "2026-12-09",
+            "label": "9 dic 2026",
+            "count": 20,
+            "level": 2,
+            "weekday": 3
+          },
+          {
+            "date": "2026-12-10",
+            "label": "10 dic 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 4
+          },
+          {
+            "date": "2026-12-11",
+            "label": "11 dic 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-12-12",
+            "label": "12 dic 2026",
+            "count": 12,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-12-13",
+        "days": [
+          {
+            "date": "2026-12-13",
+            "label": "13 dic 2026",
+            "count": 69,
+            "level": 4,
+            "weekday": 0
+          },
+          {
+            "date": "2026-12-14",
+            "label": "14 dic 2026",
+            "count": 5,
+            "level": 1,
+            "weekday": 1
+          },
+          {
+            "date": "2026-12-15",
+            "label": "15 dic 2026",
+            "count": 16,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-12-16",
+            "label": "16 dic 2026",
+            "count": 19,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-12-17",
+            "label": "17 dic 2026",
+            "count": 11,
+            "level": 1,
+            "weekday": 4
+          },
+          {
+            "date": "2026-12-18",
+            "label": "18 dic 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
+          },
+          {
+            "date": "2026-12-19",
+            "label": "19 dic 2026",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-12-20",
+        "days": [
+          {
+            "date": "2026-12-20",
+            "label": "20 dic 2026",
+            "count": 10,
+            "level": 1,
+            "weekday": 0
+          },
+          {
+            "date": "2026-12-21",
+            "label": "21 dic 2026",
+            "count": 22,
+            "level": 2,
+            "weekday": 1
+          },
+          {
+            "date": "2026-12-22",
+            "label": "22 dic 2026",
+            "count": 8,
+            "level": 1,
+            "weekday": 2
+          },
+          {
+            "date": "2026-12-23",
+            "label": "23 dic 2026",
+            "count": 12,
+            "level": 1,
+            "weekday": 3
+          },
+          {
+            "date": "2026-12-24",
+            "label": "24 dic 2026",
+            "count": 74,
+            "level": 4,
+            "weekday": 4
+          },
+          {
+            "date": "2026-12-25",
+            "label": "25 dic 2026",
+            "count": 78,
+            "level": 4,
+            "weekday": 5
+          },
+          {
+            "date": "2026-12-26",
+            "label": "26 dic 2026",
+            "count": 13,
+            "level": 1,
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "first_day": "2026-12-27",
+        "days": [
+          {
+            "date": "2026-12-27",
+            "label": "27 dic 2026",
+            "count": 3,
+            "level": 1,
+            "weekday": 0
+          }
+        ]
+      }
+    ]
+  },
+  "monthly_activity": [
+    {
+      "ym": "2026-01",
+      "label": "Ene",
+      "count": 15,
+      "pct": 3.6
+    },
+    {
+      "ym": "2026-02",
+      "label": "Feb",
+      "count": 156,
+      "pct": 37.3
+    },
+    {
+      "ym": "2026-03",
+      "label": "Mar",
+      "count": 148,
+      "pct": 35.4
+    },
+    {
+      "ym": "2026-04",
+      "label": "Abr",
+      "count": 64,
+      "pct": 15.3
+    },
+    {
+      "ym": "2026-05",
+      "label": "May",
+      "count": 129,
+      "pct": 30.9
+    },
+    {
+      "ym": "2026-06",
+      "label": "Jun",
+      "count": 108,
+      "pct": 25.8
+    },
+    {
+      "ym": "2026-07",
+      "label": "Jul",
+      "count": 17,
+      "pct": 4.1
+    },
+    {
+      "ym": "2026-08",
+      "label": "Ago",
+      "count": 38,
+      "pct": 9.1
+    },
+    {
+      "ym": "2026-09",
+      "label": "Sep",
+      "count": 102,
+      "pct": 24.4
+    },
+    {
+      "ym": "2026-10",
+      "label": "Oct",
+      "count": 176,
+      "pct": 42.1
+    },
+    {
+      "ym": "2026-11",
+      "label": "Nov",
+      "count": 78,
+      "pct": 18.7
+    },
+    {
+      "ym": "2026-12",
+      "label": "Dic",
+      "count": 418,
+      "pct": 100.0
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "count": 24,
+      "pct": 44.4,
+      "color": "#3572A5"
+    },
+    {
+      "name": "Python (Notebooks)",
+      "count": 11,
+      "pct": 20.4,
+      "color": "#DA5B0B"
+    },
+    {
+      "name": "JavaScript",
+      "count": 6,
+      "pct": 11.1,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "TypeScript",
+      "count": 5,
+      "pct": 9.3,
+      "color": "#3178c6"
+    },
+    {
+      "name": "HTML",
+      "count": 3,
+      "pct": 5.6,
+      "color": "#e34c26"
+    },
+    {
+      "name": "CSS",
+      "count": 2,
+      "pct": 3.7,
+      "color": "#663399"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Observatorios",
+      "count": 12,
+      "pct": 30.8
+    },
+    {
+      "name": "Datos de Bolivia",
+      "count": 13,
+      "pct": 33.3
+    },
+    {
+      "name": "Herramientas",
+      "count": 8,
+      "pct": 20.5
+    },
+    {
+      "name": "Comunidad",
+      "count": 6,
+      "pct": 15.4
+    }
+  ]
+}
