@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-27T00:19:41Z",
-  "synced_date": "2026-12-27",
+  "synced_at": "2027-01-01T14:14:56Z",
+  "synced_date": "2027-01-01",
   "orcid": {
     "id": "0009-0004-1628-6135",
     "url": "https://orcid.org/0009-0004-1628-6135",
@@ -138,10 +138,10 @@
       "doi": "10.34740/kaggle/dsv/11815200",
       "doi_url": "https://doi.org/10.34740/kaggle/dsv/11815200",
       "url": "https://www.kaggle.com/dsv/11815200",
-      "openalex_url": "https://openalex.org/W6908963623",
+      "openalex_url": "https://openalex.org/W7147700248",
       "cited_by_count": 0,
       "authors": [
-        "Andrés Chirinos"
+        "Andrés Humberto Chirinos Lizondo"
       ],
       "sources": [
         "ORCID",
