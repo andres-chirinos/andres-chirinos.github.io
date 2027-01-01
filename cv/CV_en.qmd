@@ -66,10 +66,6 @@ fontsize: 10.5pt
 
 - Open catalog bringing together 25 structured Bolivian public datasets for citizens, journalists, and researchers.
 
-**[Empresas en Bolivia](https://www.andreschirinos.com/seprec-data/)** \hfill 2026
-
-- Evolution and distribution of formal companies in Bolivia compiled from public SEPREC reports.
-
 **[Justicia Penal en Bolivia](https://www.andreschirinos.com/portales.mp.gob.bo/)** \hfill 2026
 
 - Interactive explorer of public criminal cases, clearance rates, and resolution times from Bolivia's Public Ministry.
@@ -82,17 +78,21 @@ fontsize: 10.5pt
 
 - Open tracker of housing sale, rental, and anticrético prices across Bolivian cities.
 
-**[Ciencia en Bolivia](https://www.andreschirinos.com/ciencia/)** \hfill 2026
+**[Catálogo Estadístico del INE](https://www.andreschirinos.com/ine-data/)** \hfill 2026
 
-- Civic observatory exploring Bolivian scientific output, authors, institutions, and research areas.
+- Structured index of 121 official studies and 42,000+ variables from Bolivia's National Institute of Statistics.
 
-**[Seguridad Ciudadana](https://www.andreschirinos.com/obscd/)** \hfill 2026
+**[Sistema Financiero (ASFI)](https://www.andreschirinos.com/asfidigital.asfi.gob.bo/)** \hfill 2026
 
-- Bolivian citizen security statistical bulletins cleaned and structured for public comparison.
+- Bolivian financial sector indicators compiled from public ASFI reports.
 
-**[Justicia y Género](https://www.andreschirinos.com/obs-organo-judicial/)** \hfill 2026
+**[Calidad del Aire en Bolivia](https://www.andreschirinos.com/air-quality-lapaz/)** \hfill 2026
 
-- Structured public indicators from Bolivia's Judicial Branch Observatory on Justice and Gender.
+- Historical records and visual monitoring of air quality in La Paz and Bolivia.
+
+**[Empresas en Bolivia](https://www.andreschirinos.com/seprec-data/)** \hfill 2026
+
+- Evolution and distribution of formal companies in Bolivia compiled from public SEPREC reports.
 
 # Publications & Datasets
 

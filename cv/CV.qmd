@@ -72,10 +72,6 @@ fontsize: 10.5pt
 
 - Buscador abierto que reúne 25 conjuntos de datos públicos sobre Bolivia para consulta ciudadana, periodismo e investigación.
 
-**[Empresas en Bolivia](https://www.andreschirinos.com/seprec-data/)** \hfill 2026
-
-- Evolución y distribución de empresas formales registradas en Bolivia a partir de reportes públicos del SEPREC.
-
 **[Justicia Penal en Bolivia](https://www.andreschirinos.com/portales.mp.gob.bo/)** \hfill 2026
 
 - Explorador interactivo de denuncias, casos abiertos y tiempos de cierre publicados por el Ministerio Público.
@@ -88,25 +84,29 @@ fontsize: 10.5pt
 
 - Seguimiento abierto de precios de venta, alquiler y anticrético de viviendas en distintas ciudades de Bolivia.
 
+**[Catálogo Estadístico del INE](https://www.andreschirinos.com/ine-data/)** \hfill 2026
+
+- Índice estructurado de 121 estudios oficiales y más de 42.000 variables del Instituto Nacional de Estadística.
+
+**[Sistema Financiero (ASFI)](https://www.andreschirinos.com/asfidigital.asfi.gob.bo/)** \hfill 2026
+
+- Indicadores del sistema financiero boliviano recopilados y ordenados desde reportes públicos de la ASFI.
+
+**[Calidad del Aire en Bolivia](https://www.andreschirinos.com/air-quality-lapaz/)** \hfill 2026
+
+- Registro histórico y vistas de monitoreo de la calidad del aire en La Paz y otras ciudades de Bolivia.
+
+**[Empresas en Bolivia](https://www.andreschirinos.com/seprec-data/)** \hfill 2026
+
+- Evolución y distribución de empresas formales registradas en Bolivia a partir de reportes públicos del SEPREC.
+
+**[Indicadores del Banco Central](https://www.andreschirinos.com/bcb-data/)** \hfill 2026
+
+- Series económicas e informes históricos del Banco Central de Bolivia organizados en formato abierto.
+
 **[Ciencia en Bolivia](https://www.andreschirinos.com/ciencia/)** \hfill 2026
 
 - Observatorio ciudadano para explorar la producción científica boliviana, sus autores, instituciones y áreas de investigación.
-
-**[Seguridad Ciudadana](https://www.andreschirinos.com/obscd/)** \hfill 2026
-
-- Boletines estadísticos de seguridad ciudadana de Bolivia limpiados y organizados para facilitar análisis y comparación.
-
-**[Justicia y Género](https://www.andreschirinos.com/obs-organo-judicial/)** \hfill 2026
-
-- Consulta organizada de indicadores del Observatorio de Justicia y Género del Órgano Judicial de Bolivia.
-
-**[Sitios Web de Bolivia (.bo)](https://www.andreschirinos.com/bolivia-web-observatory/)** \hfill 2026
-
-- Mapa y archivo histórico de portales públicos y dominios bolivianos en internet para estudiar su evolución.
-
-**[Consultas Rápidas en Portales CKAN](https://github.com/andres-chirinos/ckanext-duckdb-datastore)** \hfill 2026
-
-- Motor de consultas rápidas para analizar archivos grandes de datos abiertos directamente desde portales públicos con control de acceso.
 
 # Publicaciones y Conjuntos de Datos
 

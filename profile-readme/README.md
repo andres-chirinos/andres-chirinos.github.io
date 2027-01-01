@@ -6,7 +6,7 @@
 
 Estudio Ingeniería de Sistemas (UDABOL) y Estadística (UMSA) en La Paz, Bolivia, tras ingresar por mérito en Olimpiadas Científicas. Fundé y presido SOCIEST, lidero el equipo universitario de programación competitiva (ICPC) y construyo observatorios, mapas y catálogos abiertos que acercan información pública a la ciudadanía.
 
-> **Actividad del último año:** **1.450 contribuciones** en **48/53 semanas** · **32 sitios en línea** · **3 publicaciones con DOI**.
+> **Actividad del último año:** **1.668 contribuciones** en **48/53 semanas** · **37 sitios en línea** · **3 publicaciones con DOI**.
 
 ### En qué trabajo
 
@@ -22,22 +22,22 @@ Ordenados del más reciente al más antiguo · Catálogo completo con vistas pre
 
 | Proyecto | Qué permite ver | Actualizado | Enlaces |
 | :--- | :--- | :---: | :--- |
+| **Pasajes y Vuelos** | Seguimiento abierto de precios y disponibilidad de pasajes aéreos y transporte interdepartamental en Bolivia. | `2027-01` | [Sitio](https://www.andreschirinos.com/pasajes-y-vuelos/) · [Código](https://github.com/andres-chirinos/pasajes-y-vuelos) |
+| **Datos bo stats** | Observatorio de estadísticas y adopción del ecosistema datos-bo (GitHub, Traffic API, PyPI y Zenodo) en formato ODKN v0.4… | `2026-12` | [Sitio](https://www.andreschirinos.com/datos-bo-stats/) · [Código](https://github.com/andres-chirinos/datos-bo-stats) |
 | **Datos Bolivia** | Buscador abierto que reúne 25 conjuntos de datos públicos sobre Bolivia para consulta ciudadana, periodismo e investigación. | `2026-12` | [Sitio](https://www.andreschirinos.com/datos-bo/) · [Código](https://github.com/andres-chirinos/datos-bo) |
-| **Empresas en Bolivia** | Evolución y distribución de empresas formales registradas en Bolivia a partir de reportes públicos del SEPREC. | `2026-12` | [Sitio](https://www.andreschirinos.com/seprec-data/) · [Código](https://github.com/andres-chirinos/seprec-data) |
 | **Justicia Penal en Bolivia** | Explorador interactivo de denuncias, casos abiertos y tiempos de cierre publicados por el Ministerio Público. | `2026-12` | [Sitio](https://www.andreschirinos.com/portales.mp.gob.bo/) · [Código](https://github.com/andres-chirinos/portales.mp.gob.bo) |
-| **Pasajes y Vuelos** | Seguimiento abierto de precios y disponibilidad de pasajes aéreos y transporte interdepartamental en Bolivia. | `2026-12` | [Sitio](https://www.andreschirinos.com/pasajes-y-vuelos/) · [Código](https://github.com/andres-chirinos/pasajes-y-vuelos) |
 | **Sismos en Bolivia** | Registro histórico y consulta abierta de actividad sísmica en Bolivia y la región andino-amazónica. | `2026-12` | [Sitio](https://www.andreschirinos.com/sismos/) · [Código](https://github.com/andres-chirinos/sismos) |
 | **Vivienda y Alquileres en Bolivia** | Seguimiento abierto de precios de venta, alquiler y anticrético de viviendas en distintas ciudades de Bolivia. | `2026-12` | [Sitio](https://www.andreschirinos.com/inmobiliaria-bo/) · [Código](https://github.com/andres-chirinos/inmobiliaria-bo) |
-| **Ciencia en Bolivia** | Observatorio ciudadano para explorar la producción científica boliviana, sus autores, instituciones y áreas de investigación. | `2026-12` | [Sitio](https://www.andreschirinos.com/ciencia/) · [Código](https://github.com/andres-chirinos/ciencia) |
-| **Seguridad Ciudadana** | Boletines estadísticos de seguridad ciudadana de Bolivia limpiados y organizados para facilitar análisis y comparación. | `2026-12` | [Sitio](https://www.andreschirinos.com/obscd/) · [Código](https://github.com/andres-chirinos/obscd) |
-| **Justicia y Género** | Consulta organizada de indicadores del Observatorio de Justicia y Género del Órgano Judicial de Bolivia. | `2026-12` | [Sitio](https://www.andreschirinos.com/obs-organo-judicial/) · [Código](https://github.com/andres-chirinos/obs-organo-judicial) |
-| **Sitios Web de Bolivia (.bo)** | Mapa y archivo histórico de portales públicos y dominios bolivianos en internet para estudiar su evolución. | `2026-12` | [Sitio](https://www.andreschirinos.com/bolivia-web-observatory/) · [Código](https://github.com/andres-chirinos/bolivia-web-observatory) |
+| **Lapaz datos** | Explorador editorial de datos abiertos del Municipio de Nuestra Señora de La Paz (020101) — federado con… | `2026-12` | [Sitio](https://www.andreschirinos.com/lapaz-datos/) · [Código](https://github.com/andres-chirinos/lapaz-datos) |
+| **Catálogo Estadístico del INE** | Índice estructurado de 121 estudios oficiales y más de 42.000 variables del Instituto Nacional de Estadística. | `2026-12` | [Sitio](https://www.andreschirinos.com/ine-data/) · [Código](https://github.com/andres-chirinos/ine-data) |
+| **Sistema Financiero (ASFI)** | Indicadores del sistema financiero boliviano recopilados y ordenados desde reportes públicos de la ASFI. | `2026-12` | [Sitio](https://www.andreschirinos.com/asfidigital.asfi.gob.bo/) · [Código](https://github.com/andres-chirinos/asfidigital.asfi.gob.bo) |
+| **Calidad del Aire en Bolivia** | Registro histórico y vistas de monitoreo de la calidad del aire en La Paz y otras ciudades de Bolivia. | `2026-12` | [Sitio](https://www.andreschirinos.com/air-quality-lapaz/) · [Código](https://github.com/andres-chirinos/air-quality-lapaz) |
 
 ## Publicaciones y Conjuntos de Datos
 
 - **Elecciones Subnacionales Bolivia 2026** (`Dataset` · Kaggle · `2026-04-01`) — [DOI](https://doi.org/10.34740/kaggle/ds/9894748) · [OpenAlex](https://openalex.org/W7147476624)
 - **DataMesh Bolivia: Hacia un Ecosistema de Datos Colaborativo y Abierto** (`Preprint` · Zenodo · `2025-09-08`) — [DOI](https://doi.org/10.5281/zenodo.22986310) · [OpenAlex](https://openalex.org/W7214562684)
-- **Peer-to-Peer Boliviano (BOB) Exchange Data** (`Dataset` · Kaggle · `2025-05-14`) — [DOI](https://doi.org/10.34740/kaggle/dsv/11815200) · [OpenAlex](https://openalex.org/W6908963623)
+- **Peer-to-Peer Boliviano (BOB) Exchange Data** (`Dataset` · Kaggle · `2025-05-14`) — [DOI](https://doi.org/10.34740/kaggle/dsv/11815200) · [OpenAlex](https://openalex.org/W7147700248)
 
 ## Herramientas Abiertas
 
@@ -75,4 +75,4 @@ Ordenados del más reciente al más antiguo · Catálogo completo con vistas pre
 - **Correo:** [contacto@andreschirinos.com](mailto:contacto@andreschirinos.com)
 - **Cuaderno de notas:** [https://cuaderno.andreschirinos.com/](https://cuaderno.andreschirinos.com/)
 
-<sub>Actualizado desde [andres-chirinos.github.io](https://github.com/andres-chirinos/andres-chirinos.github.io) · 2026-12-27</sub>
+<sub>Actualizado desde [andres-chirinos.github.io](https://github.com/andres-chirinos/andres-chirinos.github.io) · 2027-01-01</sub>

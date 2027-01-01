@@ -1,11 +1,11 @@
 {
-  "synced_at": "2026-12-27T00:49:43Z",
-  "synced_date": "2026-12-27",
+  "synced_at": "2027-01-01T14:14:54Z",
+  "synced_date": "2027-01-01",
   "primary_owner": "andres-chirinos",
-  "total_public_repos": 74,
-  "catalog_count": 39,
-  "live_count": 32,
-  "screenshots_count": 30,
+  "total_public_repos": 78,
+  "catalog_count": 42,
+  "live_count": 37,
+  "screenshots_count": 34,
   "categories": [
     "Observatorios",
     "Datos de Bolivia",
@@ -13,6 +13,52 @@
     "Comunidad"
   ],
   "projects": [
+    {
+      "id": "andres-chirinos/pasajes-y-vuelos",
+      "slug": "pasajes-y-vuelos",
+      "owner": "andres-chirinos",
+      "repo_name": "pasajes-y-vuelos",
+      "title": "Pasajes y Vuelos",
+      "category": "Observatorios",
+      "description_es": "Seguimiento abierto de precios y disponibilidad de pasajes aéreos y transporte interdepartamental en Bolivia.",
+      "description_en": "Open tracker of domestic airfares and interdepartmental travel prices in Bolivia.",
+      "live_url": "https://www.andreschirinos.com/pasajes-y-vuelos/",
+      "repo_url": "https://github.com/andres-chirinos/pasajes-y-vuelos",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2027-01-01",
+      "featured": false,
+      "include_in_cv": false,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/pasajes-y-vuelos.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/datos-bo-stats",
+      "slug": "datos-bo-stats",
+      "owner": "andres-chirinos",
+      "repo_name": "datos-bo-stats",
+      "title": "Datos bo stats",
+      "category": "Observatorios",
+      "description_es": "Observatorio de estadísticas y adopción del ecosistema datos-bo (GitHub, Traffic API, PyPI y Zenodo) en formato ODKN v0.4 / OKF v0.3",
+      "description_en": "Observatorio de estadísticas y adopción del ecosistema datos-bo (GitHub, Traffic API, PyPI y Zenodo) en formato ODKN v0.4 / OKF v0.3",
+      "live_url": "https://www.andreschirinos.com/datos-bo-stats/",
+      "repo_url": "https://github.com/andres-chirinos/datos-bo-stats",
+      "language": "Python",
+      "topics": [
+        "datos-bolivia"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-31",
+      "featured": false,
+      "include_in_cv": false,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/datos-bo-stats.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
     {
       "id": "andres-chirinos/datos-bo",
       "slug": "datos-bo",
@@ -32,12 +78,202 @@
         "datos-bolivia"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-27",
+      "pushed_at": "2026-12-31",
       "featured": true,
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datos-bo.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/portales.mp.gob.bo",
+      "slug": "portales-mp-gob-bo",
+      "owner": "andres-chirinos",
+      "repo_name": "portales.mp.gob.bo",
+      "title": "Justicia Penal en Bolivia",
+      "category": "Observatorios",
+      "description_es": "Explorador interactivo de denuncias, casos abiertos y tiempos de cierre publicados por el Ministerio Público.",
+      "description_en": "Interactive explorer of public criminal cases, clearance rates, and resolution times from Bolivia's Public Ministry.",
+      "live_url": "https://www.andreschirinos.com/portales.mp.gob.bo/",
+      "repo_url": "https://github.com/andres-chirinos/portales.mp.gob.bo",
+      "language": "Python",
+      "topics": [
+        "datamesh-bolivia"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-31",
+      "featured": true,
+      "include_in_cv": true,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/portales-mp-gob-bo.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/sismos",
+      "slug": "sismos",
+      "owner": "andres-chirinos",
+      "repo_name": "sismos",
+      "title": "Sismos en Bolivia",
+      "category": "Datos de Bolivia",
+      "description_es": "Registro histórico y consulta abierta de actividad sísmica en Bolivia y la región andino-amazónica.",
+      "description_en": "Open historical catalog of seismic activity in Bolivia and the Andean-Amazonian region.",
+      "live_url": "https://www.andreschirinos.com/sismos/",
+      "repo_url": "https://github.com/andres-chirinos/sismos",
+      "language": "Python",
+      "topics": [
+        "datos-bolivia"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-31",
+      "featured": true,
+      "include_in_cv": true,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/sismos.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/inmobiliaria-bo",
+      "slug": "inmobiliaria-bo",
+      "owner": "andres-chirinos",
+      "repo_name": "inmobiliaria-bo",
+      "title": "Vivienda y Alquileres en Bolivia",
+      "category": "Observatorios",
+      "description_es": "Seguimiento abierto de precios de venta, alquiler y anticrético de viviendas en distintas ciudades de Bolivia.",
+      "description_en": "Open tracker of housing sale, rental, and anticrético prices across Bolivian cities.",
+      "live_url": "https://www.andreschirinos.com/inmobiliaria-bo/",
+      "repo_url": "https://github.com/andres-chirinos/inmobiliaria-bo",
+      "language": "Python",
+      "topics": [
+        "datos-bolivia"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-31",
+      "featured": true,
+      "include_in_cv": true,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/inmobiliaria-bo.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/lapaz-datos",
+      "slug": "lapaz-datos",
+      "owner": "andres-chirinos",
+      "repo_name": "lapaz-datos",
+      "title": "Lapaz datos",
+      "category": "Datos de Bolivia",
+      "description_es": "Explorador editorial de datos abiertos del Municipio de Nuestra Señora de La Paz (020101) — federado con datos-abiertos-lapaz y el ecosistema datos-bo bajo ODKN v0.4",
+      "description_en": "Explorador editorial de datos abiertos del Municipio de Nuestra Señora de La Paz (020101) — federado con datos-abiertos-lapaz y el ecosistema datos-bo bajo ODKN v0.4",
+      "live_url": "https://www.andreschirinos.com/lapaz-datos/",
+      "repo_url": "https://github.com/andres-chirinos/lapaz-datos",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-29",
+      "featured": false,
+      "include_in_cv": false,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/lapaz-datos.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/ine-data",
+      "slug": "ine-data",
+      "owner": "andres-chirinos",
+      "repo_name": "ine-data",
+      "title": "Catálogo Estadístico del INE",
+      "category": "Datos de Bolivia",
+      "description_es": "Índice estructurado de 121 estudios oficiales y más de 42.000 variables del Instituto Nacional de Estadística.",
+      "description_en": "Structured index of 121 official studies and 42,000+ variables from Bolivia's National Institute of Statistics.",
+      "live_url": "https://www.andreschirinos.com/ine-data/",
+      "repo_url": "https://github.com/andres-chirinos/ine-data",
+      "language": "Python",
+      "topics": [
+        "datos-bolivia"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-28",
+      "featured": false,
+      "include_in_cv": true,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/ine-data.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/asfidigital.asfi.gob.bo",
+      "slug": "asfidigital-asfi-gob-bo",
+      "owner": "andres-chirinos",
+      "repo_name": "asfidigital.asfi.gob.bo",
+      "title": "Sistema Financiero (ASFI)",
+      "category": "Datos de Bolivia",
+      "description_es": "Indicadores del sistema financiero boliviano recopilados y ordenados desde reportes públicos de la ASFI.",
+      "description_en": "Bolivian financial sector indicators compiled from public ASFI reports.",
+      "live_url": "https://www.andreschirinos.com/asfidigital.asfi.gob.bo/",
+      "repo_url": "https://github.com/andres-chirinos/asfidigital.asfi.gob.bo",
+      "language": "Python",
+      "topics": [
+        "datamesh-bolivia"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-28",
+      "featured": false,
+      "include_in_cv": true,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/asfidigital-asfi-gob-bo.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/air-quality-lapaz",
+      "slug": "air-quality-lapaz",
+      "owner": "andres-chirinos",
+      "repo_name": "air-quality-lapaz",
+      "title": "Calidad del Aire en Bolivia",
+      "category": "Observatorios",
+      "description_es": "Registro histórico y vistas de monitoreo de la calidad del aire en La Paz y otras ciudades de Bolivia.",
+      "description_en": "Historical records and visual monitoring of air quality in La Paz and Bolivia.",
+      "live_url": "https://www.andreschirinos.com/air-quality-lapaz/",
+      "repo_url": "https://github.com/andres-chirinos/air-quality-lapaz",
+      "language": "Python",
+      "topics": [
+        "air-quality",
+        "bolivia",
+        "datamesh-bolivia"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-27",
+      "featured": false,
+      "include_in_cv": true,
+      "source": "GitHub",
+      "screenshot": "assets/screenshots/air-quality-lapaz.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
+    },
+    {
+      "id": "andres-chirinos/catalogo-lapaz",
+      "slug": "catalogo-lapaz",
+      "owner": "andres-chirinos",
+      "repo_name": "catalogo-lapaz",
+      "title": "Catalogo lapaz",
+      "category": "Datos de Bolivia",
+      "description_es": "Repositorio federado conforme al perfil Open Data Knowledge Network (ODKN v0.4 sobre OKF v0.3) (andres-chirinos/odkn) para los datos estadísticos abiertos del Gobierno Autónomo Municipal de La Paz (GAMLP) publicados en e…",
+      "description_en": "Repositorio federado conforme al perfil Open Data Knowledge Network (ODKN v0.4 sobre OKF v0.3) (andres-chirinos/odkn) para los datos estadísticos abiertos del Gobierno Autónomo Municipal de La Paz (GAMLP) publicados en e…",
+      "live_url": "https://www.andreschirinos.com/catalogo-lapaz/",
+      "repo_url": "https://github.com/andres-chirinos/catalogo-lapaz",
+      "language": "Web",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-27",
+      "featured": false,
+      "include_in_cv": false,
+      "source": "GitHub",
+      "screenshot": null,
+      "live_status": "unreachable"
     },
     {
       "id": "andres-chirinos/seprec-data",
@@ -60,93 +296,32 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/seprec-data.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
-      "id": "andres-chirinos/portales.mp.gob.bo",
-      "slug": "portales-mp-gob-bo",
+      "id": "andres-chirinos/bcb-data",
+      "slug": "bcb-data",
       "owner": "andres-chirinos",
-      "repo_name": "portales.mp.gob.bo",
-      "title": "Justicia Penal en Bolivia",
-      "category": "Observatorios",
-      "description_es": "Explorador interactivo de denuncias, casos abiertos y tiempos de cierre publicados por el Ministerio Público.",
-      "description_en": "Interactive explorer of public criminal cases, clearance rates, and resolution times from Bolivia's Public Ministry.",
-      "live_url": "https://www.andreschirinos.com/portales.mp.gob.bo/",
-      "repo_url": "https://github.com/andres-chirinos/portales.mp.gob.bo",
+      "repo_name": "bcb-data",
+      "title": "Indicadores del Banco Central",
+      "category": "Datos de Bolivia",
+      "description_es": "Series económicas e informes históricos del Banco Central de Bolivia organizados en formato abierto.",
+      "description_en": "Macroeconomic series and historical reports from the Central Bank of Bolivia in open format.",
+      "live_url": "https://www.andreschirinos.com/bcb-data/",
+      "repo_url": "https://github.com/andres-chirinos/bcb-data",
       "language": "Python",
       "topics": [
-        "datamesh-bolivia"
+        "datos-bolivia"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-26",
-      "featured": true,
-      "include_in_cv": true,
-      "source": "GitHub",
-      "screenshot": "assets/screenshots/portales-mp-gob-bo.webp",
-      "live_status": "live"
-    },
-    {
-      "id": "andres-chirinos/pasajes-y-vuelos",
-      "slug": "pasajes-y-vuelos",
-      "owner": "andres-chirinos",
-      "repo_name": "pasajes-y-vuelos",
-      "title": "Pasajes y Vuelos",
-      "category": "Observatorios",
-      "description_es": "Seguimiento abierto de precios y disponibilidad de pasajes aéreos y transporte interdepartamental en Bolivia.",
-      "description_en": "Open tracker of domestic airfares and interdepartmental travel prices in Bolivia.",
-      "live_url": "https://www.andreschirinos.com/pasajes-y-vuelos/",
-      "repo_url": "https://github.com/andres-chirinos/pasajes-y-vuelos",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "featured": false,
-      "include_in_cv": false,
-      "source": "GitHub",
-      "screenshot": "assets/screenshots/pasajes-y-vuelos.webp",
-      "live_status": "live"
-    },
-    {
-      "id": "andres-chirinos/sismos",
-      "slug": "sismos",
-      "owner": "andres-chirinos",
-      "repo_name": "sismos",
-      "title": "Sismos en Bolivia",
-      "category": "Datos de Bolivia",
-      "description_es": "Registro histórico y consulta abierta de actividad sísmica en Bolivia y la región andino-amazónica.",
-      "description_en": "Open historical catalog of seismic activity in Bolivia and the Andean-Amazonian region.",
-      "live_url": "https://www.andreschirinos.com/sismos/",
-      "repo_url": "https://github.com/andres-chirinos/sismos",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-12-26",
-      "featured": true,
       "include_in_cv": true,
       "source": "GitHub",
-      "screenshot": "assets/screenshots/sismos.webp",
-      "live_status": "live"
-    },
-    {
-      "id": "andres-chirinos/inmobiliaria-bo",
-      "slug": "inmobiliaria-bo",
-      "owner": "andres-chirinos",
-      "repo_name": "inmobiliaria-bo",
-      "title": "Vivienda y Alquileres en Bolivia",
-      "category": "Observatorios",
-      "description_es": "Seguimiento abierto de precios de venta, alquiler y anticrético de viviendas en distintas ciudades de Bolivia.",
-      "description_en": "Open tracker of housing sale, rental, and anticrético prices across Bolivian cities.",
-      "live_url": "https://www.andreschirinos.com/inmobiliaria-bo/",
-      "repo_url": "https://github.com/andres-chirinos/inmobiliaria-bo",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-12-26",
-      "featured": true,
-      "include_in_cv": true,
-      "source": "GitHub",
-      "screenshot": "assets/screenshots/inmobiliaria-bo.webp",
-      "live_status": "live"
+      "screenshot": "assets/screenshots/bcb-data.webp",
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/ciencia",
@@ -160,14 +335,17 @@
       "live_url": "https://www.andreschirinos.com/ciencia/",
       "repo_url": "https://github.com/andres-chirinos/ciencia",
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "datos-bolivia"
+      ],
       "stars": 0,
       "pushed_at": "2026-12-25",
       "featured": true,
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/ciencia.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/obscd",
@@ -181,14 +359,17 @@
       "live_url": "https://www.andreschirinos.com/obscd/",
       "repo_url": "https://github.com/andres-chirinos/obscd",
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "datos-bolivia"
+      ],
       "stars": 0,
       "pushed_at": "2026-12-25",
       "featured": false,
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/obscd.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/obs-organo-judicial",
@@ -209,7 +390,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/obs-organo-judicial.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/bolivia-web-observatory",
@@ -230,7 +412,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/bolivia-web-observatory.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/ckanext-duckdb-datastore",
@@ -286,7 +469,9 @@
       "live_url": null,
       "repo_url": "https://github.com/andres-chirinos/ckanext-odkn",
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "datos-bolivia"
+      ],
       "stars": 0,
       "pushed_at": "2026-12-17",
       "featured": true,
@@ -314,7 +499,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datosbolivia-normas-bolivia.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/crtsh_scanner",
@@ -349,35 +535,17 @@
       "live_url": "https://www.andreschirinos.com/archivo-asamblea/",
       "repo_url": "https://github.com/andres-chirinos/archivo-asamblea",
       "language": "JavaScript",
-      "topics": [],
+      "topics": [
+        "datos-bolivia"
+      ],
       "stars": 0,
       "pushed_at": "2026-12-13",
       "featured": true,
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/archivo-asamblea.webp",
-      "live_status": "live"
-    },
-    {
-      "id": "andres-chirinos/ine-data",
-      "slug": "ine-data",
-      "owner": "andres-chirinos",
-      "repo_name": "ine-data",
-      "title": "Catálogo Estadístico del INE",
-      "category": "Datos de Bolivia",
-      "description_es": "Índice estructurado de 121 estudios oficiales y más de 42.000 variables del Instituto Nacional de Estadística.",
-      "description_en": "Structured index of 121 official studies and 42,000+ variables from Bolivia's National Institute of Statistics.",
-      "live_url": null,
-      "repo_url": "https://github.com/andres-chirinos/ine-data",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-12-13",
-      "featured": false,
-      "include_in_cv": true,
-      "source": "GitHub",
-      "screenshot": null,
-      "live_status": "none"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/datos-abiertos-lapaz",
@@ -391,28 +559,9 @@
       "live_url": null,
       "repo_url": "https://github.com/andres-chirinos/datos-abiertos-lapaz",
       "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-12-13",
-      "featured": false,
-      "include_in_cv": true,
-      "source": "GitHub",
-      "screenshot": null,
-      "live_status": "none"
-    },
-    {
-      "id": "andres-chirinos/bcb-data",
-      "slug": "bcb-data",
-      "owner": "andres-chirinos",
-      "repo_name": "bcb-data",
-      "title": "Indicadores del Banco Central",
-      "category": "Datos de Bolivia",
-      "description_es": "Series económicas e informes históricos del Banco Central de Bolivia organizados en formato abierto.",
-      "description_en": "Macroeconomic series and historical reports from the Central Bank of Bolivia in open format.",
-      "live_url": null,
-      "repo_url": "https://github.com/andres-chirinos/bcb-data",
-      "language": "Python",
-      "topics": [],
+      "topics": [
+        "datos-bolivia"
+      ],
       "stars": 0,
       "pushed_at": "2026-12-13",
       "featured": false,
@@ -440,7 +589,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datosbolivia-datamesh.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "datosbolivia/datosbolivia.github.io",
@@ -466,7 +616,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datosbolivia-datosbolivia-github-io.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "datosbolivia/gtfs",
@@ -493,7 +644,8 @@
       "include_in_cv": false,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datosbolivia-gtfs.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "datosbolivia/elecciones2025",
@@ -507,39 +659,17 @@
       "live_url": "https://datosbolivia.github.io/elecciones2025/",
       "repo_url": "https://github.com/datosbolivia/elecciones2025",
       "language": "Jupyter Notebook",
-      "topics": [],
+      "topics": [
+        "datos-bolivia"
+      ],
       "stars": 11,
       "pushed_at": "2026-09-30",
       "featured": true,
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datosbolivia-elecciones2025.webp",
-      "live_status": "live"
-    },
-    {
-      "id": "andres-chirinos/air-quality-lapaz",
-      "slug": "air-quality-lapaz",
-      "owner": "andres-chirinos",
-      "repo_name": "air-quality-lapaz",
-      "title": "Calidad del Aire en Bolivia",
-      "category": "Observatorios",
-      "description_es": "Registro histórico y vistas de monitoreo de la calidad del aire en La Paz y otras ciudades de Bolivia.",
-      "description_en": "Historical records and visual monitoring of air quality in La Paz and Bolivia.",
-      "live_url": "https://www.andreschirinos.com/air-quality-lapaz/",
-      "repo_url": "https://github.com/andres-chirinos/air-quality-lapaz",
-      "language": "Python",
-      "topics": [
-        "air-quality",
-        "bolivia",
-        "datamesh-bolivia"
-      ],
-      "stars": 0,
-      "pushed_at": "2026-08-07",
-      "featured": false,
-      "include_in_cv": true,
-      "source": "GitHub",
-      "screenshot": "assets/screenshots/air-quality-lapaz.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "sociest-org",
@@ -565,30 +695,8 @@
       "include_in_cv": true,
       "source": "Web",
       "screenshot": "assets/screenshots/sociest-org.webp",
-      "live_status": "live"
-    },
-    {
-      "id": "andres-chirinos/asfidigital.asfi.gob.bo",
-      "slug": "asfidigital-asfi-gob-bo",
-      "owner": "andres-chirinos",
-      "repo_name": "asfidigital.asfi.gob.bo",
-      "title": "Sistema Financiero (ASFI)",
-      "category": "Datos de Bolivia",
-      "description_es": "Indicadores del sistema financiero boliviano recopilados y ordenados desde reportes públicos de la ASFI.",
-      "description_en": "Bolivian financial sector indicators compiled from public ASFI reports.",
-      "live_url": "https://www.andreschirinos.com/asfidigital.asfi.gob.bo/",
-      "repo_url": "https://github.com/andres-chirinos/asfidigital.asfi.gob.bo",
-      "language": "Jupyter Notebook",
-      "topics": [
-        "datamesh-bolivia"
-      ],
-      "stars": 0,
-      "pushed_at": "2026-04-26",
-      "featured": false,
-      "include_in_cv": true,
-      "source": "GitHub",
-      "screenshot": "assets/screenshots/asfidigital-asfi-gob-bo.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "clubalgoritmos/CompetitiveProgramming",
@@ -617,7 +725,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/clubalgoritmos-competitiveprogramming.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/finanzas-personales",
@@ -638,7 +747,8 @@
       "include_in_cv": false,
       "source": "GitHub",
       "screenshot": "assets/screenshots/finanzas-personales.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/crawl-bolivian-websites",
@@ -661,7 +771,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/crawl-bolivian-websites.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "kaggle-p2p-bob",
@@ -705,6 +816,7 @@
         "cryptocurrency",
         "data-pipeline",
         "datamesh-bolivia",
+        "datos-bolivia",
         "etl-pipeline",
         "exchange",
         "p2p"
@@ -715,7 +827,7 @@
       "include_in_cv": false,
       "source": "GitHub",
       "screenshot": null,
-      "live_status": "pending"
+      "live_status": "unreachable"
     },
     {
       "id": "andres-chirinos/cuaderno",
@@ -738,7 +850,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/cuaderno.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "sociest/conocimiento",
@@ -764,7 +877,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/sociest-conocimiento.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "datosbolivia/censos",
@@ -781,7 +895,8 @@
       "topics": [
         "bolivia",
         "censos",
-        "datamesh-bolivia"
+        "datamesh-bolivia",
+        "datos-bolivia"
       ],
       "stars": 0,
       "pushed_at": "2025-09-04",
@@ -789,7 +904,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datosbolivia-censos.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/datamesh-charla20250812",
@@ -810,7 +926,8 @@
       "include_in_cv": false,
       "source": "GitHub",
       "screenshot": "assets/screenshots/datamesh-charla20250812.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/rosatom-hackathom",
@@ -831,7 +948,8 @@
       "include_in_cv": false,
       "source": "GitHub",
       "screenshot": "assets/screenshots/rosatom-hackathom.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/AppsScriptClassroomPlus",
@@ -856,7 +974,8 @@
       "include_in_cv": false,
       "source": "GitHub",
       "screenshot": "assets/screenshots/appsscriptclassroomplus.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "sociest/ue-report",
@@ -880,7 +999,8 @@
       "include_in_cv": true,
       "source": "GitHub",
       "screenshot": "assets/screenshots/sociest-ue-report.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     },
     {
       "id": "andres-chirinos/charla-31-quarto",
@@ -901,7 +1021,8 @@
       "include_in_cv": false,
       "source": "GitHub",
       "screenshot": "assets/screenshots/charla-31-quarto.webp",
-      "live_status": "live"
+      "live_status": "live",
+      "captured_at": "2027-01-01"
     }
   ]
 }
